@@ -18,15 +18,16 @@
   <div class="print-hide-block" style="background: #f6faf7; border: 1px solid #bbf7d0; border-bottom: none; padding: 12px 14px; display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: center;">
     <!-- 搜尋框 -->
     <div style="flex: 1 1 240px;">
-      <input type="text" id="twDealsSearch" placeholder="🔍 搜尋關鍵字、折扣碼或品牌（如: CUBE、JAL、ANA、星宇、長榮、Klook）..." onkeyup="filterTWDealsTable()"
+      <input type="text" id="twDealsSearch" placeholder="🔍 搜尋關鍵字、折扣碼或品牌（如: CUBE、JAL、ANA、星宇、長榮、集章）..." onkeyup="filterTWDealsTable()"
         style="width: 100%; padding: 8px 12px; border: 1px solid #d1d5db; border-radius: 6px; font-size: 13px; outline: none; box-sizing: border-box; background: #fff;">
     </div>
     <!-- 分類快選按鈕 -->
     <div style="display: flex; gap: 6px; flex-wrap: wrap;">
       <button type="button" class="twd-filter-btn active" onclick="setTWDealsCategory('all', this)" style="border: 1px solid #16a34a; background: #dcfce7; color: #166534; padding: 5px 12px; border-radius: 6px; font-size: 12.5px; cursor: pointer; font-weight: bold;">全部優惠</button>
-      <button type="button" class="twd-filter-btn" onclick="setTWDealsCategory('旅遊', this)" style="border: 1px solid #d1d5db; background: #fff; color: #4b5563; padding: 5px 12px; border-radius: 6px; font-size: 12.5px; cursor: pointer;">🚄 旅遊交通＆活動</button>
+      <button type="button" class="twd-filter-btn" onclick="setTWDealsCategory('旅遊', this)" style="border: 1px solid #d1d5db; background: #fff; color: #4b5563; padding: 5px 12px; border-radius: 6px; font-size: 12.5px; cursor: pointer;">🚄 旅遊交通住宿</button>
       <button type="button" class="twd-filter-btn" onclick="setTWDealsCategory('哩程', this)" style="border: 1px solid #d1d5db; background: #fff; color: #4b5563; padding: 5px 12px; border-radius: 6px; font-size: 12.5px; cursor: pointer;">✈️ 航空哩程加碼</button>
       <button type="button" class="twd-filter-btn" onclick="setTWDealsCategory('信用卡', this)" style="border: 1px solid #d1d5db; background: #fff; color: #4b5563; padding: 5px 12px; border-radius: 6px; font-size: 12.5px; cursor: pointer;">💳 信用卡＆折扣碼</button>
+      <button type="button" class="twd-filter-btn" onclick="setTWDealsCategory('集章', this)" style="border: 1px solid #f59e0b; background: #fffbeb; color: #b45309; padding: 5px 12px; border-radius: 6px; font-size: 12.5px; cursor: pointer; font-weight: bold;">🎁 集章抽獎活動</button>
     </div>
   </div>
 
@@ -135,7 +136,7 @@
           </td>
         </tr>
 
-        <!-- 6. 星宇航空 2026 ITF 延長促銷（新增） -->
+        <!-- 6. 星宇航空 2026 ITF 延長促銷 -->
         <tr data-cat="旅遊">
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">6</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
@@ -152,7 +153,7 @@
           </td>
         </tr>
 
-        <!-- 7. Klook 歐洲火車通行證年末促銷（新增） -->
+        <!-- 7. Klook 歐洲火車通行證年末促銷 -->
         <tr data-cat="旅遊">
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">7</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
@@ -169,46 +170,29 @@
           </td>
         </tr>
 
-        <!-- 8. LINE 社群集四章抽獎活動（新增） -->
-        <tr data-cat="旅遊">
+        <!-- ==================== 【哩程類】 ==================== -->
+        <!-- 8. ANA Black Friday 半價換機票（標註已結束） -->
+        <tr data-cat="哩程" style="background-color: #fafafa; color: #6b7280;">
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">8</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
-            <span style="background: #dcfce7; color: #166534; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🎁 集章抽獎</span>
+            <span style="background: #e5e7eb; color: #4b5563; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">✈️ 航空哩程</span>
           </td>
-          <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; font-weight: 700; color: #1e3a8a;">
-            <a href="https://ocfarmersflavor.landpress.line.me/main/" target="_blank" rel="noopener" style="color: #1d4ed8; text-decoration: underline;">農村好物・LINE 社群集四章活動</a>
-          </td>
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
-            <span style="background: #fef3c7; color: #92400e; padding: 2px 7px; border-radius: 4px; font-size: 11.5px; font-weight: bold;">至 12/9 止</span>
-          </td>
-          <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; color: #374151; line-height: 1.6;">
-            參加 LINE 社群線上<strong>集章／簽到／抽獎活動</strong>（至 12/9 止），集滿四個印章即可參加抽獎拿好禮！<br>
-            🔗 <strong>活動網址：</strong><a href="https://ocfarmersflavor.landpress.line.me/main/" target="_blank" rel="noopener" style="color: #15803d; font-weight: 600; text-decoration: underline;">立即前往集章活動頁面</a>
-          </td>
-        </tr>
-
-        <!-- ==================== 【哩程類】 ==================== -->
-        <!-- 9. ANA Black Friday 半價換機票 -->
-        <tr data-cat="哩程">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">9</td>
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
-            <span style="background: #dbeafe; color: #1e40af; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">✈️ 航空哩程</span>
-          </td>
-          <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; font-weight: 700; color: #1e3a8a;">
-            <a href="https://www.ana.co.jp/zh/hk/amc/hk-discount-mileage-campaign/" target="_blank" rel="noopener" style="color: #1d4ed8; text-decoration: underline;">ANA 全日空 Black Friday 半價換票</a>
+          <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; font-weight: 700;">
+            <a href="https://www.ana.co.jp/zh/hk/amc/hk-discount-mileage-campaign/" target="_blank" rel="noopener" style="color: #6b7280; text-decoration: underline;">ANA 全日空 Black Friday 半價換票</a>
+            <span style="color: #9ca3af; font-size: 12px; font-weight: normal;">（已結束）</span>
           </td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
-            <span style="background: #fee2e2; color: #991b1b; padding: 2px 7px; border-radius: 4px; font-size: 11.5px; font-weight: bold;">11/24 截止</span>
+            <span style="background: #6b7280; color: #ffffff; padding: 2px 8px; border-radius: 4px; font-size: 11.5px; font-weight: bold;">已結束（11/24 止）</span>
           </td>
-          <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; color: #374151; line-height: 1.6;">
-            ANA 推出黑五<strong>半價里數換機票</strong>優惠（至 11/24 止），適用出發期間：<strong>2027/01/11 - 2027/06/30</strong>。<br>
+          <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; color: #6b7280; line-height: 1.6;">
+            ANA 推出黑五<strong>半價里數換機票</strong>優惠（活動已於 11/24 截止），適用出發期間：<strong>2027/01/11 - 2027/06/30</strong>。<br>
             📌 <strong>相關文章：</strong><a href="https://s875261.pixnet.net/blog/posts/901743909766385478" target="_blank" style="color: #1d4ed8; font-weight: 600; text-decoration: underline;">【全日空里程俱樂部】ANA Mileage Club 快速累積哩程＋兌換活動</a>
           </td>
         </tr>
 
-        <!-- 10. 國泰「亞洲萬里通」年終雙重隱藏加碼 -->
+        <!-- 9. 國泰「亞洲萬里通」年終雙重隱藏加碼 -->
         <tr data-cat="哩程">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">10</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">9</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
             <span style="background: #dbeafe; color: #1e40af; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">✈️ 航空哩程</span>
           </td>
@@ -225,9 +209,9 @@
           </td>
         </tr>
 
-        <!-- 11. 長榮航空「無限萬哩遊」11月限時加碼 -->
+        <!-- 10. 長榮航空「無限萬哩遊」11月限時加碼 -->
         <tr data-cat="哩程">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">11</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">10</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
             <span style="background: #dbeafe; color: #1e40af; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">✈️ 航空哩程</span>
           </td>
@@ -243,9 +227,9 @@
           </td>
         </tr>
 
-        <!-- 12. 長榮航空攜手現金回饋平台ShopBack -->
+        <!-- 11. 長榮航空攜手現金回饋平台ShopBack -->
         <tr data-cat="哩程">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">12</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">11</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
             <span style="background: #dbeafe; color: #1e40af; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">✈️ 航空哩程</span>
           </td>
@@ -262,9 +246,9 @@
           </td>
         </tr>
 
-        <!-- 13. 國泰小樹點換 JAL 哩程加贈 30%（新增） -->
+        <!-- 12. 國泰小樹點換 JAL 哩程加贈 30%（新增相關文章） -->
         <tr data-cat="哩程 信用卡">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">13</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">12</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
             <span style="background: #dbeafe; color: #1e40af; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">✈️ 航空哩程</span>
           </td>
@@ -275,14 +259,15 @@
             <span style="background: #fee2e2; color: #991b1b; padding: 2px 7px; border-radius: 4px; font-size: 11.5px; font-weight: bold;">2026/11/30 止</span>
           </td>
           <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; color: #374151; line-height: 1.6;">
-            活動期間（2026/10/01～2026/11/30）使用國泰世華<strong>小樹點（信用卡）</strong>兌換日本航空「<strong>JAL 哩程儲蓄專案</strong>」，每 <strong>480 點小樹點可兌換 1,000 哩程</strong>，且<strong>每轉換一次即加贈 30% 哩程</strong>！
+            活動期間（2026/10/01～2026/11/30）使用國泰世華<strong>小樹點（信用卡）</strong>兌換日本航空「<strong>JAL 哩程儲蓄專案</strong>」，每 <strong>480 點小樹點可兌換 1,000 哩程</strong>，且<strong>每轉換一次即加贈 30% 哩程</strong>！<br>
+            📌 <strong>相關文章：</strong><a href="https://s875261.pixnet.net/blog/posts/965551788105089561" target="_blank" style="color: #1d4ed8; font-weight: 600; text-decoration: underline;">【哩程攻略】信用卡紅利轉哩程，限時哩程加贈活動！2026哩程懶人包</a>
           </td>
         </tr>
 
         <!-- ==================== 【信用卡類】 ==================== -->
-        <!-- 14. 國泰 CUBE x 可樂旅遊 JR 折扣碼 -->
+        <!-- 13. 國泰 CUBE x 可樂旅遊 JR 折扣碼 -->
         <tr data-cat="信用卡 旅遊">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">14</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">13</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
             <span style="background: #f3e8ff; color: #6b21a8; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">💳 信用卡優惠</span>
           </td>
@@ -301,9 +286,9 @@
           </td>
         </tr>
 
-        <!-- 15. 國泰 CUBE 卡「秋日遊」最高 10% -->
+        <!-- 14. 國泰 CUBE 卡「秋日遊」最高 10% -->
         <tr data-cat="信用卡 旅遊">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">15</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">14</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
             <span style="background: #f3e8ff; color: #6b21a8; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">💳 信用卡優惠</span>
           </td>
@@ -320,9 +305,9 @@
           </td>
         </tr>
 
-        <!-- 16. 國泰小樹點換 Agoda VIP 鑽石會員 -->
+        <!-- 15. 國泰小樹點換 Agoda VIP 鑽石會員 -->
         <tr data-cat="信用卡 旅遊">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">16</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">15</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
             <span style="background: #f3e8ff; color: #6b21a8; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">💳 信用卡優惠</span>
           </td>
@@ -334,6 +319,25 @@
           </td>
           <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; color: #374151; line-height: 1.6;">
             國泰世華 CUBE 卡友可使用 <strong>29 點小樹點（信用卡）</strong>，直接於「<strong>國泰優惠 APP</strong>」兌換 <strong>Agoda VIP 鑽石會員資格</strong>，訂房享最高 25% 會員專屬優惠價與免費早餐/延遲退房禮遇。
+          </td>
+        </tr>
+
+        <!-- ==================== 【獨立色系區塊：集章／簽到／抽獎活動】 ==================== -->
+        <!-- 16. LINE 社群集四章抽獎活動 -->
+        <tr data-cat="集章" style="background-color: #fffbeb; border-top: 2px solid #fcd34d;">
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #fde68a; font-weight: bold; color: #b45309;">16</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #fde68a;">
+            <span style="background: #fef3c7; color: #b45309; border: 1px solid #f59e0b; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🎁 集章抽獎</span>
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #fde68a; font-weight: 700; color: #92400e;">
+            <a href="https://ocfarmersflavor.landpress.line.me/main/" target="_blank" rel="noopener" style="color: #b45309; text-decoration: underline;">農村好物・LINE 社群集四章活動</a>
+          </td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #fde68a;">
+            <span style="background: #f59e0b; color: #ffffff; padding: 2px 8px; border-radius: 4px; font-size: 11.5px; font-weight: bold;">至 12/9 止</span>
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #fde68a; color: #78350f; line-height: 1.6;">
+            參加 LINE 社群線上<strong>集章／簽到／抽獎活動</strong>（至 12/9 止），集滿四個印章即可參加抽獎拿好禮！<br>
+            🔗 <strong>活動網址：</strong><a href="https://ocfarmersflavor.landpress.line.me/main/" target="_blank" rel="noopener" style="color: #b45309; font-weight: 700; text-decoration: underline;">立即前往 LINE 集章活動頁面</a>
           </td>
         </tr>
       </tbody>
@@ -413,10 +417,17 @@ function setTWDealsCategory(cat, el) {
     btn.style.fontWeight = 'normal';
     btn.style.borderColor = '#d1d5db';
   });
-  el.style.background = '#dcfce7';
-  el.style.color = '#166534';
-  el.style.fontWeight = 'bold';
-  el.style.borderColor = '#16a34a';
+  if (cat === '集章') {
+    el.style.background = '#fef3c7';
+    el.style.color = '#b45309';
+    el.style.fontWeight = 'bold';
+    el.style.borderColor = '#f59e0b';
+  } else {
+    el.style.background = '#dcfce7';
+    el.style.color = '#166534';
+    el.style.fontWeight = 'bold';
+    el.style.borderColor = '#16a34a';
+  }
   filterTWDealsTable();
 }
 
