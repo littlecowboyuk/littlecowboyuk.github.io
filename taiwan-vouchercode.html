@@ -4,7 +4,7 @@
   <!-- 表格頂部標題與工具橫幅 -->
   <div style="background-color: #e3f5ea; color: #1e7f4f; padding: 12px 18px; border-radius: 12px 12px 0 0; border: 1px solid #bbf7d0; border-bottom: none; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
     <div style="font-weight: 800; font-size: 18px; letter-spacing: 0.8px; display: flex; align-items: center; gap: 6px;">
-      🇹🇼 台灣最新優惠情報站（旅遊・哩程・信用卡優惠碼） ///2026.11.30更新///
+      🇹🇼 台灣最新優惠情報站（旅遊・哩程・信用卡優惠碼） ///2026.12.01更新///
     </div>
     
     <!-- 一鍵列印按鈕 -->
@@ -18,7 +18,7 @@
   <div class="print-hide-block" style="background: #f6faf7; border: 1px solid #bbf7d0; border-bottom: none; padding: 12px 14px; display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: center;">
     <!-- 搜尋框 -->
     <div style="flex: 1 1 240px;">
-      <input type="text" id="twDealsSearch" placeholder="🔍 搜尋關鍵字、折扣碼或品牌（如: CUBE、JAL、星宇、雄獅、Klook、TopCashback）..." onkeyup="filterTWDealsTable()"
+      <input type="text" id="twDealsSearch" placeholder="🔍 搜尋關鍵字、折扣碼或品牌（如: CUBE、JCB、富邦J卡、玉山、星巴克）..." onkeyup="filterTWDealsTable()"
         style="width: 100%; padding: 8px 12px; border: 1px solid #d1d5db; border-radius: 6px; font-size: 13px; outline: none; box-sizing: border-box; background: #fff;">
     </div>
     <!-- 分類快選按鈕 -->
@@ -27,8 +27,9 @@
       <button type="button" class="twd-filter-btn" onclick="setTWDealsCategory('旅遊', this)" style="border: 1px solid #d1d5db; background: #fff; color: #4b5563; padding: 5px 12px; border-radius: 6px; font-size: 12.5px; cursor: pointer;">🚄 旅遊交通住宿</button>
       <button type="button" class="twd-filter-btn" onclick="setTWDealsCategory('哩程', this)" style="border: 1px solid #d1d5db; background: #fff; color: #4b5563; padding: 5px 12px; border-radius: 6px; font-size: 12.5px; cursor: pointer;">✈️ 航空哩程加碼</button>
       <button type="button" class="twd-filter-btn" onclick="setTWDealsCategory('信用卡', this)" style="border: 1px solid #d1d5db; background: #fff; color: #4b5563; padding: 5px 12px; border-radius: 6px; font-size: 12.5px; cursor: pointer;">💳 信用卡＆折扣碼</button>
+      <button type="button" class="twd-filter-btn" onclick="setTWDealsCategory('限量登錄', this)" style="border: 1px solid #7c3aed; background: #ede9fe; color: #5b21b6; padding: 5px 12px; border-radius: 6px; font-size: 12.5px; cursor: pointer; font-weight: bold;">⏰ 12月限量登錄</button>
       <button type="button" class="twd-filter-btn" onclick="setTWDealsCategory('集章', this)" style="border: 1px solid #f59e0b; background: #fffbeb; color: #b45309; padding: 5px 12px; border-radius: 6px; font-size: 12.5px; cursor: pointer; font-weight: bold;">🎁 集章抽獎</button>
-      <button type="button" class="twd-filter-btn" onclick="setTWDealsCategory('返利', this)" style="border: 1px solid #0284c7; background: #f0f9ff; color: #0369a1; padding: 5px 12px; border-radius: 6px; font-size: 12.5px; cursor: pointer; font-weight: bold;">💰 返利推薦</button>
+      <button type="button" class="twd-filter-btn" onclick="setTWDealsCategory('返利', this)" style="border: 1px solid #f43f5e; background: #ffe4e6; color: #be123c; padding: 5px 12px; border-radius: 6px; font-size: 12.5px; cursor: pointer; font-weight: bold;">🎉 推薦註冊領回饋</button>
     </div>
   </div>
 
@@ -341,10 +342,82 @@
           </td>
         </tr>
 
-        <!-- ==================== 【獨立色系區塊 1：集章／簽到／抽獎活動】 ==================== -->
-        <!-- 17. LINE 社群集四章抽獎活動 -->
+        <!-- ==================== 【獨立色系區塊 1：12月限量登錄活動】 ==================== -->
+        <!-- 17. 12/1 00:00 零點開搶 -->
+        <tr data-cat="限量登錄 信用卡 旅遊" style="background: linear-gradient(90deg, #f5f3ff 0%, #ede9fe 100%); border-top: 2px solid #7c3aed;">
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #ddd6fe; font-weight: bold; color: #6d28d9;">17</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #ddd6fe;">
+            <span style="background: #ede9fe; color: #5b21b6; border: 1px solid #7c3aed; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">⏰ 限量登錄</span>
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #ddd6fe; font-weight: 700; color: #4c1d95;">
+            12/1 零點開搶・旅遊碼＆富邦 Costco
+          </td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #ddd6fe;">
+            <span style="background: #7c3aed; color: #ffffff; padding: 2px 8px; border-radius: 4px; font-size: 11.5px; font-weight: bold;">12/1 00:00 開搶</span>
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #ddd6fe; color: #4c1d95; line-height: 1.6;">
+            • <strong>Klook／KKday 專屬優惠碼：</strong>12/1 凌晨 00:00 準時釋出限量旅遊折扣碼。<br>
+            • <strong>富邦 Costco 聯名卡：</strong>12/1 00:00 開放登錄<strong>海外消費最高 5% 回饋</strong>活動（名額有限先搶先贏）。
+          </td>
+        </tr>
+
+        <!-- 18. 12/1 09:00 & 每日時段開搶（JCB 悠遊卡 + 餐飲半價） -->
+        <tr data-cat="限量登錄 信用卡" style="background: linear-gradient(90deg, #f5f3ff 0%, #ede9fe 100%);">
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #ddd6fe; font-weight: bold; color: #6d28d9;">18</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #ddd6fe;">
+            <span style="background: #ede9fe; color: #5b21b6; border: 1px solid #7c3aed; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">⏰ 限量登錄</span>
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #ddd6fe; font-weight: 700; color: #4c1d95;">
+            JCB 悠遊卡 10% ＆ 餐飲優惠券開搶
+          </td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #ddd6fe;">
+            <span style="background: #7c3aed; color: #ffffff; padding: 2px 8px; border-radius: 4px; font-size: 11.5px; font-weight: bold;">09:00 / 10:30 / 14:00</span>
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #ddd6fe; color: #4c1d95; line-height: 1.6;">
+            1️⃣ <strong>09:00 開搶（共三梯次）：</strong>JCB 悠遊聯名卡自動加值 <strong>10% 回饋</strong>（每月加值滿 500 元拿 50 元，<strong>12/1、12/11、12/21 上午 9 點</strong>各開放 12,500 名）。<br>
+            2️⃣ <strong>10:30／14:00／15:00 時段開搶：</strong>星巴克大杯飲品半價券（<strong>10:30</strong>）、韓系餐廳折 50 元（<strong>14:00</strong>）、日系餐廳折 50 元（<strong>15:00</strong>）。
+          </td>
+        </tr>
+
+        <!-- 19. 12/18 16:00 富邦 J 卡日本交通卡 -->
+        <tr data-cat="限量登錄 信用卡 旅遊" style="background: linear-gradient(90deg, #f5f3ff 0%, #ede9fe 100%);">
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #ddd6fe; font-weight: bold; color: #6d28d9;">19</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #ddd6fe;">
+            <span style="background: #ede9fe; color: #5b21b6; border: 1px solid #7c3aed; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">⏰ 限量登錄</span>
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #ddd6fe; font-weight: 700; color: #4c1d95;">
+            富邦 J 卡・日本三大交通卡最高 10%
+          </td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #ddd6fe;">
+            <span style="background: #7c3aed; color: #ffffff; padding: 2px 8px; border-radius: 4px; font-size: 11.5px; font-weight: bold;">12/18 16:00 登錄</span>
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #ddd6fe; color: #4c1d95; line-height: 1.6;">
+            <strong>12/18 下午 16:00</strong> 開放限量登錄！刷富邦 J 卡儲值或消費日本三大交通卡（Suica 西瓜卡、PASMO、ICOCA），享<strong>最高 10% 回饋</strong>。
+          </td>
+        </tr>
+
+        <!-- 20. 12/23 & 12/30 富邦 J 卡日韓泰 ＆ 玉山銀行秋冬旅遊季 -->
+        <tr data-cat="限量登錄 信用卡 旅遊" style="background: linear-gradient(90deg, #f5f3ff 0%, #ede9fe 100%);">
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #ddd6fe; font-weight: bold; color: #6d28d9;">20</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #ddd6fe;">
+            <span style="background: #ede9fe; color: #5b21b6; border: 1px solid #7c3aed; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">⏰ 限量登錄</span>
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #ddd6fe; font-weight: 700; color: #4c1d95;">
+            富邦 J 卡日韓泰 ＆ 玉山秋冬旅遊季
+          </td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #ddd6fe;">
+            <span style="background: #7c3aed; color: #ffffff; padding: 2px 8px; border-radius: 4px; font-size: 11.5px; font-weight: bold;">12/23・12/30 登錄</span>
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #ddd6fe; color: #4c1d95; line-height: 1.6;">
+            • <strong>富邦 J 卡日韓泰加碼活動：</strong><strong>12/23 16:00</strong> 準時開放限量登錄。<br>
+            • <strong>玉山銀行（秋冬旅遊季）：</strong>於指定旅遊通路刷卡滿額並完成登錄（<strong>12/23 17:00 開放滿額禮登錄</strong>、<strong>12/30 15:00 開放加碼禮登錄</strong>）。
+          </td>
+        </tr>
+
+        <!-- ==================== 【獨立色系區塊 2：集章／簽到／抽獎活動】 ==================== -->
+        <!-- 21. LINE 社群集四章抽獎活動 -->
         <tr data-cat="集章" style="background-color: #fffbeb; border-top: 2px solid #fcd34d;">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #fde68a; font-weight: bold; color: #b45309;">17</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #fde68a; font-weight: bold; color: #b45309;">21</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #fde68a;">
             <span style="background: #fef3c7; color: #b45309; border: 1px solid #f59e0b; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🎁 集章抽獎</span>
           </td>
@@ -360,39 +433,39 @@
           </td>
         </tr>
 
-        <!-- ==================== 【獨立色系區塊 2：返利導購 ＆ 好友推薦領回饋】 ==================== -->
-        <!-- 18. Klook 客路 × TopCashback -->
-        <tr data-cat="返利 旅遊" style="background-color: #f0f9ff; border-top: 2px solid #7dd3fc;">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #bae6fd; font-weight: bold; color: #0369a1;">18</td>
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #bae6fd;">
-            <span style="background: #e0f2fe; color: #0369a1; border: 1px solid #0284c7; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">💰 返利導購</span>
+        <!-- ==================== 【獨立明亮色系區塊 3：返利導購 ＆ 推薦註冊領回饋】 ==================== -->
+        <!-- 22. Klook 客路 × TopCashback -->
+        <tr data-cat="返利 旅遊" style="background: linear-gradient(90deg, #fff1f2 0%, #ffe4e6 100%); border-top: 2px solid #f43f5e;">
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #fecdd3; font-weight: bold; color: #e11d48;">22</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #fecdd3;">
+            <span style="background: #ffe4e6; color: #be123c; border: 1px solid #f43f5e; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">💰 返利導購</span>
           </td>
-          <td style="padding: 12px; border-bottom: 1px solid #bae6fd; font-weight: 700; color: #0c4a6e;">
-            <a href="https://www.topcashback.co.uk/ref/s875261" target="_blank" rel="nofollow ugc noreferrer noopener" style="color: #0369a1; text-decoration: underline;">Klook 客路 × TopCashback</a>
+          <td style="padding: 12px; border-bottom: 1px solid #fecdd3; font-weight: 700; color: #9f1239;">
+            <a href="https://www.topcashback.co.uk/ref/s875261" target="_blank" rel="nofollow ugc noreferrer noopener" style="color: #be123c; text-decoration: underline;">Klook 客路 × TopCashback</a>
           </td>
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #bae6fd;">
-            <span style="background: #0284c7; color: #ffffff; padding: 2px 8px; border-radius: 4px; font-size: 11.5px; font-weight: bold;">最高 13% 回饋</span>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #fecdd3;">
+            <span style="background: #f43f5e; color: #ffffff; padding: 3px 9px; border-radius: 4px; font-size: 11.5px; font-weight: bold; box-shadow: 0 1px 3px rgba(244,63,94,0.3);">最高 13% 回饋</span>
           </td>
-          <td style="padding: 12px; border-bottom: 1px solid #bae6fd; color: #0c4a6e; line-height: 1.6;">
-            透過 <a href="https://www.topcashback.co.uk/ref/s875261" target="_blank" rel="nofollow ugc noreferrer noopener" style="color: #0369a1; font-weight: 700; text-decoration: underline;">TopCashback 英國站導購</a> 至 Klook 預訂景點門票、交通周遊券或一日遊行程，享有高達 <strong>13% 現金返利</strong>！
+          <td style="padding: 12px; border-bottom: 1px solid #fecdd3; color: #881337; line-height: 1.65;">
+            透過 <a href="https://www.topcashback.co.uk/ref/s875261" target="_blank" rel="nofollow ugc noreferrer noopener" style="color: #be123c; font-weight: 700; text-decoration: underline;">TopCashback 英國站導購</a> 至 Klook 預訂景點門票、交通周遊券或一日遊行程，享有高達 <strong>13% 現金返利</strong>！
           </td>
         </tr>
 
-        <!-- 19. TopCashback ＆ Klook 好友推薦領回饋 -->
-        <tr data-cat="返利 旅遊" style="background-color: #f0f9ff;">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #bae6fd; font-weight: bold; color: #0369a1;">19</td>
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #bae6fd;">
-            <span style="background: #e0f2fe; color: #0369a1; border: 1px solid #0284c7; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🤝 推薦好康</span>
+        <!-- 23. TopCashback ＆ Klook 好友推薦領回饋 -->
+        <tr data-cat="返利 旅遊" style="background: linear-gradient(90deg, #fff1f2 0%, #ffe4e6 100%);">
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #fecdd3; font-weight: bold; color: #e11d48;">23</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #fecdd3;">
+            <span style="background: #ffe4e6; color: #be123c; border: 1px solid #f43f5e; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🎉 推薦註冊</span>
           </td>
-          <td style="padding: 12px; border-bottom: 1px solid #bae6fd; font-weight: 700; color: #0c4a6e;">
+          <td style="padding: 12px; border-bottom: 1px solid #fecdd3; font-weight: 700; color: #9f1239;">
             TopCashback ＆ Klook 專屬推薦連結
           </td>
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #bae6fd;">
-            <span style="background: #0369a1; color: #ffffff; padding: 2px 8px; border-radius: 4px; font-size: 11.5px; font-weight: bold;">新戶註冊領回饋</span>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #fecdd3;">
+            <span style="background: #f43f5e; color: #ffffff; padding: 3px 9px; border-radius: 4px; font-size: 11.5px; font-weight: bold; box-shadow: 0 1px 3px rgba(244,63,94,0.3);">新戶註冊領回饋</span>
           </td>
-          <td style="padding: 12px; border-bottom: 1px solid #bae6fd; color: #0c4a6e; line-height: 1.6;">
-            1️⃣ <strong>TCB 英國返利網推薦：</strong>使用 <a href="https://www.topcashback.co.uk/ref/s875261" target="_blank" rel="nofollow ugc noreferrer noopener" style="color: #0369a1; font-weight: 700; text-decoration: underline;">TopCashback 專屬推薦連結</a> 註冊，享新戶<strong>£10 英鎊獎勵金</strong>＋網購訂房高額現金回饋！<br>
-            2️⃣ <strong>Klook 客路推薦領回饋：</strong>使用 <a href="https://www.klook.com/zh-TW/invite/EY37LK?c=TWD&utm_source=link-input-copy&utm_medium=link-input-copy&utm_campaign=platform-share" target="_blank" rel="nofollow ugc noreferrer noopener" style="color: #0369a1; font-weight: 700; text-decoration: underline;">Klook 好友推薦連結（推薦碼 EY37LK）</a> 註冊，直接領取新戶旅遊折價券回饋！
+          <td style="padding: 12px; border-bottom: 1px solid #fecdd3; color: #881337; line-height: 1.65;">
+            1️⃣ <strong>TCB 英國返利網推薦：</strong>使用 <a href="https://www.topcashback.co.uk/ref/s875261" target="_blank" rel="nofollow ugc noreferrer noopener" style="color: #be123c; font-weight: 700; text-decoration: underline;">TopCashback 專屬推薦連結</a> 註冊，享新戶 <strong>£10 英鎊獎勵金</strong>＋網購訂房高額現金回饋！<br>
+            2️⃣ <strong>Klook 客路推薦領回饋：</strong>使用 <a href="https://www.klook.com/zh-TW/invite/EY37LK?c=TWD&utm_source=link-input-copy&utm_medium=link-input-copy&utm_campaign=platform-share" target="_blank" rel="nofollow ugc noreferrer noopener" style="color: #be123c; font-weight: 700; text-decoration: underline;">Klook 好友推薦連結（推薦碼 EY37LK）</a> 註冊，直接領取新戶旅遊折價券回饋！
           </td>
         </tr>
       </tbody>
@@ -402,7 +475,7 @@
   <!-- 【底部貼心提示與延伸閱讀推薦】 -->
   <div style="background: #f6faf7; border: 1px solid #bbf7d0; border-top: none; border-radius: 0 0 12px 12px; padding: 14px 16px; box-sizing: border-box; font-size: 13px; color: #166534; line-height: 1.6;">
     <div>
-      💡 <strong>使用提醒：</strong>航空哩程加碼（如國泰亞洲萬里通）及信用卡權益活動（如國泰 CUBE 秋日遊）多需<strong>「先至活動頁面或 APP 完成登記/領券」</strong>才符合回饋計算資格，建議在消費或轉點前先完成登錄步驟！
+      💡 <strong>使用提醒：</strong>航空哩程加碼（如國泰亞洲萬里通）及信用卡權益活動（如國泰 CUBE、富邦 J 卡、玉山銀行）多需<strong>「先至活動頁面或 APP 完成登記/領券」</strong>才符合回饋計算資格，建議設好鬧鐘準時登錄！
     </div>
     <div style="margin-top: 10px; padding-top: 10px; border-top: 1px dashed #bbf7d0;">
       🇬🇧 <strong>延伸閱讀推薦：</strong><a href="https://s875261.pixnet.net/blog/posts/965884301709099750" target="_blank" style="color: #15803d; font-weight: 700; text-decoration: underline;">【英國優惠總整理】2026 年 11 月最新優惠：黑五折扣、美妝保健、旅遊機票、Amazon 優惠碼＋Owala 特惠一次看！</a>
@@ -472,16 +545,21 @@ function setTWDealsCategory(cat, el) {
     btn.style.fontWeight = 'normal';
     btn.style.borderColor = '#d1d5db';
   });
-  if (cat === '集章') {
+  if (cat === '限量登錄') {
+    el.style.background = '#ede9fe';
+    el.style.color = '#5b21b6';
+    el.style.fontWeight = 'bold';
+    el.style.borderColor = '#7c3aed';
+  } else if (cat === '集章') {
     el.style.background = '#fef3c7';
     el.style.color = '#b45309';
     el.style.fontWeight = 'bold';
     el.style.borderColor = '#f59e0b';
   } else if (cat === '返利') {
-    el.style.background = '#e0f2fe';
-    el.style.color = '#0369a1';
+    el.style.background = '#ffe4e6';
+    el.style.color = '#be123c';
     el.style.fontWeight = 'bold';
-    el.style.borderColor = '#0284c7';
+    el.style.borderColor = '#f43f5e';
   } else {
     el.style.background = '#dcfce7';
     el.style.color = '#166534';
