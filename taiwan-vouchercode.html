@@ -4,7 +4,7 @@
   <!-- 表格頂部標題與工具橫幅 -->
   <div style="background-color: #e3f5ea; color: #1e7f4f; padding: 12px 18px; border-radius: 12px 12px 0 0; border: 1px solid #bbf7d0; border-bottom: none; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
     <div style="font-weight: 800; font-size: 18px; letter-spacing: 0.8px; display: flex; align-items: center; gap: 6px;">
-      🇹🇼 台灣最新優惠情報站（旅遊・哩程・信用卡優惠碼） ///2026.11.29更新///
+      🇹🇼 台灣最新優惠情報站（旅遊・哩程・信用卡優惠碼） ///2026.11.30更新///
     </div>
     
     <!-- 一鍵列印按鈕 -->
@@ -18,7 +18,7 @@
   <div class="print-hide-block" style="background: #f6faf7; border: 1px solid #bbf7d0; border-bottom: none; padding: 12px 14px; display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: center;">
     <!-- 搜尋框 -->
     <div style="flex: 1 1 240px;">
-      <input type="text" id="twDealsSearch" placeholder="🔍 搜尋關鍵字、折扣碼或品牌（如: CUBE、JAL、ANA、星宇、長榮、集章）..." onkeyup="filterTWDealsTable()"
+      <input type="text" id="twDealsSearch" placeholder="🔍 搜尋關鍵字、折扣碼或品牌（如: CUBE、JAL、ANA、星宇、雄獅、集章）..." onkeyup="filterTWDealsTable()"
         style="width: 100%; padding: 8px 12px; border: 1px solid #d1d5db; border-radius: 6px; font-size: 13px; outline: none; box-sizing: border-box; background: #fff;">
     </div>
     <!-- 分類快選按鈕 -->
@@ -49,9 +49,27 @@
       </thead>
       <tbody>
         <!-- ==================== 【旅遊類】 ==================== -->
-        <!-- 1. Taiwan Pass 台鐵版 -->
+        <!-- 1. 雄獅旅遊 × 星宇航空促銷（新增） -->
         <tr data-cat="旅遊">
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">1</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
+            <span style="background: #dcfce7; color: #166534; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🛫 機票促銷</span>
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; font-weight: 700; color: #1e3a8a;">
+            <a href="https://event.liontravel.com/zh-tw/starlux-airlines/activity" target="_blank" rel="noopener" style="color: #1d4ed8; text-decoration: underline;">雄獅旅遊 × 星宇航空促銷</a>
+          </td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
+            <span style="background: #fee2e2; color: #991b1b; padding: 2px 7px; border-radius: 4px; font-size: 11.5px; font-weight: bold;">12/1 買1送1</span>
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; color: #374151; line-height: 1.6;">
+            <strong>熊本、香港來回 2,888 元起</strong>！<strong>12/1 開搶雪梨、東京機票買 1 送 1</strong>，購買日本機票再加碼送<strong>免費 eSIM 吃到飽</strong>！<br>
+            🔗 <strong>活動網址：</strong><a href="https://event.liontravel.com/zh-tw/starlux-airlines/activity" target="_blank" rel="noopener" style="color: #15803d; font-weight: 600; text-decoration: underline;">立即前往雄獅×星宇活動頁面搶購</a>
+          </td>
+        </tr>
+
+        <!-- 2. Taiwan Pass 台鐵版 -->
+        <tr data-cat="旅遊">
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">2</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
             <span style="background: #dcfce7; color: #166534; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🚄 旅遊交通</span>
           </td>
@@ -67,9 +85,9 @@
           </td>
         </tr>
 
-        <!-- 2. 雙北公車 399 定期票 -->
+        <!-- 3. 雙北公車 399 定期票 -->
         <tr data-cat="旅遊">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">2</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">3</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
             <span style="background: #dcfce7; color: #166534; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🚌 旅遊交通</span>
           </td>
@@ -84,9 +102,9 @@
           </td>
         </tr>
 
-        <!-- 3. 台鐵假期開賣 -->
+        <!-- 4. 台鐵假期開賣 -->
         <tr data-cat="旅遊">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">3</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">4</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
             <span style="background: #dcfce7; color: #166534; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🚂 旅遊交通</span>
           </td>
@@ -101,9 +119,9 @@
           </td>
         </tr>
 
-        <!-- 4. 國旅住宿補助 -->
+        <!-- 5. 國旅住宿補助 -->
         <tr data-cat="旅遊">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">4</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">5</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
             <span style="background: #dcfce7; color: #166534; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🏨 住宿補助</span>
           </td>
@@ -119,9 +137,9 @@
           </td>
         </tr>
 
-        <!-- 5. 台中 $200 台中亮點券 -->
+        <!-- 6. 台中 $200 台中亮點券 -->
         <tr data-cat="旅遊">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">5</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">6</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
             <span style="background: #dcfce7; color: #166534; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🎟️ 旅遊消費券</span>
           </td>
@@ -136,9 +154,9 @@
           </td>
         </tr>
 
-        <!-- 6. 星宇航空 2026 ITF 延長促銷 -->
+        <!-- 7. 星宇航空 2026 ITF 延長促銷 -->
         <tr data-cat="旅遊">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">6</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">7</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
             <span style="background: #dcfce7; color: #166534; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🛫 機票促銷</span>
           </td>
@@ -153,9 +171,9 @@
           </td>
         </tr>
 
-        <!-- 7. Klook 歐洲火車通行證年末促銷 -->
+        <!-- 8. Klook 歐洲火車通行證年末促銷 -->
         <tr data-cat="旅遊">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">7</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">8</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
             <span style="background: #dcfce7; color: #166534; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🚆 歐洲鐵路</span>
           </td>
@@ -171,9 +189,9 @@
         </tr>
 
         <!-- ==================== 【哩程類】 ==================== -->
-        <!-- 8. ANA Black Friday 半價換機票（標註已結束） -->
+        <!-- 9. ANA Black Friday 半價換機票（標註已結束） -->
         <tr data-cat="哩程" style="background-color: #fafafa; color: #6b7280;">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">8</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">9</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
             <span style="background: #e5e7eb; color: #4b5563; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">✈️ 航空哩程</span>
           </td>
@@ -190,9 +208,9 @@
           </td>
         </tr>
 
-        <!-- 9. 國泰「亞洲萬里通」年終雙重隱藏加碼 -->
+        <!-- 10. 國泰「亞洲萬里通」年終雙重隱藏加碼 -->
         <tr data-cat="哩程">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">9</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">10</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
             <span style="background: #dbeafe; color: #1e40af; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">✈️ 航空哩程</span>
           </td>
@@ -209,9 +227,9 @@
           </td>
         </tr>
 
-        <!-- 10. 長榮航空「無限萬哩遊」11月限時加碼 -->
+        <!-- 11. 長榮航空「無限萬哩遊」11月限時加碼 -->
         <tr data-cat="哩程">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">10</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">11</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
             <span style="background: #dbeafe; color: #1e40af; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">✈️ 航空哩程</span>
           </td>
@@ -227,9 +245,9 @@
           </td>
         </tr>
 
-        <!-- 11. 長榮航空攜手現金回饋平台ShopBack -->
+        <!-- 12. 長榮航空攜手現金回饋平台ShopBack -->
         <tr data-cat="哩程">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">11</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">12</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
             <span style="background: #dbeafe; color: #1e40af; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">✈️ 航空哩程</span>
           </td>
@@ -246,9 +264,9 @@
           </td>
         </tr>
 
-        <!-- 12. 國泰小樹點換 JAL 哩程加贈 30%（新增相關文章） -->
+        <!-- 13. 國泰小樹點換 JAL 哩程加贈 30% -->
         <tr data-cat="哩程 信用卡">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">12</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">13</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
             <span style="background: #dbeafe; color: #1e40af; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">✈️ 航空哩程</span>
           </td>
@@ -265,9 +283,9 @@
         </tr>
 
         <!-- ==================== 【信用卡類】 ==================== -->
-        <!-- 13. 國泰 CUBE x 可樂旅遊 JR 折扣碼 -->
+        <!-- 14. 國泰 CUBE x 可樂旅遊 JR 折扣碼 -->
         <tr data-cat="信用卡 旅遊">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">13</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">14</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
             <span style="background: #f3e8ff; color: #6b21a8; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">💳 信用卡優惠</span>
           </td>
@@ -286,9 +304,9 @@
           </td>
         </tr>
 
-        <!-- 14. 國泰 CUBE 卡「秋日遊」最高 10% -->
+        <!-- 15. 國泰 CUBE 卡「秋日遊」最高 10% -->
         <tr data-cat="信用卡 旅遊">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">14</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">15</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
             <span style="background: #f3e8ff; color: #6b21a8; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">💳 信用卡優惠</span>
           </td>
@@ -305,9 +323,9 @@
           </td>
         </tr>
 
-        <!-- 15. 國泰小樹點換 Agoda VIP 鑽石會員 -->
+        <!-- 16. 國泰小樹點換 Agoda VIP 鑽石會員 -->
         <tr data-cat="信用卡 旅遊">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">15</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">16</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
             <span style="background: #f3e8ff; color: #6b21a8; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">💳 信用卡優惠</span>
           </td>
@@ -323,9 +341,9 @@
         </tr>
 
         <!-- ==================== 【獨立色系區塊：集章／簽到／抽獎活動】 ==================== -->
-        <!-- 16. LINE 社群集四章抽獎活動 -->
+        <!-- 17. LINE 社群集四章抽獎活動 -->
         <tr data-cat="集章" style="background-color: #fffbeb; border-top: 2px solid #fcd34d;">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #fde68a; font-weight: bold; color: #b45309;">16</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #fde68a; font-weight: bold; color: #b45309;">17</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #fde68a;">
             <span style="background: #fef3c7; color: #b45309; border: 1px solid #f59e0b; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🎁 集章抽獎</span>
           </td>
