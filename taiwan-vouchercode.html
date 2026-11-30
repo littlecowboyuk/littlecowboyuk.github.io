@@ -18,7 +18,7 @@
   <div class="print-hide-block" style="background: #f6faf7; border: 1px solid #bbf7d0; border-bottom: none; padding: 12px 14px; display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: center;">
     <!-- 搜尋框 -->
     <div style="flex: 1 1 240px;">
-      <input type="text" id="twDealsSearch" placeholder="🔍 搜尋關鍵字、折扣碼或品牌（如: CUBE、JAL、ANA、星宇、雄獅、集章）..." onkeyup="filterTWDealsTable()"
+      <input type="text" id="twDealsSearch" placeholder="🔍 搜尋關鍵字、折扣碼或品牌（如: CUBE、JAL、星宇、雄獅、Klook、TopCashback）..." onkeyup="filterTWDealsTable()"
         style="width: 100%; padding: 8px 12px; border: 1px solid #d1d5db; border-radius: 6px; font-size: 13px; outline: none; box-sizing: border-box; background: #fff;">
     </div>
     <!-- 分類快選按鈕 -->
@@ -27,7 +27,8 @@
       <button type="button" class="twd-filter-btn" onclick="setTWDealsCategory('旅遊', this)" style="border: 1px solid #d1d5db; background: #fff; color: #4b5563; padding: 5px 12px; border-radius: 6px; font-size: 12.5px; cursor: pointer;">🚄 旅遊交通住宿</button>
       <button type="button" class="twd-filter-btn" onclick="setTWDealsCategory('哩程', this)" style="border: 1px solid #d1d5db; background: #fff; color: #4b5563; padding: 5px 12px; border-radius: 6px; font-size: 12.5px; cursor: pointer;">✈️ 航空哩程加碼</button>
       <button type="button" class="twd-filter-btn" onclick="setTWDealsCategory('信用卡', this)" style="border: 1px solid #d1d5db; background: #fff; color: #4b5563; padding: 5px 12px; border-radius: 6px; font-size: 12.5px; cursor: pointer;">💳 信用卡＆折扣碼</button>
-      <button type="button" class="twd-filter-btn" onclick="setTWDealsCategory('集章', this)" style="border: 1px solid #f59e0b; background: #fffbeb; color: #b45309; padding: 5px 12px; border-radius: 6px; font-size: 12.5px; cursor: pointer; font-weight: bold;">🎁 集章抽獎活動</button>
+      <button type="button" class="twd-filter-btn" onclick="setTWDealsCategory('集章', this)" style="border: 1px solid #f59e0b; background: #fffbeb; color: #b45309; padding: 5px 12px; border-radius: 6px; font-size: 12.5px; cursor: pointer; font-weight: bold;">🎁 集章抽獎</button>
+      <button type="button" class="twd-filter-btn" onclick="setTWDealsCategory('返利', this)" style="border: 1px solid #0284c7; background: #f0f9ff; color: #0369a1; padding: 5px 12px; border-radius: 6px; font-size: 12.5px; cursor: pointer; font-weight: bold;">💰 返利推薦</button>
     </div>
   </div>
 
@@ -49,7 +50,7 @@
       </thead>
       <tbody>
         <!-- ==================== 【旅遊類】 ==================== -->
-        <!-- 1. 雄獅旅遊 × 星宇航空促銷（新增） -->
+        <!-- 1. 雄獅旅遊 × 星宇航空促銷 -->
         <tr data-cat="旅遊">
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">1</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
@@ -340,7 +341,7 @@
           </td>
         </tr>
 
-        <!-- ==================== 【獨立色系區塊：集章／簽到／抽獎活動】 ==================== -->
+        <!-- ==================== 【獨立色系區塊 1：集章／簽到／抽獎活動】 ==================== -->
         <!-- 17. LINE 社群集四章抽獎活動 -->
         <tr data-cat="集章" style="background-color: #fffbeb; border-top: 2px solid #fcd34d;">
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #fde68a; font-weight: bold; color: #b45309;">17</td>
@@ -356,6 +357,42 @@
           <td style="padding: 12px; border-bottom: 1px solid #fde68a; color: #78350f; line-height: 1.6;">
             參加 LINE 社群線上<strong>集章／簽到／抽獎活動</strong>（至 12/9 止），集滿四個印章即可參加抽獎拿好禮！<br>
             🔗 <strong>活動網址：</strong><a href="https://ocfarmersflavor.landpress.line.me/main/" target="_blank" rel="noopener" style="color: #b45309; font-weight: 700; text-decoration: underline;">立即前往 LINE 集章活動頁面</a>
+          </td>
+        </tr>
+
+        <!-- ==================== 【獨立色系區塊 2：返利導購 ＆ 好友推薦領回饋】 ==================== -->
+        <!-- 18. Klook 客路 × TopCashback -->
+        <tr data-cat="返利 旅遊" style="background-color: #f0f9ff; border-top: 2px solid #7dd3fc;">
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #bae6fd; font-weight: bold; color: #0369a1;">18</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #bae6fd;">
+            <span style="background: #e0f2fe; color: #0369a1; border: 1px solid #0284c7; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">💰 返利導購</span>
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #bae6fd; font-weight: 700; color: #0c4a6e;">
+            <a href="https://www.topcashback.co.uk/ref/s875261" target="_blank" rel="nofollow ugc noreferrer noopener" style="color: #0369a1; text-decoration: underline;">Klook 客路 × TopCashback</a>
+          </td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #bae6fd;">
+            <span style="background: #0284c7; color: #ffffff; padding: 2px 8px; border-radius: 4px; font-size: 11.5px; font-weight: bold;">最高 13% 回饋</span>
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #bae6fd; color: #0c4a6e; line-height: 1.6;">
+            透過 <a href="https://www.topcashback.co.uk/ref/s875261" target="_blank" rel="nofollow ugc noreferrer noopener" style="color: #0369a1; font-weight: 700; text-decoration: underline;">TopCashback 英國站導購</a> 至 Klook 預訂景點門票、交通周遊券或一日遊行程，享有高達 <strong>13% 現金返利</strong>！
+          </td>
+        </tr>
+
+        <!-- 19. TopCashback ＆ Klook 好友推薦領回饋 -->
+        <tr data-cat="返利 旅遊" style="background-color: #f0f9ff;">
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #bae6fd; font-weight: bold; color: #0369a1;">19</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #bae6fd;">
+            <span style="background: #e0f2fe; color: #0369a1; border: 1px solid #0284c7; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🤝 推薦好康</span>
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #bae6fd; font-weight: 700; color: #0c4a6e;">
+            TopCashback ＆ Klook 專屬推薦連結
+          </td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #bae6fd;">
+            <span style="background: #0369a1; color: #ffffff; padding: 2px 8px; border-radius: 4px; font-size: 11.5px; font-weight: bold;">新戶註冊領回饋</span>
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #bae6fd; color: #0c4a6e; line-height: 1.6;">
+            1️⃣ <strong>TCB 英國返利網推薦：</strong>使用 <a href="https://www.topcashback.co.uk/ref/s875261" target="_blank" rel="nofollow ugc noreferrer noopener" style="color: #0369a1; font-weight: 700; text-decoration: underline;">TopCashback 專屬推薦連結</a> 註冊，享新戶<strong>£10 英鎊獎勵金</strong>＋網購訂房高額現金回饋！<br>
+            2️⃣ <strong>Klook 客路推薦領回饋：</strong>使用 <a href="https://www.klook.com/zh-TW/invite/EY37LK?c=TWD&utm_source=link-input-copy&utm_medium=link-input-copy&utm_campaign=platform-share" target="_blank" rel="nofollow ugc noreferrer noopener" style="color: #0369a1; font-weight: 700; text-decoration: underline;">Klook 好友推薦連結（推薦碼 EY37LK）</a> 註冊，直接領取新戶旅遊折價券回饋！
           </td>
         </tr>
       </tbody>
@@ -440,6 +477,11 @@ function setTWDealsCategory(cat, el) {
     el.style.color = '#b45309';
     el.style.fontWeight = 'bold';
     el.style.borderColor = '#f59e0b';
+  } else if (cat === '返利') {
+    el.style.background = '#e0f2fe';
+    el.style.color = '#0369a1';
+    el.style.fontWeight = 'bold';
+    el.style.borderColor = '#0284c7';
   } else {
     el.style.background = '#dcfce7';
     el.style.color = '#166534';
