@@ -4,7 +4,7 @@
   <!-- 表格頂部標題與工具橫幅 -->
   <div style="background-color: #e8f0fe; color: #1a4fd8; padding: 12px 18px; border-radius: 12px 12px 0 0; border: 1px solid #bfdbfe; border-bottom: none; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
     <div style="font-weight: 800; font-size: 18px; letter-spacing: 0.8px; display: flex; align-items: center; gap: 6px;">
-      🇬🇧 英國最新優惠情報站（黑五折扣・旅遊住宿・購物優惠碼） ///2026.11.30更新///
+      🇬🇧 英國最新優惠情報站（聖誕活動・旅遊住宿・購物優惠碼） ///2026.12.01更新///
     </div>
     
     <!-- 一鍵列印按鈕 -->
@@ -35,15 +35,17 @@
   <div class="print-hide-block" style="background: #f8fafc; border: 1px solid #bfdbfe; border-bottom: none; padding: 12px 14px; display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: center;">
     <!-- 搜尋框 -->
     <div style="flex: 1 1 240px;">
-      <input type="text" id="ukDealsSearch" placeholder="🔍 搜尋品牌、折扣碼或關鍵字（如: North Face、EXTRA10、REWARD35、Klook、TopCashback）..." onkeyup="filterUKDealsTable()"
+      <input type="text" id="ukDealsSearch" placeholder="🔍 搜尋品牌、折扣碼或關鍵字（如: Lidl、John Lewis、麥當勞、Trip.com、North Face）..." onkeyup="filterUKDealsTable()"
         style="width: 100%; padding: 8px 12px; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 13px; outline: none; box-sizing: border-box; background: #fff;">
     </div>
     <!-- 分類快選按鈕 -->
     <div style="display: flex; gap: 6px; flex-wrap: wrap;">
       <button type="button" class="ukd-filter-btn active" onclick="setUKDealsCategory('all', this)" style="border: 1px solid #2563eb; background: #dbeafe; color: #1e3a8a; padding: 5px 12px; border-radius: 6px; font-size: 12.5px; cursor: pointer; font-weight: bold;">全部優惠</button>
+      <button type="button" class="ukd-filter-btn" onclick="setUKDealsCategory('聖誕', this)" style="border: 1px solid #15803d; background: #dcfce7; color: #166534; padding: 5px 12px; border-radius: 6px; font-size: 12.5px; cursor: pointer; font-weight: bold;">🎄 聖誕節專區</button>
       <button type="button" class="ukd-filter-btn" onclick="setUKDealsCategory('黑五', this)" style="border: 1px solid #d1d5db; background: #fff; color: #4b5563; padding: 5px 12px; border-radius: 6px; font-size: 12.5px; cursor: pointer;">🔥 黑五特惠</button>
-      <button type="button" class="ukd-filter-btn" onclick="setUKDealsCategory('購物', this)" style="border: 1px solid #d1d5db; background: #fff; color: #4b5563; padding: 5px 12px; border-radius: 6px; font-size: 12.5px; cursor: pointer;">🛍️ 網購/美妝保健</button>
-      <button type="button" class="ukd-filter-btn" onclick="setUKDealsCategory('旅遊', this)" style="border: 1px solid #d1d5db; background: #fff; color: #4b5563; padding: 5px 12px; border-radius: 6px; font-size: 12.5px; cursor: pointer;">✈️ 旅遊/景點/住宿</button>
+      <button type="button" class="ukd-filter-btn" onclick="setUKDealsCategory('購物', this)" style="border: 1px solid #d1d5db; background: #fff; color: #4b5563; padding: 5px 12px; border-radius: 6px; font-size: 12.5px; cursor: pointer;">🛍️ 網購/美妝</button>
+      <button type="button" class="ukd-filter-btn" onclick="setUKDealsCategory('旅遊', this)" style="border: 1px solid #d1d5db; background: #fff; color: #4b5563; padding: 5px 12px; border-radius: 6px; font-size: 12.5px; cursor: pointer;">✈️ 旅遊/火車/景點</button>
+      <button type="button" class="ukd-filter-btn" onclick="setUKDealsCategory('速食', this)" style="border: 1px solid #ea580c; background: #ffedd5; color: #9a3412; padding: 5px 12px; border-radius: 6px; font-size: 12.5px; cursor: pointer; font-weight: bold;">🍔 速食優惠</button>
       <button type="button" class="ukd-filter-btn" onclick="setUKDealsCategory('返利', this)" style="border: 1px solid #f59e0b; background: #fef3c7; color: #b45309; padding: 5px 12px; border-radius: 6px; font-size: 12.5px; cursor: pointer; font-weight: bold;">🎁 推薦註冊領回饋</button>
     </div>
   </div>
@@ -65,7 +67,7 @@
         </tr>
       </thead>
       <tbody>
-        <!-- ==================== 【黑五優惠】 ==================== -->
+        <!-- ==================== 【黑五＆購物優惠】 ==================== -->
         <!-- 1. Jo Malone -->
         <tr data-cat="黑五 購物">
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">1</td>
@@ -90,30 +92,9 @@
           </td>
         </tr>
 
-        <!-- 2. Holland & Barrett -->
+        <!-- 2. The North Face UK -->
         <tr data-cat="黑五 購物">
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">2</td>
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
-            <span style="background: #fee2e2; color: #991b1b; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🔥 黑五優惠</span>
-          </td>
-          <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; font-weight: 700; color: #1e3a8a;">
-            <a href="https://www.hollandandbarrett.com/shop/offers/black-friday-deals/" target="_blank" rel="noopener" style="color: #1d4ed8; text-decoration: underline;">Holland & Barrett (H&B)</a>
-          </td>
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
-            <div style="display: inline-flex; align-items: center; gap: 4px; margin-bottom: 4px;">
-              <code style="background: #f1f5f9; color: #0f172a; padding: 2px 6px; border-radius: 4px; font-weight: bold; font-size: 12px;">BFDEAL</code>
-              <button type="button" onclick="copyUKCode(this, 'BFDEAL')" style="padding: 2px 6px; font-size: 11px; cursor: pointer; border: 1px solid #cbd5e1; border-radius: 4px; background: #fff;" title="複製折扣碼">📋</button>
-            </div>
-            <div style="font-size: 11px; color: #dc2626; font-weight: 600;">40% OFF + 再折 25% + 返利 20%</div>
-          </td>
-          <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; color: #374151; line-height: 1.6;">
-            英國國民保健品牌黑五專區最優 <strong>40% 折扣（6折）</strong>，結帳輸入優惠碼 <strong>BFDEAL</strong> 可<strong>再享額外 25% 折扣（75折）</strong>，今日再加碼 TopCashback 20% 返利！
-          </td>
-        </tr>
-
-        <!-- 3. The North Face UK -->
-        <tr data-cat="黑五 購物">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">3</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
             <span style="background: #fee2e2; color: #991b1b; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🔥 黑五優惠</span>
           </td>
@@ -132,9 +113,9 @@
           </td>
         </tr>
 
-        <!-- 4. Uniqlo UK -->
+        <!-- 3. Uniqlo UK -->
         <tr data-cat="黑五 購物">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">4</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">3</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
             <span style="background: #fee2e2; color: #991b1b; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🔥 黑五優惠</span>
           </td>
@@ -149,26 +130,9 @@
           </td>
         </tr>
 
-        <!-- 5. Owala UK -->
+        <!-- 4. Boots -->
         <tr data-cat="黑五 購物">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">5</td>
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
-            <span style="background: #fee2e2; color: #991b1b; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🔥 黑五優惠</span>
-          </td>
-          <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; font-weight: 700; color: #1e3a8a;">
-            <a href="https://owalalife.com/en-gb/" target="_blank" rel="noopener" style="color: #1d4ed8; text-decoration: underline;">Owala UK 黑五 Sale</a>
-          </td>
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
-            <span style="background: #dcfce7; color: #166534; padding: 2px 7px; border-radius: 4px; font-size: 11.5px; font-weight: bold;">11/27 - 11/30</span>
-          </td>
-          <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; color: #374151; line-height: 1.6;">
-            黑五優惠於 <strong>11/27 - 11/30</strong> 開跑！全部不鏽鋼飲口吸管水壺 <strong>20% OFF</strong>，包含人氣款、哈利波特款、聯名款皆享 8 折，難得一見的全館優惠。
-          </td>
-        </tr>
-        
-        <!-- 6. Boots -->
-        <tr data-cat="黑五 購物">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">6</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">4</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
             <span style="background: #fee2e2; color: #991b1b; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🔥 黑五優惠</span>
           </td>
@@ -183,10 +147,9 @@
           </td>
         </tr>
 
-        <!-- ==================== 【購物類】 ==================== -->
-        <!-- 7. Amazon UK -->
+        <!-- 5. Amazon UK -->
         <tr data-cat="購物">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">7</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">5</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
             <span style="background: #fef3c7; color: #92400e; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🛍️ 購物優惠</span>
           </td>
@@ -206,9 +169,9 @@
         </tr>
 
         <!-- ==================== 【旅遊 / 景點 / 住宿 / 火車類】 ==================== -->
-        <!-- 8. 全新 London Museum 倫敦博物館 -->
+        <!-- 6. 全新 London Museum 倫敦博物館 -->
         <tr data-cat="旅遊">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">8</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">6</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
             <span style="background: #dcfce7; color: #166534; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🏛️ 免費新景點</span>
           </td>
@@ -224,50 +187,44 @@
           </td>
         </tr>
 
-        <!-- 9. English Heritage 英國文化遺產年票 -->
+        <!-- 7. Trip.com 會員首次搭車優惠 UK Traincard 60% off（新增） -->
+        <tr data-cat="旅遊">
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">7</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
+            <span style="background: #dbeafe; color: #1e40af; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🚆 英國火車</span>
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; font-weight: 700; color: #1e3a8a;">
+            <a href="https://uk.trip.com/trains/uk/railcard-guide/" target="_blank" rel="noopener" style="color: #1d4ed8; text-decoration: underline;">Trip.com 會員首次搭車・UK Traincard</a>
+          </td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
+            <span style="background: #fee2e2; color: #991b1b; padding: 2px 7px; border-radius: 4px; font-size: 11.5px; font-weight: bold;">60% OFF（4折）</span>
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; color: #374151; line-height: 1.6;">
+            <strong>Trip.com 會員首次搭車優惠</strong>！購買英國火車卡 <strong>UK Traincard / Railcard 享 60% OFF（4折特惠）</strong>，搭配火車票 1/3 折扣省超多。<br>
+            🔗 <strong>活動網址：</strong><a href="https://uk.trip.com/trains/uk/railcard-guide/" target="_blank" rel="noopener" style="color: #1d4ed8; font-weight: 600; text-decoration: underline;">立即前往 Trip.com UK Traincard 優惠指南</a>
+          </td>
+        </tr>
+
+        <!-- 8. English Heritage 英國文化遺產年票（標註已結束） -->
+        <tr data-cat="旅遊" style="background-color: #fafafa; color: #6b7280;">
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">8</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
+            <span style="background: #e5e7eb; color: #4b5563; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🏰 古蹟年票</span>
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; font-weight: 700;">
+            English Heritage 英國文化遺產會員 <span style="color: #9ca3af; font-size: 12px; font-weight: normal;">（已結束）</span>
+          </td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
+            <span style="background: #6b7280; color: #ffffff; padding: 2px 8px; border-radius: 4px; font-size: 11.5px; font-weight: bold;">已結束（11/30 止）</span>
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; color: #6b7280; line-height: 1.6;">
+            優惠碼 REWARD35 加入或贈送年票享 25% OFF（活動已於 11/30 結束）。全年度無限次參觀英格蘭超過 400 處歷史古蹟（含巨石陣、惠特比修道院、多佛城堡等）。
+          </td>
+        </tr>
+
+        <!-- 9. Premier Inn × TopCashback -->
         <tr data-cat="旅遊">
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">9</td>
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
-            <span style="background: #dbeafe; color: #1e40af; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🏰 古蹟年票</span>
-          </td>
-          <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; font-weight: 700; color: #1e3a8a;">
-            English Heritage 英國文化遺產會員
-          </td>
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
-            <div style="display: inline-flex; align-items: center; gap: 4px; margin-bottom: 4px;">
-              <code style="background: #f1f5f9; color: #0f172a; padding: 2px 6px; border-radius: 4px; font-weight: bold; font-size: 12px;">REWARD35</code>
-              <button type="button" onclick="copyUKCode(this, 'REWARD35')" style="padding: 2px 6px; font-size: 11px; cursor: pointer; border: 1px solid #cbd5e1; border-radius: 4px; background: #fff;" title="複製折扣碼">📋</button>
-            </div>
-            <div style="font-size: 11px; color: #dc2626; font-weight: 600;">現折 25% OFF（至 11/30 止）</div>
-          </td>
-          <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; color: #374151; line-height: 1.6;">
-            輸入優惠碼 <strong>REWARD35</strong> 加入或贈送年票享 <strong>25% OFF（75折）</strong>！全年度無限次參觀英格蘭超過 <strong>400 處歷史古蹟</strong>（含巨石陣 Stonehenge、惠特比修道院 Whitby Abbey、多佛城堡 Dover Castle 等），另享<strong>兒童免費隨行入場</strong>與合作店家折扣。
-          </td>
-        </tr>
-
-        <!-- 10. Travelodge 飯店優惠 -->
-        <tr data-cat="旅遊">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">10</td>
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
-            <span style="background: #e0e7ff; color: #3730a3; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🏨 飯店優惠</span>
-          </td>
-          <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; font-weight: 700; color: #1e3a8a;">
-            <a href="https://www.travelodge.co.uk/hotel-deals" target="_blank" rel="noopener" style="color: #1d4ed8; text-decoration: underline;">Travelodge 英國連鎖飯店</a>
-          </td>
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
-            <span style="background: #e0e7ff; color: #3730a3; padding: 2px 7px; border-radius: 4px; font-size: 11.5px; font-weight: bold;">免碼直折 10%-30%</span>
-            <div style="font-size: 11px; color: #888; margin-top: 4px;">至 11/30 17:00 止</div>
-          </td>
-          <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; color: #374151; line-height: 1.6;">
-            預訂 <strong>2026/12/21 – 2027/03/19</strong> 指定日期住宿（聖誕跨年、一月出遊或二月 Half-term 假期），<strong>無需折扣碼</strong>官網直減：<br>
-            • 預訂 <strong>1 晚</strong>享 <strong>10% OFF（9折）</strong><br>
-            • 連續預訂 <strong>2 晚或以上</strong>（最多 14 晚），享<strong>最便宜一晚 30% OFF（7折）</strong>！
-          </td>
-        </tr>
-
-        <!-- 11. Premier Inn × TopCashback -->
-        <tr data-cat="旅遊">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">11</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
             <span style="background: #e0e7ff; color: #3730a3; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🏨 飯店返利</span>
           </td>
@@ -283,48 +240,28 @@
           </td>
         </tr>
 
-        <!-- 12. Trip.com × TopCashback 火車票 & Railcard -->
-        <tr data-cat="旅遊">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">12</td>
+        <!-- 10. Trip.com × TopCashback 火車票 & Railcard（標註黑五已結束） -->
+        <tr data-cat="旅遊" style="background-color: #fafafa; color: #6b7280;">
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">10</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
-            <span style="background: #dbeafe; color: #1e40af; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🚆 英國火車</span>
+            <span style="background: #e5e7eb; color: #4b5563; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🚆 英國火車</span>
           </td>
-          <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; font-weight: 700; color: #1e3a8a;">
-            <a href="https://www.topcashback.co.uk/ref/s875261" target="_blank" rel="nofollow ugc noreferrer noopener" style="color: #15803d; text-decoration: underline;">Trip.com × TopCashback 火車</a>
+          <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; font-weight: 700;">
+            <a href="https://www.topcashback.co.uk/ref/s875261" target="_blank" rel="nofollow ugc noreferrer noopener" style="color: #6b7280; text-decoration: underline;">Trip.com × TopCashback 火車</a>
+            <span style="color: #9ca3af; font-size: 12px; font-weight: normal;">（黑五檔期已結束）</span>
           </td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
-            <div style="display: inline-flex; align-items: center; gap: 4px; margin-bottom: 4px;">
-              <code style="background: #f1f5f9; color: #0f172a; padding: 2px 6px; border-radius: 4px; font-weight: bold; font-size: 12px;">TCBTRAIN</code>
-              <button type="button" onclick="copyUKCode(this, 'TCBTRAIN')" style="padding: 2px 6px; font-size: 11px; cursor: pointer; border: 1px solid #cbd5e1; border-radius: 4px; background: #fff;" title="複製折扣碼">📋</button>
-            </div>
-            <div style="font-size: 11px; color: #15803d; font-weight: 600;">火車票黑五 10% + Railcard 8折</div>
+            <span style="background: #6b7280; color: #ffffff; padding: 2px 8px; border-radius: 4px; font-size: 11.5px; font-weight: bold;">已結束</span>
           </td>
-          <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; color: #374151; line-height: 1.6;">
-            透過 TopCashback 英國站導購至 Trip.com 購買英國火車票享<strong>限時加碼 10% 現金回饋</strong>；購買 <strong>英國 Railcard 火車卡</strong>輸入專屬優惠碼 <strong>TCBTRAIN</strong> 享 <strong>20% OFF（8折）</strong>！<br>
+          <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; color: #6b7280; line-height: 1.6;">
+            TopCashback 導購 Trip.com 火車票 10% 回饋＋TCBTRAIN 折扣碼活動已結束（最新優惠請參考上方第 7 項 Trip.com 首次搭車 60% OFF）。<br>
             📖 相關攻略：<a href="https://s875261.pixnet.net/blog/posts/9577392588" target="_blank" rel="noopener" style="color: #1d4ed8; text-decoration: underline;">英國火車票＆Railcard 購買優惠整理包</a>
           </td>
         </tr>
 
-        <!-- 13. 中華航空 11月 Sale -->
+        <!-- 11. Klook 旅遊體驗回饋 -->
         <tr data-cat="旅遊">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">13</td>
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
-            <span style="background: #dbeafe; color: #1e40af; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">✈️ 旅遊機票</span>
-          </td>
-          <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; font-weight: 700; color: #1e3a8a;">
-            <a href="https://flights.china-airlines.com/en-gb/flights?_gl=1*xymm0g*_gcl_aw*R0NMLjE3OTU0NjQ2OTIuQ2p3S0NBaUE1WV9ZQmhCYkVpd0FLNURsN2RXaFFFV2RuMFJxbFNjczJKb3EtRVI4WEJjUThsRkpTQjI2ZTRYcmlDRW1tRmhZQkliblV4b0M4UlFRQXZEX0J3RQ..*_gcl_au*MTg1MDEzODU3Mi4xNzk1NDY0NTI4Ljc2NzQ5NDQyMy4xNzk1NDY0NTg5LjE3OTU1MDYyNzIuNTkxNzk4NzU5LjE3OTU0NjQ1ODkuMTc5NTUwNjI3Mg..*_ga*NzIwNjUzMjg2LjE3OTQ3ODEwMzI.*_ga_GF3YT47MLJ*czE3OTU1MDU4NzUkbzIkZzEkdDE3OTU1MDYyNzEkajI4JGwwJGg2MjY1MDU3ODk." target="_blank" rel="noopener" style="color: #1d4ed8; text-decoration: underline;">中華航空 UK 11月機票特惠</a>
-          </td>
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
-            <span style="background: #dbeafe; color: #1e40af; padding: 2px 7px; border-radius: 4px; font-size: 11.5px; font-weight: bold;">限時 20% OFF</span>
-          </td>
-          <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; color: #374151; line-height: 1.6;">
-            中華航空英國出發航線 11 月促銷活動，指定航班與艙等享 <strong>20% 折扣（8折）</strong>優惠。
-          </td>
-        </tr>
-
-        <!-- 14. Klook 旅遊體驗回饋 -->
-        <tr data-cat="旅遊">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">14</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">11</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
             <span style="background: #dcfce7; color: #166534; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🎫 旅遊票券</span>
           </td>
@@ -339,10 +276,131 @@
           </td>
         </tr>
 
-        <!-- ==================== 【獨立明亮色系區塊：推薦註冊領回饋】 ==================== -->
-        <!-- 15. TopCashback ＆ Klook 好友推薦領回饋 -->
+        <!-- ==================== 【獨立色系區塊 1：聖誕節倒數優惠專區】 ==================== -->
+        <!-- 12. John Lewis 聖誕月曆 -->
+        <tr data-cat="聖誕 購物" style="background: linear-gradient(90deg, #f0fdf4 0%, #dcfce7 100%); border-top: 2px solid #16a34a;">
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #bbf7d0; font-weight: bold; color: #15803d;">12</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #bbf7d0;">
+            <span style="background: #dcfce7; color: #166534; border: 1px solid #16a34a; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🎄 聖誕月曆</span>
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #bbf7d0; font-weight: 700; color: #14532d;">
+            John Lewis 12 Treats of Christmas
+          </td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #bbf7d0;">
+            <span style="background: #16a34a; color: #ffffff; padding: 2px 8px; border-radius: 4px; font-size: 11.5px; font-weight: bold;">12/1 – 12/12</span>
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #bbf7d0; color: #14532d; line-height: 1.6;">
+            John Lewis 聖誕月曆活動開跑！<strong>12 月 1 日開始連續 12 天</strong>，每天登入 App 可解鎖一項「<strong>12 Treats of Christmas</strong>」免費好禮或品牌專屬折扣。
+          </td>
+        </tr>
+
+        <!-- 13. Lidl Plus 聖誕每日禮盒 -->
+        <tr data-cat="聖誕 購物" style="background: linear-gradient(90deg, #f0fdf4 0%, #dcfce7 100%);">
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #bbf7d0; font-weight: bold; color: #15803d;">13</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #bbf7d0;">
+            <span style="background: #dcfce7; color: #166534; border: 1px solid #16a34a; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🎄 聖誕月曆</span>
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #bbf7d0; font-weight: 700; color: #14532d;">
+            Lidl Plus 每日聖誕驚喜禮盒
+          </td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #bbf7d0;">
+            <span style="background: #16a34a; color: #ffffff; padding: 2px 8px; border-radius: 4px; font-size: 11.5px; font-weight: bold;">12/1 – 12/24</span>
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #bbf7d0; color: #14532d; line-height: 1.6;">
+            <strong>12 月 1 日 – 24 日</strong>期間，每天打開 Lidl Plus App 點擊每日禮盒，可領取當日限定優惠券，包含<strong>免費聖誕點心、£5 購物折價券或 £1 Terry's 巧克力橘子</strong>等（需當日點擊領取）。
+          </td>
+        </tr>
+
+        <!-- 14. Co-op 聖誕轉盤遊戲 -->
+        <tr data-cat="聖誕 購物" style="background: linear-gradient(90deg, #f0fdf4 0%, #dcfce7 100%);">
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #bbf7d0; font-weight: bold; color: #15803d;">14</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #bbf7d0;">
+            <span style="background: #dcfce7; color: #166534; border: 1px solid #16a34a; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🎄 聖誕轉盤</span>
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #bbf7d0; font-weight: 700; color: #14532d;">
+            Co-op「Spin To Win」轉盤遊戲
+          </td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #bbf7d0;">
+            <span style="background: #16a34a; color: #ffffff; padding: 2px 8px; border-radius: 4px; font-size: 11.5px; font-weight: bold;">12/1 – 12/12</span>
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #bbf7d0; color: #14532d; line-height: 1.6;">
+            <strong>12 月 1 日 – 12 日</strong>推出為期 12 天的「<strong>Spin To Win</strong>」轉盤遊戲，每日登入轉盤有機會獲得<strong>免費商品或購物折扣</strong>。
+          </td>
+        </tr>
+
+        <!-- 15. Sainsbury's Nectar 聖誕挑戰 -->
+        <tr data-cat="聖誕 購物" style="background: linear-gradient(90deg, #f0fdf4 0%, #dcfce7 100%);">
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #bbf7d0; font-weight: bold; color: #15803d;">15</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #bbf7d0;">
+            <span style="background: #dcfce7; color: #166534; border: 1px solid #16a34a; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🎄 聖誕積分</span>
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #bbf7d0; font-weight: 700; color: #14532d;">
+            Sainsbury's「Count Up To Christmas」
+          </td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #bbf7d0;">
+            <span style="background: #16a34a; color: #ffffff; padding: 2px 8px; border-radius: 4px; font-size: 11.5px; font-weight: bold;">12 月期間</span>
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #bbf7d0; color: #14532d; line-height: 1.6;">
+            Nectar 會員可在 App 參加「<strong>Count Up To Christmas</strong>」挑戰解鎖額外積分與優惠；此外 <strong>Sainsbury's Magazine</strong> 也有 12 天的線上聖誕抽獎活動。
+          </td>
+        </tr>
+
+        <!-- 16. Aldi 24 天聖誕抽獎 -->
+        <tr data-cat="聖誕 購物" style="background: linear-gradient(90deg, #f0fdf4 0%, #dcfce7 100%);">
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #bbf7d0; font-weight: bold; color: #15803d;">16</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #bbf7d0;">
+            <span style="background: #dcfce7; color: #166534; border: 1px solid #16a34a; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🎄 聖誕抽獎</span>
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #bbf7d0; font-weight: 700; color: #14532d;">
+            Aldi 24 天聖誕抽獎活動
+          </td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #bbf7d0;">
+            <span style="background: #16a34a; color: #ffffff; padding: 2px 8px; border-radius: 4px; font-size: 11.5px; font-weight: bold;">12/1 – 12/24</span>
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #bbf7d0; color: #14532d; line-height: 1.6;">
+            <strong>12 月 1 日 – 24 日</strong> Aldi 推出 24 天聖誕抽獎活動，每日參加有機會贏得<strong>最高 £100 的購物金回饋</strong>！
+          </td>
+        </tr>
+
+        <!-- 17. Boots 12 Days of Gifting -->
+        <tr data-cat="聖誕 購物" style="background: linear-gradient(90deg, #f0fdf4 0%, #dcfce7 100%);">
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #bbf7d0; font-weight: bold; color: #15803d;">17</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #bbf7d0;">
+            <span style="background: #dcfce7; color: #166534; border: 1px solid #16a34a; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🎄 聖誕月曆</span>
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #bbf7d0; font-weight: 700; color: #14532d;">
+            Boots「12 Days of Gifting」
+          </td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #bbf7d0;">
+            <span style="background: #16a34a; color: #ffffff; padding: 2px 8px; border-radius: 4px; font-size: 11.5px; font-weight: bold;">12/1 – 12/12</span>
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #bbf7d0; color: #14532d; line-height: 1.6;">
+            <strong>12 月 1 日 – 12 日</strong>下載 Boots App 並綁定 Advantage Card，每日點擊「<strong>12 Days of Gifting</strong>」門窗並於「My Offers」啟用優惠，即可在門市或官網享當日專屬美妝保養好康。
+          </td>
+        </tr>
+
+        <!-- ==================== 【獨立色系區塊 2：速食優惠專區】 ==================== -->
+        <!-- 18. 英國麥當勞 McDonald's UK -->
+        <tr data-cat="速食" style="background: linear-gradient(90deg, #fff7ed 0%, #ffedd5 100%); border-top: 2px solid #ea580c;">
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #fed7aa; font-weight: bold; color: #ea580c;">18</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #fed7aa;">
+            <span style="background: #ffedd5; color: #9a3412; border: 1px solid #ea580c; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🍔 速食優惠</span>
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #fed7aa; font-weight: 700; color: #7c2d12;">
+            英國麥當勞 McDonald's UK 點數兌換
+          </td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #fed7aa;">
+            <span style="background: #ea580c; color: #ffffff; padding: 2px 8px; border-radius: 4px; font-size: 11.5px; font-weight: bold;">5,000 點換 £5 券</span>
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #fed7aa; color: #7c2d12; line-height: 1.6;">
+            開啟英國麥當勞 App（MyMcDonald's Rewards），可使用 <strong>5,000 點會員積分兌換 £5 Uber Ride Voucher（Uber 乘車折價券）</strong>！
+          </td>
+        </tr>
+
+        <!-- ==================== 【獨立明亮色系區塊 3：推薦註冊領回饋】 ==================== -->
+        <!-- 19. TopCashback ＆ Klook 好友推薦領回饋 -->
         <tr data-cat="返利 旅遊" style="background: linear-gradient(90deg, #fffbeb 0%, #fef3c7 100%); border-top: 2px solid #f59e0b;">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #fde68a; font-weight: bold; color: #d97706;">15</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #fde68a; font-weight: bold; color: #d97706;">19</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #fde68a;">
             <span style="background: #fef3c7; color: #b45309; border: 1px solid #f59e0b; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🎁 推薦註冊</span>
           </td>
@@ -363,7 +421,7 @@
 
   <!-- 【底部相關文章與返利提醒】 -->
   <div style="background: #f8fafc; border: 1px solid #bfdbfe; border-top: none; border-radius: 0 0 12px 12px; padding: 12px 16px; box-sizing: border-box; font-size: 13.5px; color: #1e3a8a; line-height: 1.7;">
-    <div>📌 <strong>返利小撇步：</strong>黑五在 Jo Malone、Boots、Uniqlo、H&B 結帳前，建議先從 <a href="https://www.topcashback.co.uk/ref/s875261" target="_blank" rel="nofollow ugc noreferrer noopener" style="color: #15803d; font-weight: 700; text-decoration: underline;">TopCashback</a> 點擊跳轉下單，有機會疊加賺取雙重回饋！</div>
+    <div>📌 <strong>返利小撇步：</strong>在 Jo Malone、Boots、Uniqlo 結帳前，建議先從 <a href="https://www.topcashback.co.uk/ref/s875261" target="_blank" rel="nofollow ugc noreferrer noopener" style="color: #15803d; font-weight: 700; text-decoration: underline;">TopCashback</a> 點擊跳轉下單，有機會疊加賺取雙重回饋！</div>
     <div>📌 <strong>延伸閱讀：</strong><a href="https://s875261.pixnet.net/blog/posts/958032912416983057" target="_blank" rel="noopener" style="color: #1d4ed8; font-weight: 700; text-decoration: underline;">【英國省錢必備】英國購物 TopCashback 回饋金—返利全攻略</a></div>
   </div>
 
@@ -450,7 +508,17 @@ function setUKDealsCategory(cat, el) {
     btn.style.fontWeight = 'normal';
     btn.style.borderColor = '#d1d5db';
   });
-  if (cat === '返利') {
+  if (cat === '聖誕') {
+    el.style.background = '#dcfce7';
+    el.style.color = '#166534';
+    el.style.fontWeight = 'bold';
+    el.style.borderColor = '#15803d';
+  } else if (cat === '速食') {
+    el.style.background = '#ffedd5';
+    el.style.color = '#9a3412';
+    el.style.fontWeight = 'bold';
+    el.style.borderColor = '#ea580c';
+  } else if (cat === '返利') {
     el.style.background = '#fef3c7';
     el.style.color = '#b45309';
     el.style.fontWeight = 'bold';
