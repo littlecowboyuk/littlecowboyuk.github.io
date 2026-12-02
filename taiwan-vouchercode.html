@@ -18,7 +18,7 @@
   <div class="print-hide-block" style="background: #f6faf7; border: 1px solid #bbf7d0; border-bottom: none; padding: 12px 14px; display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: center;">
     <!-- 搜尋框 -->
     <div style="flex: 1 1 240px;">
-      <input type="text" id="twDealsSearch" placeholder="🔍 搜尋關鍵字、折扣碼或品牌（如: 高鐵、uTagGo、立榮、CUBE26H2、JCB）..." onkeyup="filterTWDealsTable()"
+      <input type="text" id="twDealsSearch" placeholder="🔍 搜尋關鍵字、折扣碼或品牌（如: LINE Pay、TPASS、好樂投、高鐵、CUBE26H2）..." onkeyup="filterTWDealsTable()"
         style="width: 100%; padding: 8px 12px; border: 1px solid #d1d5db; border-radius: 6px; font-size: 13px; outline: none; box-sizing: border-box; background: #fff;">
     </div>
     <!-- 分類快選按鈕 -->
@@ -87,9 +87,32 @@
           </td>
         </tr>
 
-        <!-- 3. Taiwan Pass 台鐵版 -->
-        <tr data-cat="旅遊">
+        <!-- 3. LINE Pay Money 首加入 TPASS（新增） -->
+        <tr data-cat="旅遊 集章">
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">3</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
+            <span style="background: #dcfce7; color: #166534; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🚌 乘車回饋</span>
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; font-weight: 700; color: #1e3a8a;">
+            <a href="https://web-tw-pay.line.me/cms/event/template1.3/a120d186-5e63-4e58-b654-4fbe02df9d8d" target="_blank" rel="noopener" style="color: #1d4ed8; text-decoration: underline;">【LINE Pay Money 首加入 TPASS】最高享 63% 回饋</a>
+          </td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
+            <span style="background: #fee2e2; color: #991b1b; padding: 2px 7px; border-radius: 4px; font-size: 11.5px; font-weight: bold;">最高 63% 回饋</span>
+            <div style="font-size: 11px; color: #15803d; font-weight: 600; margin-top: 4px;">抽最高 16,888 點</div>
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; color: #374151; line-height: 1.6;">
+            登錄 <strong>TPASS 2.0+ 常客優惠</strong>最高享 <strong>63% 回饋</strong>，再領〈好樂投〉抽獎券 63 張：<br>
+            • <strong>優惠一：</strong>使用乘車碼每月前 10 趟享 <strong>LINE POINTS 10% 回饋</strong>！<br>
+            • <strong>優惠二：</strong>使用乘車碼單月累計 30 筆且 30 筆交易實際支付金額皆大於新台幣 0 元（LINE POINTS 及優惠券折抵金額不計入），享 <strong>LINE POINTS 20% 回饋</strong>！<br>
+            • <strong>優惠三：</strong>登錄 TPASS 2.0+ 常客優惠最高享 <strong>30% 回饋</strong>，早鳥註冊綠色運輸服務平臺再加碼 <strong>3%</strong>！<br>
+            • <strong>優惠四：</strong>活動期間登錄 TPASS 2.0+ 者，透過指定連結領〈好樂投〉抽獎券 63 張，<strong>抽最高 16,888 點</strong>！<br>
+            🔗 <strong>活動網址：</strong><a href="https://web-tw-pay.line.me/cms/event/template1.3/a120d186-5e63-4e58-b654-4fbe02df9d8d" target="_blank" rel="noopener" style="color: #15803d; font-weight: 600; text-decoration: underline;">立即查看 LINE Pay Money × TPASS 活動詳情</a>
+          </td>
+        </tr>
+
+        <!-- 4. Taiwan Pass 台鐵版 -->
+        <tr data-cat="旅遊">
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">4</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
             <span style="background: #dcfce7; color: #166534; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🚄 旅遊交通</span>
           </td>
@@ -105,9 +128,9 @@
           </td>
         </tr>
 
-        <!-- 4. 雙北公車 399 定期票 -->
+        <!-- 5. 雙北公車 399 定期票 -->
         <tr data-cat="旅遊">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">4</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">5</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
             <span style="background: #dcfce7; color: #166534; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🚌 旅遊交通</span>
           </td>
@@ -122,9 +145,9 @@
           </td>
         </tr>
 
-        <!-- 5. 台鐵假期開賣 -->
+        <!-- 6. 台鐵假期開賣 -->
         <tr data-cat="旅遊">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">5</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">6</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
             <span style="background: #dcfce7; color: #166534; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🚂 旅遊交通</span>
           </td>
@@ -139,9 +162,9 @@
           </td>
         </tr>
 
-        <!-- 6. 國旅住宿補助 -->
+        <!-- 7. 國旅住宿補助 -->
         <tr data-cat="旅遊">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">6</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">7</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
             <span style="background: #dcfce7; color: #166534; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🏨 住宿補助</span>
           </td>
@@ -158,9 +181,9 @@
           </td>
         </tr>
 
-        <!-- 7. 台中 $200 台中亮點券 -->
+        <!-- 8. 台中 $200 台中亮點券 -->
         <tr data-cat="旅遊">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">7</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">8</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
             <span style="background: #dcfce7; color: #166534; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🎟️ 旅遊消費券</span>
           </td>
@@ -175,9 +198,9 @@
           </td>
         </tr>
 
-        <!-- 8. Klook 歐洲火車通行證年末促銷 -->
+        <!-- 9. Klook 歐洲火車通行證年末促銷 -->
         <tr data-cat="旅遊">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">8</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">9</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
             <span style="background: #dcfce7; color: #166534; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🚆 歐洲鐵路</span>
           </td>
@@ -193,9 +216,9 @@
         </tr>
 
         <!-- ==================== 【哩程類】 ==================== -->
-        <!-- 9. 國泰「亞洲萬里通」年終雙重隱藏加碼 -->
+        <!-- 10. 國泰「亞洲萬里通」年終雙重隱藏加碼 -->
         <tr data-cat="哩程">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">9</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">10</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
             <span style="background: #dbeafe; color: #1e40af; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">✈️ 航空哩程</span>
           </td>
@@ -212,9 +235,9 @@
           </td>
         </tr>
 
-        <!-- 10. 長榮航空攜手現金回饋平台ShopBack -->
+        <!-- 11. 長榮航空攜手現金回饋平台ShopBack -->
         <tr data-cat="哩程">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">10</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">11</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
             <span style="background: #dbeafe; color: #1e40af; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">✈️ 航空哩程</span>
           </td>
@@ -232,9 +255,9 @@
         </tr>
 
         <!-- ==================== 【信用卡類】 ==================== -->
-        <!-- 11. 國泰 CUBE × 可樂旅遊優惠碼 CUBE26H2 -->
+        <!-- 12. 國泰 CUBE × 可樂旅遊優惠碼 CUBE26H2 -->
         <tr data-cat="信用卡 旅遊">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">11</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">12</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
             <span style="background: #f3e8ff; color: #6b21a8; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">💳 信用卡優惠</span>
           </td>
@@ -256,9 +279,9 @@
           </td>
         </tr>
 
-        <!-- 12. 國泰小樹點換 Agoda VIP 鑽石會員 -->
+        <!-- 13. 國泰小樹點換 Agoda VIP 鑽石會員 -->
         <tr data-cat="信用卡 旅遊">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">12</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">13</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
             <span style="background: #f3e8ff; color: #6b21a8; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">💳 信用卡優惠</span>
           </td>
@@ -273,9 +296,9 @@
           </td>
         </tr>
 
-        <!-- 13. 國泰小樹點 1 點超值兌換 -->
+        <!-- 14. 國泰小樹點 1 點超值兌換 -->
         <tr data-cat="信用卡 旅遊">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">13</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold;">14</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
             <span style="background: #f3e8ff; color: #6b21a8; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">💳 點數兌換</span>
           </td>
@@ -288,16 +311,15 @@
           <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; color: #374151; line-height: 1.6;">
             使用國泰世華 <strong>小樹點 1 點</strong>，即可於「<strong>國泰優惠 APP</strong>」限量兌換多項海外漫遊與網購會員福利：<br>
             • <strong>三大電信漫遊：</strong>遠傳原號漫遊<strong>免費 1GB</strong>、中華電信指定漫遊方案<strong>贈 512MB</strong>、台灣大哥大 <strong>99 元漫遊折抵</strong><br>
-            • <strong>網購會員好康：</strong><strong>蝦皮購物 VIP 會員 3 個月</strong>（限首次訂閱）
+            • <strong>網購會員好康：</strong><strong>蝦皮購物 VIP 會員 3 個月</strong>（限首次訂閱）<br>
             📌 <strong>相關文章：</strong><a href="https://s875261.pixnet.net/blog/posts/857554781663609982" target="_blank" style="color: #1d4ed8; font-weight: 600; text-decoration: underline;">【出國上網】旅遊 eSIM 優惠Ｘ試算，信用卡＆平台優惠方案一次看</a>
-
           </td>
         </tr>
 
         <!-- ==================== 【獨立色系區塊 1：12月限量登錄活動】 ==================== -->
-        <!-- 14. 台灣高鐵 2027 年元旦假期疏運（新增） -->
+        <!-- 15. 台灣高鐵 2027 年元旦假期疏運 -->
         <tr data-cat="限量登錄 旅遊" style="background: linear-gradient(90deg, #f5f3ff 0%, #ede9fe 100%); border-top: 2px solid #7c3aed;">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #ddd6fe; font-weight: bold; color: #6d28d9;">14</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #ddd6fe; font-weight: bold; color: #6d28d9;">15</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #ddd6fe;">
             <span style="background: #ede9fe; color: #5b21b6; border: 1px solid #7c3aed; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🚄 搶票提醒</span>
           </td>
@@ -313,9 +335,27 @@
           </td>
         </tr>
 
-        <!-- 15. 12/1 00:00 零點開搶 -->
+        <!-- 16. 12/1 起領取好樂投抽獎券 63 張（新增） -->
+        <tr data-cat="限量登錄 集章 旅遊" style="background: linear-gradient(90deg, #f5f3ff 0%, #ede9fe 100%);">
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #ddd6fe; font-weight: bold; color: #6d28d9;">16</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #ddd6fe;">
+            <span style="background: #ede9fe; color: #5b21b6; border: 1px solid #7c3aed; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">⏰ 限量登錄</span>
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #ddd6fe; font-weight: 700; color: #4c1d95;">
+            <a href="https://web-tw-pay.line-apps.com/bridge/R/payweb/reward/reward?utm_source=upay&utm_content=promotion&utm_medium=TpassPromotion&useCurrentSession=true&invite_code=RWCP202611250495691600078" target="_blank" rel="noopener" style="color: #5b21b6; text-decoration: underline;">LINE Pay Money × TPASS 領好樂投抽獎券</a>
+          </td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #ddd6fe;">
+            <span style="background: #7c3aed; color: #ffffff; padding: 2px 8px; border-radius: 4px; font-size: 11.5px; font-weight: bold;">12/1 起開領</span>
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #ddd6fe; color: #4c1d95; line-height: 1.6;">
+            <strong>12/1 起開始領取〈好樂投〉抽獎券 63 張</strong>！活動期間登錄 TPASS 2.0+ 者，透過專屬連結領券最高可抽 <strong>LINE POINTS 16,888 點</strong>！<br>
+            🔗 <strong>專屬領券網址：</strong><a href="https://web-tw-pay.line-apps.com/bridge/R/payweb/reward/reward?utm_source=upay&utm_content=promotion&utm_medium=TpassPromotion&useCurrentSession=true&invite_code=RWCP202611250495691600078" target="_blank" rel="noopener" style="color: #5b21b6; font-weight: 700; text-decoration: underline;">立即點擊領取好樂投抽獎券</a>
+          </td>
+        </tr>
+
+        <!-- 17. 12/1 00:00 零點開搶 -->
         <tr data-cat="限量登錄 信用卡 旅遊" style="background: linear-gradient(90deg, #f5f3ff 0%, #ede9fe 100%);">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #ddd6fe; font-weight: bold; color: #6d28d9;">15</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #ddd6fe; font-weight: bold; color: #6d28d9;">17</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #ddd6fe;">
             <span style="background: #ede9fe; color: #5b21b6; border: 1px solid #7c3aed; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">⏰ 限量登錄</span>
           </td>
@@ -331,9 +371,9 @@
           </td>
         </tr>
 
-        <!-- 16. 12/1 09:00 & 每日時段開搶（JCB 悠遊卡 + 餐飲半價） -->
+        <!-- 18. 12/1 09:00 & 每日時段開搶（JCB 悠遊卡 + 餐飲半價） -->
         <tr data-cat="限量登錄 信用卡" style="background: linear-gradient(90deg, #f5f3ff 0%, #ede9fe 100%);">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #ddd6fe; font-weight: bold; color: #6d28d9;">16</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #ddd6fe; font-weight: bold; color: #6d28d9;">18</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #ddd6fe;">
             <span style="background: #ede9fe; color: #5b21b6; border: 1px solid #7c3aed; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">⏰ 限量登錄</span>
           </td>
@@ -349,9 +389,9 @@
           </td>
         </tr>
 
-        <!-- 17. 12/18 16:00 富邦 J 卡日本交通卡 -->
+        <!-- 19. 12/18 16:00 富邦 J 卡日本交通卡 -->
         <tr data-cat="限量登錄 信用卡 旅遊" style="background: linear-gradient(90deg, #f5f3ff 0%, #ede9fe 100%);">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #ddd6fe; font-weight: bold; color: #6d28d9;">17</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #ddd6fe; font-weight: bold; color: #6d28d9;">19</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #ddd6fe;">
             <span style="background: #ede9fe; color: #5b21b6; border: 1px solid #7c3aed; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">⏰ 限量登錄</span>
           </td>
@@ -366,9 +406,9 @@
           </td>
         </tr>
 
-        <!-- 18. 12/23 & 12/30 富邦 J 卡日韓泰 ＆ 玉山銀行秋冬旅遊季 -->
+        <!-- 20. 12/23 & 12/30 富邦 J 卡日韓泰 ＆ 玉山銀行秋冬旅遊季 -->
         <tr data-cat="限量登錄 信用卡 旅遊" style="background: linear-gradient(90deg, #f5f3ff 0%, #ede9fe 100%);">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #ddd6fe; font-weight: bold; color: #6d28d9;">18</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #ddd6fe; font-weight: bold; color: #6d28d9;">20</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #ddd6fe;">
             <span style="background: #ede9fe; color: #5b21b6; border: 1px solid #7c3aed; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">⏰ 限量登錄</span>
           </td>
@@ -385,9 +425,9 @@
         </tr>
 
         <!-- ==================== 【獨立色系區塊 2：集章／簽到／抽獎活動】 ==================== -->
-        <!-- 19. 合法旅宿「月月抽」活動（新增） -->
+        <!-- 21. 合法旅宿「月月抽」活動 -->
         <tr data-cat="集章 旅遊" style="background-color: #fffbeb; border-top: 2px solid #fcd34d;">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #fde68a; font-weight: bold; color: #b45309;">19</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #fde68a; font-weight: bold; color: #b45309;">21</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #fde68a;">
             <span style="background: #fef3c7; color: #b45309; border: 1px solid #f59e0b; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🎁 住宿抽獎</span>
           </td>
@@ -403,9 +443,9 @@
           </td>
         </tr>
 
-        <!-- 20. uTagGo × 觀光 100 亮點抽旅遊金（新增） -->
+        <!-- 22. uTagGo × 觀光 100 亮點抽旅遊金 -->
         <tr data-cat="集章 旅遊" style="background-color: #fffbeb;">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #fde68a; font-weight: bold; color: #b45309;">20</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #fde68a; font-weight: bold; color: #b45309;">22</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #fde68a;">
             <span style="background: #fef3c7; color: #b45309; border: 1px solid #f59e0b; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🎁 停車抽獎</span>
           </td>
@@ -421,9 +461,9 @@
           </td>
         </tr>
 
-        <!-- 21. LINE 社群集四章抽獎活動 -->
+        <!-- 23. LINE 社群集四章抽獎活動 -->
         <tr data-cat="集章" style="background-color: #fffbeb;">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #fde68a; font-weight: bold; color: #b45309;">21</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #fde68a; font-weight: bold; color: #b45309;">23</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #fde68a;">
             <span style="background: #fef3c7; color: #b45309; border: 1px solid #f59e0b; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🎁 集章抽獎</span>
           </td>
@@ -440,9 +480,9 @@
         </tr>
 
         <!-- ==================== 【獨立明亮色系區塊 3：返利導購 ＆ 推薦註冊領回饋】 ==================== -->
-        <!-- 22. Klook 客路 × TopCashback -->
+        <!-- 24. Klook 客路 × TopCashback -->
         <tr data-cat="返利 旅遊" style="background: linear-gradient(90deg, #fff1f2 0%, #ffe4e6 100%); border-top: 2px solid #f43f5e;">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #fecdd3; font-weight: bold; color: #e11d48;">22</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #fecdd3; font-weight: bold; color: #e11d48;">24</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #fecdd3;">
             <span style="background: #ffe4e6; color: #be123c; border: 1px solid #f43f5e; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">💰 返利導購</span>
           </td>
@@ -457,9 +497,9 @@
           </td>
         </tr>
 
-        <!-- 23. TopCashback ＆ Klook 好友推薦領回饋 -->
+        <!-- 25. TopCashback ＆ Klook 好友推薦領回饋 -->
         <tr data-cat="返利 旅遊" style="background: linear-gradient(90deg, #fff1f2 0%, #ffe4e6 100%);">
-          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #fecdd3; font-weight: bold; color: #e11d48;">23</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #fecdd3; font-weight: bold; color: #e11d48;">25</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #fecdd3;">
             <span style="background: #ffe4e6; color: #be123c; border: 1px solid #f43f5e; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🎉 推薦註冊</span>
           </td>
