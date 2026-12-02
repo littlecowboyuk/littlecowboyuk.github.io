@@ -15,10 +15,8 @@ sticky: true
 
 ---
 
-## 📸  Taiwan Pass 台鐵版優惠方案 (圖片來源：交通部觀光署)
-
-![Taiwan Pass 台鐵版優惠方案] (圖片來源：交通部觀光署)({{ site.baseurl }}/assets/images/taiwan-deals-202612.png)
-
+![圖片說明文字]({{ site.baseurl }}/assets/images/taiwan-deals-202612.jpg)
+*(圖：Taiwan Pass 台鐵版優惠方案；圖片來源：交通部觀光署)*
 ---
 #### ［如何使用這份互動式優惠清單？］
 
