@@ -171,7 +171,7 @@ sticky: true
   <!-- 文章 4 -->
   <a href="https://youtu.be/1ISZWY3pchA" target="_blank" rel="noopener" class="yt-video-card">
     <div class="yt-thumb-box">
-      <img src="https://img.youtube.com/vi1ISZWY3pchA/hqdefault.jpg" alt="新竹旅遊懶人包">
+      <img src="https://img.youtube.com/vi/1ISZWY3pchA/hqdefault.jpg" alt="新竹旅遊懶人包">
     </div>
     <div class="yt-video-info-box">
       <h4 class="yt-card-title">📍 新竹旅遊懶人包</h4>
