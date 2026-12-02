@@ -15,7 +15,7 @@ sticky: true
 
 ---
 
-![圖片說明文字]({{ site.baseurl }}/assets/images/taiwan-deals-202612.jpg)
+![Taiwan Pass 搭配國旅優惠5折方案到年底，年底前啟用，可以使用到明年！](/assets/images/taiwan-deals-202612.jpg)
 *(圖：Taiwan Pass 台鐵版優惠方案；圖片來源：交通部觀光署)*
 ---
 #### ［如何使用這份互動式優惠清單？］
