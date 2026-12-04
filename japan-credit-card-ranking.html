@@ -18,7 +18,7 @@
   <!-- 表格頂部標題與工具橫幅 -->
   <div style="background-color: #9fc5e8; color: #0f2942; padding: 12px 18px; border-radius: 12px 12px 0 0; border: 1px solid #76a5af; border-bottom: none; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
     <div style="font-weight: 800; font-size: 18px; letter-spacing: 0.8px; display: flex; align-items: center; gap: 6px;">
-      🇯🇵 日本刷卡與 PayPay 行動支付回饋整理表
+      🇯🇵 日本刷卡・PayPay 行動支付・指定百貨藥妝回饋整理表
     </div>
     
     <!-- 一鍵列印按鈕 -->
@@ -32,20 +32,20 @@
   <div class="print-hide-block" style="background: #f4f9ff; border: 1px solid #9fc5e8; border-bottom: none; padding: 12px 14px; display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: center;">
     <!-- 搜尋框 -->
     <div style="flex: 1 1 220px;">
-      <input type="text" id="jpCardSearch" placeholder="🔍 篩選本表銀行、PayPay、卡別或條件（如: 玉山、台新Pay、iPASS、萬事達卡）..." onkeyup="filterJPCardTable()"
+      <input type="text" id="jpCardSearch" placeholder="🔍 篩選本表銀行、店家或條件（如: BicCamera、松本清、三越、PayPay）..." onkeyup="filterJPCardTable()"
         style="width: 100%; padding: 8px 12px; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 13px; outline: none; box-sizing: border-box; background: #fff;">
     </div>
     <!-- 分類快選按鈕 -->
     <div style="display: flex; gap: 6px; flex-wrap: wrap;">
-      <button type="button" class="jpc-filter-btn active" onclick="setJPCardCategory('all', this)" style="border: 1px solid #2563eb; background: #dbeafe; color: #1e3a8a; padding: 5px 11px; border-radius: 6px; font-size: 12.5px; cursor: pointer; font-weight: bold;">全部 (14)</button>
+      <button type="button" class="jpc-filter-btn active" onclick="setJPCardCategory('all', this)" style="border: 1px solid #2563eb; background: #dbeafe; color: #1e3a8a; padding: 5px 11px; border-radius: 6px; font-size: 12.5px; cursor: pointer; font-weight: bold;">全部總覽</button>
       <button type="button" class="jpc-filter-btn" onclick="setJPCardCategory('超高回饋', this)" style="border: 1px solid #d1d5db; background: #fff; color: #4b5563; padding: 5px 11px; border-radius: 6px; font-size: 12.5px; cursor: pointer;">🔥 10% 以上高回饋</button>
       <button type="button" class="jpc-filter-btn" onclick="setJPCardCategory('行動支付', this)" style="border: 1px solid #d1d5db; background: #fff; color: #4b5563; padding: 5px 11px; border-radius: 6px; font-size: 12.5px; cursor: pointer;">📱 PayPay 行動支付</button>
+      <button type="button" class="jpc-filter-btn" onclick="setJPCardCategory('指定店家', this)" style="border: 1px solid #d1d5db; background: #fff; color: #4b5563; padding: 5px 11px; border-radius: 6px; font-size: 12.5px; cursor: pointer;">🏬 藥妝/百貨/量販</button>
       <button type="button" class="jpc-filter-btn" onclick="setJPCardCategory('需登錄', this)" style="border: 1px solid #d1d5db; background: #fff; color: #4b5563; padding: 5px 11px; border-radius: 6px; font-size: 12.5px; cursor: pointer;">📝 需登錄加碼</button>
-      <button type="button" class="jpc-filter-btn" onclick="setJPCardCategory('切換領券', this)" style="border: 1px solid #d1d5db; background: #fff; color: #4b5563; padding: 5px 11px; border-radius: 6px; font-size: 12.5px; cursor: pointer;">🔄 切換權益/領券</button>
     </div>
   </div>
 
-  <!-- 區塊一：日本刷卡信用卡回饋排行 -->
+  <!-- ==================== 區塊一：日本刷卡信用卡回饋排行 ==================== -->
   <div id="jpCreditCardSection" style="width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid #9fc5e8; border-bottom: none; background: #fff;">
     <table id="jpCardRankTable" style="width: 100%; border-collapse: collapse; min-width: 780px; text-align: left; font-size: 13.5px; color: #374151;">
       <thead>
@@ -84,7 +84,7 @@
         </tr>
 
         <!-- 2. 聯邦吉鶴卡 -->
-        <tr class="jp-filter-row" data-cat="超高回饋 需登錄">
+        <tr class="jp-filter-row" data-cat="超高回饋 需登錄 指定店家">
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold; color: #d97706;" data-val="2">TOP 2</td>
           <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; font-weight: 700;">
             <a href="https://activity.ubot.com.tw/2025JiHoCard/index.htm" target="_blank" rel="noopener" style="color: #1d4ed8; text-decoration: underline;">聯邦吉鶴卡</a>
@@ -158,7 +158,7 @@
         </tr>
 
         <!-- 5. 國泰世華 CUBE 卡 -->
-        <tr class="jp-filter-row" data-cat="超高回饋 切換領券">
+        <tr class="jp-filter-row" data-cat="超高回饋 切換領券 指定店家">
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold; color: #64748b;" data-val="5">TOP 5</td>
           <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; font-weight: 700;">
             <a href="https://www.cathaybk.com.tw/cathaybk/promo/event/credit-card/product/japanrewards/index.html" target="_blank" rel="noopener" style="color: #1d4ed8; text-decoration: underline;">國泰世華 CUBE 卡</a>
@@ -176,7 +176,7 @@
         </tr>
 
         <!-- 6. 玉山熊本熊卡 -->
-        <tr class="jp-filter-row" data-cat="需登錄">
+        <tr class="jp-filter-row" data-cat="需登錄 指定店家">
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold; color: #64748b;" data-val="6">TOP 6</td>
           <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; font-weight: 700;">
             <a href="https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/kumamon_card" target="_blank" rel="noopener" style="color: #1d4ed8; text-decoration: underline;">玉山熊本熊卡</a>
@@ -246,7 +246,7 @@
     </table>
   </div>
 
-  <!-- 區塊二：日本 PayPay 行動支付回饋表（共 5 大支付工具） -->
+  <!-- ==================== 區塊二：日本 PayPay 行動支付回饋表 ==================== -->
   <div id="jpMobilePaySection" style="width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid #9fc5e8; border-top: 2px solid #76a5af; border-bottom: none; background: #fff;">
     <div style="background-color: #fef3c7; color: #92400e; padding: 9px 14px; font-weight: 800; font-size: 14.5px; border-bottom: 1px solid #fde68a;">
       📱 日本 PayPay 掃碼行動支付回饋整理（全數免收 1.5% 國外交易手續費）
@@ -305,7 +305,7 @@
           </td>
         </tr>
 
-        <!-- 3. 台新 Pay+ (新增) -->
+        <!-- 3. 台新 Pay+ -->
         <tr class="jp-filter-row" data-cat="行動支付 切換領券">
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold; color: #d97706;">PAY 3</td>
           <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; font-weight: 700;">
@@ -325,7 +325,7 @@
           </td>
         </tr>
 
-        <!-- 4. 玉山 Wallet 電子支付 (新增) -->
+        <!-- 4. 玉山 Wallet 電子支付 -->
         <tr class="jp-filter-row" data-cat="行動支付">
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold; color: #64748b;">PAY 4</td>
           <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; font-weight: 700;">
@@ -345,7 +345,7 @@
           </td>
         </tr>
 
-        <!-- 5. iPASS MONEY (新增) -->
+        <!-- 5. iPASS MONEY -->
         <tr class="jp-filter-row" data-cat="行動支付">
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold; color: #64748b;">PAY 5</td>
           <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; font-weight: 700;">
@@ -368,7 +368,123 @@
     </table>
   </div>
 
-  <!-- ==================== 【新增欄位】加碼活動（萬事達卡優惠） ==================== -->
+  <!-- ==================== 【新增區塊】指定店（藥妝/百貨/量販店）刷卡回饋 ==================== -->
+  <div id="jpStoreSection" style="width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid #9fc5e8; border-top: 2px solid #8b5cf6; border-bottom: none; background: #fff;">
+    <div style="background-color: #ede9fe; color: #5b21b6; padding: 9px 14px; font-weight: 800; font-size: 14.5px; border-bottom: 1px solid #ddd6fe;">
+      🏬 指定店（藥妝／百貨／量販店）刷卡回饋＆國際組織疊加優惠
+    </div>
+    <table id="jpStoreTable" style="width: 100%; border-collapse: collapse; min-width: 780px; text-align: left; font-size: 13.5px; color: #374151;">
+      <thead>
+        <tr style="background-color: #f5f3ff; color: #4c1d95; border-bottom: 1px solid #ddd6fe; font-size: 13px;">
+          <th style="padding: 10px 12px; width: 65px; text-align: center;">項目</th>
+          <th style="padding: 10px 12px; width: 175px;">信用卡 / 發卡組織</th>
+          <th style="padding: 10px 12px; width: 115px; text-align: center;">最高回饋/優惠</th>
+          <th style="padding: 10px 12px;">指定合作店家（藥妝・百貨・量販）與滿額門檻明細</th>
+          <th style="padding: 10px 12px; width: 145px; text-align: right;">上限 / 期限</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- 1. 聯邦吉鶴卡 -->
+        <tr class="jp-filter-row" data-cat="超高回饋 指定店家 需登錄">
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold; color: #6d28d9;">指定 1</td>
+          <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; font-weight: 700; color: #1e3a8a;">
+            <a href="https://activity.ubot.com.tw/2025JiHoCard/index.htm" target="_blank" rel="noopener" style="color: #1d4ed8; text-decoration: underline;">聯邦吉鶴卡</a>
+          </td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: 800; color: #dc2626;">
+            最高 11%<br><span style="font-size: 12px; color: #6d28d9;">(指定加碼 3%)</span>
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; color: #374151; line-height: 1.6;">
+            • <strong>百貨公司：</strong>永旺（AEON）、三越、高島屋加碼 <strong>3%</strong><br>
+            • <strong>量販店：</strong>BIC CAMERA、Yodobashi、唐吉訶德加碼 <strong>3%</strong>
+          </td>
+          <td style="padding: 12px; text-align: right; border-bottom: 1px solid #f1f1f1; font-weight: 600; color: #475569; font-size: 12.5px;">
+            熱門商店上限 600元<br><span style="font-size: 11.5px; color: #64748b;">(可刷 20,000 元)</span>
+          </td>
+        </tr>
+
+        <!-- 2. 玉山熊本熊卡 -->
+        <tr class="jp-filter-row" data-cat="指定店家 需登錄">
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold; color: #6d28d9;">指定 2</td>
+          <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; font-weight: 700; color: #1e3a8a;">
+            <a href="https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/kumamon_card" target="_blank" rel="noopener" style="color: #1d4ed8; text-decoration: underline;">玉山熊本熊卡</a>
+          </td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: 800; color: #b45309;">
+            最高 8.5%<br><span style="font-size: 12px; color: #6d28d9;">(指定加碼 6%)</span>
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; color: #374151; line-height: 1.6;">
+            • <strong>家電量販：</strong>BicCamera、Yodobashi<br>
+            • <strong>連鎖藥妝：</strong>松本清、唐吉軻德、大國藥妝<br>
+            • <strong>生活與服飾：</strong>無印良品、UNIQLO、GU、日本 MITSUI 三井購物園區
+          </td>
+          <td style="padding: 12px; text-align: right; border-bottom: 1px solid #f1f1f1; font-weight: 600; color: #475569; font-size: 12.5px;">
+            每期上限 500元<br><span style="font-size: 11.5px; color: #64748b;">(可刷 8,333 元)</span>
+          </td>
+        </tr>
+
+        <!-- 3. 國泰世華 CUBE 卡 -->
+        <tr class="jp-filter-row" data-cat="超高回饋 指定店家 切換領券">
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold; color: #6d28d9;">指定 3</td>
+          <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; font-weight: 700; color: #1e3a8a;">
+            <a href="https://www.cathaybk.com.tw/cathaybk/promo/event/credit-card/product/japanrewards/index.html" target="_blank" rel="noopener" style="color: #1d4ed8; text-decoration: underline;">國泰世華 CUBE 卡</a>
+          </td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: 800; color: #dc2626;">
+            最高 10%<br><span style="font-size: 12px; color: #6d28d9;">＋ 7% 折扣</span>
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; color: #374151; line-height: 1.6;">
+            • <strong>日本愛電王（EDION）：</strong>掃碼消費享最高 <strong>7% 折扣 ＋ 10% 免稅</strong>，切換「趣旅行」領券再享最高 <strong>10% 小樹點</strong>回饋（至 6/29 止）。<br>
+            • <strong>大丸百貨福岡天神店：</strong>切換「趣旅行」領券享 <strong>4.5% 回饋</strong>（至 12/31 止）。
+          </td>
+          <td style="padding: 12px; text-align: right; border-bottom: 1px solid #f1f1f1; font-weight: 600; color: #475569; font-size: 12.5px;">
+            CUBE APP 領券<br><span style="font-size: 11.5px; color: #64748b;">切換【趣旅行】</span>
+          </td>
+        </tr>
+
+        <!-- 4-1. 萬事達卡加疊回饋 -->
+        <tr class="jp-filter-row" data-cat="超高回饋 指定店家">
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold; color: #c2410c;">疊加 1</td>
+          <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; font-weight: 700; color: #c2410c;">
+            萬事達卡優惠<br><span style="font-size: 11.5px; color: #64748b; font-weight: normal;">(可與上述信用卡疊加)</span>
+          </td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: 800; color: #dc2626;">
+            最高現賺<br>¥8,000 日圓
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; color: #374151; line-height: 1.65;">
+            • <strong>三越伊勢丹百貨：</strong>單筆滿 80,000 日圓享 <strong>8,000 日圓</strong>現金回饋<br>
+            • <strong>大丸福岡天神 / 小田急 / 西武 SOGO 百貨：</strong>單筆滿 30,000 日圓享 <strong>3,000 日圓</strong>現金回饋<br>
+            • <strong>大丸松坂屋百貨：</strong>單筆滿 50,000 日圓享 <strong>3,000 日圓</strong>現金回饋<br>
+            • <strong>三井 OUTLET PARK：</strong>單筆滿 80,000 日圓享 <strong>2,000 日圓</strong>現金回饋<br>
+            • <strong>Edion 愛電王 / BicCamera：</strong>單筆滿 30,000 日圓享 <strong>2,000 日圓</strong>現金回饋<br>
+            • <strong>松本清：</strong>單筆滿 20,000 日圓享 <strong>2,000 日圓</strong>現金回饋<br>
+            • <strong>唐吉軻德：</strong>單筆滿 10,000 日圓享 <strong>1,000 日圓</strong>現金回饋
+          </td>
+          <td style="padding: 12px; text-align: right; border-bottom: 1px solid #f1f1f1; font-weight: 600; color: #c2410c; font-size: 12.5px;">
+            可疊加原卡回饋<br><span style="font-size: 11.5px; color: #64748b;">最高 10% 回饋</span>
+          </td>
+        </tr>
+
+        <!-- 4-2. JCB 卡加疊回饋 -->
+        <tr class="jp-filter-row" data-cat="指定店家">
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold; color: #1d4ed8;">疊加 2</td>
+          <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; font-weight: 700; color: #1d4ed8;">
+            JCB 卡優惠<br><span style="font-size: 11.5px; color: #64748b; font-weight: normal;">(可與上述信用卡疊加)</span>
+          </td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: 800; color: #1d4ed8;">
+            現折 5%<br>＋ 美食/購物券
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; color: #374151; line-height: 1.65;">
+            • <strong>大丸松坂屋 (Daimaru Matsuzakaya)：</strong>享 <strong>5% OFF 優惠與美食券</strong>（至 2026/8/31 止）<br>
+            • <strong>大丸百貨福岡天神店：</strong>東館 4 樓手錶專區 ＆ 東館 1 樓化妝品專櫃，結帳刷 JCB 卡並出示本人護照享<strong>現折 5% 優惠</strong><br>
+            • <strong>沖繩 ASHIBINAA Outlet：</strong>出示本人實體 JCB 卡，可免費兌換 <strong>ASHIBINAA 購物優惠券組</strong>（至 2026/7/31 止）
+          </td>
+          <td style="padding: 12px; text-align: right; border-bottom: 1px solid #f1f1f1; font-weight: 600; color: #1d4ed8; font-size: 12.5px;">
+            可疊加原卡回饋<br><span style="font-size: 11.5px; color: #64748b;">結帳出示護照/實體卡</span>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- ==================== 國際組織加碼活動（萬事達卡海外100元） ==================== -->
   <div style="background: #fff7ed; border: 1px solid #9fc5e8; border-top: 2px solid #fb923c; border-bottom: none; padding: 13px 16px; box-sizing: border-box;">
     <div style="font-weight: 800; font-size: 14.5px; color: #c2410c; margin-bottom: 6px; display: flex; align-items: center; gap: 6px;">
       🎁 國際組織加碼活動：【萬事達卡 Mastercard 優惠】
@@ -379,7 +495,7 @@
     </div>
   </div>
 
-  <!-- 區塊三：無腦刷（不限指定店家）總排行 -->
+  <!-- ==================== 區塊三：無腦刷（不限指定店家）總排行 ==================== -->
   <div style="background: #fdf2f8; border: 1px solid #9fc5e8; border-top: 2px solid #f472b6; border-bottom: none; padding: 13px 16px; box-sizing: border-box;">
     <div style="font-weight: 800; font-size: 14.5px; color: #9d174d; margin-bottom: 6px; display: flex; align-items: center; gap: 6px;">
       🏆 無腦刷（不限指定店家）回饋率總排行：
@@ -397,7 +513,7 @@
 
   <!-- 底部貼心提示 -->
   <div style="background: #f4f9ff; border: 1px solid #9fc5e8; border-top: 1px dashed #cbd5e1; border-radius: 0 0 12px 12px; padding: 12px 16px; box-sizing: border-box; font-size: 13.5px; color: #1e3a8a; line-height: 1.7;">
-    <div>💡 <strong>日本支付黃金組合：</strong>① 支援 PayPay 掃碼的小店與藥妝優先刷「<strong>全盈+PAY / 全支付 / 台新Pay+ / 玉山Wallet</strong>」賺高回饋且免手續費；② 實體餐廳刷「<strong>星展 eco 永續卡</strong>」拿 10%；③ 大額百貨刷「<strong>聯邦吉鶴卡 / 永豐 JCB / 富邦 J 卡</strong>」拿滿 6%～11%！</div>
+    <div>💡 <strong>日本支付黃金組合：</strong>① 支援 PayPay 掃碼的小店與藥妝優先刷「<strong>全盈+PAY / 全支付 / 台新Pay+ / 玉山Wallet</strong>」賺高回饋且免手續費；② 實體餐廳刷「<strong>星展 eco 永續卡</strong>」拿 10%；③ 百貨藥妝量販刷「<strong>吉鶴卡 / 熊本熊卡 / CUBE 卡</strong>」再疊加 <strong>Mastercard 或 JCB 滿額現折</strong>，雙重回饋拿好拿滿！</div>
   </div>
 
 </div>
@@ -552,15 +668,16 @@
     margin: 0 !important;
     width: 100% !important;
   }
-  #jpCardRankTable, #jpMobilePayTable {
+  #jpCardRankTable, #jpMobilePayTable, #jpStoreTable {
     width: 100% !important;
     min-width: 100% !important;
-    font-size: 11.5px !important;
+    font-size: 11px !important;
   }
   #jpCardRankTable th, #jpCardRankTable td,
-  #jpMobilePayTable th, #jpMobilePayTable td {
+  #jpMobilePayTable th, #jpMobilePayTable td,
+  #jpStoreTable th, #jpStoreTable td {
     border: 1px solid #ddd !important;
-    padding: 6px 8px !important;
+    padding: 5px 7px !important;
     color: #000 !important;
   }
 }
@@ -612,7 +729,7 @@ function setJPCardCategory(cat, el) {
   filterJPCardTable();
 }
 
-// 5. 關鍵字搜尋過濾（同步過濾信用卡表與行動支付表）
+// 5. 關鍵字搜尋過濾（同步過濾信用卡表、行動支付表與指定店家表）
 function filterJPCardTable() {
   const keyword = document.getElementById('jpCardSearch').value.trim().toLowerCase();
   
@@ -651,6 +768,24 @@ function filterJPCardTable() {
     }
   });
   document.getElementById('jpMobilePaySection').style.display = visiblePays > 0 ? 'block' : 'none';
+
+  // 過濾指定店（藥妝/百貨/量販）表格
+  const storeRows = document.querySelectorAll('#jpStoreTable tbody tr.jp-filter-row');
+  let visibleStores = 0;
+  storeRows.forEach(row => {
+    const text = row.innerText.toLowerCase();
+    const rowCat = row.getAttribute('data-cat') || '';
+    const matchCat = (activeJPCardCat === 'all') || rowCat.includes(activeJPCardCat);
+    const matchKeyword = text.includes(keyword);
+
+    if (matchCat && matchKeyword) {
+      row.style.display = '';
+      visibleStores++;
+    } else {
+      row.style.display = 'none';
+    }
+  });
+  document.getElementById('jpStoreSection').style.display = visibleStores > 0 ? 'block' : 'none';
 }
 
 // 6. 點擊表頭排序（信用卡表格）
