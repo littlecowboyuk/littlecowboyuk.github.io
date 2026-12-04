@@ -1,5 +1,19 @@
-<!-- 日本刷卡與行動支付回饋整理表 互動式純表格模組 開始 -->
-<div class="interactive-jp-card-container" style="width: 100%; max-width: 100%; box-sizing: border-box; margin: 25px 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif;">
+<!-- ==================== 【頂部模組】搜尋小牛仔部落格文章 開始 ==================== -->
+<div class="cowboy-top-search-bar print-hide-block" style="width: 100%; max-width: 100%; box-sizing: border-box; margin: 20px 0 12px 0; padding: 12px 16px; background: #F9F6FF; border: 1.5px solid #d4c4e9; border-radius: 12px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif;">
+  <form onsubmit="searchCowboyUniversal(event)" style="display: flex; flex: 1 1 300px; gap: 8px; align-items: center; margin: 0;">
+    <input type="text" id="cowboyUniversalInput" placeholder="🔍 輸入關鍵字（可即時篩選下方表格，或按右側搜小牛仔全站）..." 
+      onkeyup="syncUniversalToJPTable(this.value)"
+      style="flex: 1; height: 38px; padding: 6px 12px; border: 1.5px solid #c9b5e6; border-radius: 8px; font-size: 13.5px; outline: none; background: #ffffff; box-sizing: border-box;">
+    <button type="submit" 
+      style="height: 38px; padding: 0 16px; background: #4A2A73; color: #ffffff; border: none; border-radius: 8px; font-size: 13.5px; font-weight: 700; cursor: pointer; white-space: nowrap; display: inline-flex; align-items: center; gap: 5px; box-shadow: 0 2px 5px rgba(74, 42, 115, 0.2); transition: 0.2s;">
+      📖 搜尋小牛仔文章 ➔
+    </button>
+  </form>
+</div>
+<!-- ==================== 【頂部模組】搜尋小牛仔部落格文章 結束 ==================== -->
+
+<!-- ==================== 【主體模組】日本刷卡與行動支付回饋整理表 開始 ==================== -->
+<div class="interactive-jp-card-container" style="width: 100%; max-width: 100%; box-sizing: border-box; margin: 14px 0 24px 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif;">
 
   <!-- 表格頂部標題與工具橫幅 -->
   <div style="background-color: #9fc5e8; color: #0f2942; padding: 12px 18px; border-radius: 12px 12px 0 0; border: 1px solid #76a5af; border-bottom: none; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
@@ -18,12 +32,12 @@
   <div class="print-hide-block" style="background: #f4f9ff; border: 1px solid #9fc5e8; border-bottom: none; padding: 12px 14px; display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: center;">
     <!-- 搜尋框 -->
     <div style="flex: 1 1 220px;">
-      <input type="text" id="jpCardSearch" placeholder="🔍 搜尋銀行、PayPay、卡別或條件（如: 星展、全盈、秋日遊、30.5%）..." onkeyup="filterJPCardTable()"
+      <input type="text" id="jpCardSearch" placeholder="🔍 篩選本表銀行、PayPay、卡別或條件（如: 玉山、台新Pay、iPASS、萬事達卡）..." onkeyup="filterJPCardTable()"
         style="width: 100%; padding: 8px 12px; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 13px; outline: none; box-sizing: border-box; background: #fff;">
     </div>
     <!-- 分類快選按鈕 -->
     <div style="display: flex; gap: 6px; flex-wrap: wrap;">
-      <button type="button" class="jpc-filter-btn active" onclick="setJPCardCategory('all', this)" style="border: 1px solid #2563eb; background: #dbeafe; color: #1e3a8a; padding: 5px 11px; border-radius: 6px; font-size: 12.5px; cursor: pointer; font-weight: bold;">全部 (11)</button>
+      <button type="button" class="jpc-filter-btn active" onclick="setJPCardCategory('all', this)" style="border: 1px solid #2563eb; background: #dbeafe; color: #1e3a8a; padding: 5px 11px; border-radius: 6px; font-size: 12.5px; cursor: pointer; font-weight: bold;">全部 (14)</button>
       <button type="button" class="jpc-filter-btn" onclick="setJPCardCategory('超高回饋', this)" style="border: 1px solid #d1d5db; background: #fff; color: #4b5563; padding: 5px 11px; border-radius: 6px; font-size: 12.5px; cursor: pointer;">🔥 10% 以上高回饋</button>
       <button type="button" class="jpc-filter-btn" onclick="setJPCardCategory('行動支付', this)" style="border: 1px solid #d1d5db; background: #fff; color: #4b5563; padding: 5px 11px; border-radius: 6px; font-size: 12.5px; cursor: pointer;">📱 PayPay 行動支付</button>
       <button type="button" class="jpc-filter-btn" onclick="setJPCardCategory('需登錄', this)" style="border: 1px solid #d1d5db; background: #fff; color: #4b5563; padding: 5px 11px; border-radius: 6px; font-size: 12.5px; cursor: pointer;">📝 需登錄加碼</button>
@@ -31,7 +45,7 @@
     </div>
   </div>
 
-  <!-- ==================== 區塊一：日本刷卡信用卡回饋排行 ==================== -->
+  <!-- 區塊一：日本刷卡信用卡回饋排行 -->
   <div id="jpCreditCardSection" style="width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid #9fc5e8; border-bottom: none; background: #fff;">
     <table id="jpCardRankTable" style="width: 100%; border-collapse: collapse; min-width: 780px; text-align: left; font-size: 13.5px; color: #374151;">
       <thead>
@@ -94,7 +108,7 @@
           </td>
         </tr>
 
-        <!-- 3. 永豐現金回饋 JCB 卡 (補上登錄連結 https://esun.co/Hppc9) -->
+        <!-- 3. 永豐現金回饋 JCB 卡 -->
         <tr class="jp-filter-row" data-cat="超高回饋 需登錄">
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold; color: #d97706;" data-val="3">TOP 3</td>
           <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; font-weight: 700;">
@@ -143,7 +157,7 @@
           </td>
         </tr>
 
-        <!-- 5. 國泰世華 CUBE 卡 (更新為秋日遊方案內容) -->
+        <!-- 5. 國泰世華 CUBE 卡 -->
         <tr class="jp-filter-row" data-cat="超高回饋 切換領券">
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold; color: #64748b;" data-val="5">TOP 5</td>
           <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; font-weight: 700;">
@@ -232,10 +246,10 @@
     </table>
   </div>
 
-  <!-- ==================== 區塊二：日本 PayPay 行動支付回饋表 ==================== -->
+  <!-- 區塊二：日本 PayPay 行動支付回饋表（共 5 大支付工具） -->
   <div id="jpMobilePaySection" style="width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid #9fc5e8; border-top: 2px solid #76a5af; border-bottom: none; background: #fff;">
     <div style="background-color: #fef3c7; color: #92400e; padding: 9px 14px; font-weight: 800; font-size: 14.5px; border-bottom: 1px solid #fde68a;">
-      📱 日本 PayPay 掃碼行動支付回饋整理（免收 1.5% 國外交易手續費）
+      📱 日本 PayPay 掃碼行動支付回饋整理（全數免收 1.5% 國外交易手續費）
     </div>
     <table id="jpMobilePayTable" style="width: 100%; border-collapse: collapse; min-width: 780px; text-align: left; font-size: 13.5px; color: #374151;">
       <thead>
@@ -290,11 +304,82 @@
             <span style="background: #dcfce7; color: #166534; padding: 3px 8px; border-radius: 4px; font-size: 11.5px; font-weight: bold;">免 1.5%</span>
           </td>
         </tr>
+
+        <!-- 3. 台新 Pay+ (新增) -->
+        <tr class="jp-filter-row" data-cat="行動支付 切換領券">
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold; color: #d97706;">PAY 3</td>
+          <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; font-weight: 700;">
+            <a href="https://www.taishinbank.com.tw/TSB/personal/common/news/TSBankNews-007776/" target="_blank" rel="noopener" style="color: #b45309; text-decoration: underline;">台新 Pay+</a>
+          </td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: 800; color: #2563eb;">
+            最高 5.3%
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; color: #374151; line-height: 1.55;">
+            日本 <strong>PayPay</strong> 特約商店使用台新 Pay+ 消費，綁定 <strong>Richart 卡</strong>並搭配「Pay著刷」權益，享 <strong>3.8% 台新 Point</strong>（信用卡）回饋 ＋ 免 1.5% 海外手續費
+          </td>
+          <td style="padding: 12px; text-align: right; border-bottom: 1px solid #f1f1f1; color: #475569; font-size: 12.5px;">
+            需切換「Pay著刷」
+          </td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
+            <span style="background: #dcfce7; color: #166534; padding: 3px 8px; border-radius: 4px; font-size: 11.5px; font-weight: bold;">免 1.5%</span>
+          </td>
+        </tr>
+
+        <!-- 4. 玉山 Wallet 電子支付 (新增) -->
+        <tr class="jp-filter-row" data-cat="行動支付">
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold; color: #64748b;">PAY 4</td>
+          <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; font-weight: 700;">
+            <a href="https://event.esunbank.com.tw/credit/1120928j_paypay/index.html" target="_blank" rel="noopener" style="color: #b45309; text-decoration: underline;">玉山 Wallet 電子支付</a>
+          </td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: 800; color: #2563eb;">
+            最高 5.0%
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; color: #374151; line-height: 1.55;">
+            綁定支付工具於日本 <strong>PayPay</strong> 商店跨境掃碼消費，皆免收 1.5% 國外交易手續費；綁定<strong>玉山熊本熊卡</strong>再享 <strong>+3.5% 現金回饋</strong>（合計 5%）
+          </td>
+          <td style="padding: 12px; text-align: right; border-bottom: 1px solid #f1f1f1; color: #475569; font-size: 12.5px;">
+            支援日本 PayPay
+          </td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
+            <span style="background: #dcfce7; color: #166534; padding: 3px 8px; border-radius: 4px; font-size: 11.5px; font-weight: bold;">免 1.5%</span>
+          </td>
+        </tr>
+
+        <!-- 5. iPASS MONEY (新增) -->
+        <tr class="jp-filter-row" data-cat="行動支付">
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: bold; color: #64748b;">PAY 5</td>
+          <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; font-weight: 700;">
+            <a href="https://www.i-pass.com.tw/Page/paypay" target="_blank" rel="noopener" style="color: #b45309; text-decoration: underline;">iPASS MONEY</a>
+          </td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1; font-weight: 800; color: #166534;">
+            免 1.5% 手續費
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #f1f1f1; color: #374151; line-height: 1.55;">
+            在日本境內有貼 <strong>PayPay</strong> 標示的商店通路，均可直接使用一卡通 iPASS MONEY APP 掃碼消費，免換日幣現金並享<strong>免收海外交易手續費</strong>優惠
+          </td>
+          <td style="padding: 12px; text-align: right; border-bottom: 1px solid #f1f1f1; color: #475569; font-size: 12.5px;">
+            日本 PayPay 通路
+          </td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #f1f1f1;">
+            <span style="background: #dcfce7; color: #166534; padding: 3px 8px; border-radius: 4px; font-size: 11.5px; font-weight: bold;">免 1.5%</span>
+          </td>
+        </tr>
       </tbody>
     </table>
   </div>
 
-  <!-- ==================== 區塊三：無腦刷（不限指定店家）總排行（新增欄位） ==================== -->
+  <!-- ==================== 【新增欄位】加碼活動（萬事達卡優惠） ==================== -->
+  <div style="background: #fff7ed; border: 1px solid #9fc5e8; border-top: 2px solid #fb923c; border-bottom: none; padding: 13px 16px; box-sizing: border-box;">
+    <div style="font-weight: 800; font-size: 14.5px; color: #c2410c; margin-bottom: 6px; display: flex; align-items: center; gap: 6px;">
+      🎁 國際組織加碼活動：【萬事達卡 Mastercard 優惠】
+    </div>
+    <div style="font-size: 13.5px; color: #374151; line-height: 1.65; background: #ffffff; padding: 10px 14px; border-radius: 8px; border: 1px solid #fed7aa;">
+      憑萬事達卡於海外消費，可獲得<strong>新台幣 100 元現金回饋</strong>！<strong>不限卡數</strong>，需於符合資格卡片之發卡銀行登錄（活動至 <strong>2026/12/31</strong> 止）。<br>
+      👉 <a href="https://specials.priceless.com/zh-tw/offers/%E8%90%AC%E4%BA%8B%E9%81%94%E5%8D%A1%E6%B5%B7%E5%A4%96%E6%B6%88%E8%B2%BB%E5%9B%9E%E9%A5%8B%E7%B6%B2%E7%AB%99%E5%85%A8%E6%96%B0%E5%8D%87%E7%B4%9A?Oid=202502200003" target="_blank" rel="noopener" style="color: #c2410c; font-weight: 700; text-decoration: underline;">點此前往萬事達卡海外消費回饋官網／各指定銀行活動專屬查詢頁</a>
+    </div>
+  </div>
+
+  <!-- 區塊三：無腦刷（不限指定店家）總排行 -->
   <div style="background: #fdf2f8; border: 1px solid #9fc5e8; border-top: 2px solid #f472b6; border-bottom: none; padding: 13px 16px; box-sizing: border-box;">
     <div style="font-weight: 800; font-size: 14.5px; color: #9d174d; margin-bottom: 6px; display: flex; align-items: center; gap: 6px;">
       🏆 無腦刷（不限指定店家）回饋率總排行：
@@ -310,132 +395,16 @@
     </div>
   </div>
 
-  <!-- 【底部貼心提示與相關文章】 -->
+  <!-- 底部貼心提示 -->
   <div style="background: #f4f9ff; border: 1px solid #9fc5e8; border-top: 1px dashed #cbd5e1; border-radius: 0 0 12px 12px; padding: 12px 16px; box-sizing: border-box; font-size: 13.5px; color: #1e3a8a; line-height: 1.7;">
-    <div>💡 <strong>日本支付黃金組合：</strong>① 支援 PayPay 掃碼的小店與藥妝優先刷「<strong>全盈+PAY / 全支付</strong>」賺 15%～30.5% 且免手續費；② 實體餐廳刷「<strong>星展 eco 永續卡</strong>」拿 10%；③ 大額百貨刷「<strong>聯邦吉鶴卡 / 永豐 JCB / 富邦 J 卡</strong>」拿滿 6%～11%！</div>
-    <div>📌 <strong>延伸閱讀：</strong><a href="https://s875261.pixnet.net/blog/posts/869581652592903198" target="_blank" rel="noopener" style="color: #1d4ed8; font-weight: 700; text-decoration: underline;">【日本購物刷哪張卡？】藥妝/百貨/電器高回饋信用卡完整解析</a></div>
+    <div>💡 <strong>日本支付黃金組合：</strong>① 支援 PayPay 掃碼的小店與藥妝優先刷「<strong>全盈+PAY / 全支付 / 台新Pay+ / 玉山Wallet</strong>」賺高回饋且免手續費；② 實體餐廳刷「<strong>星展 eco 永續卡</strong>」拿 10%；③ 大額百貨刷「<strong>聯邦吉鶴卡 / 永豐 JCB / 富邦 J 卡</strong>」拿滿 6%～11%！</div>
   </div>
 
 </div>
+<!-- ==================== 【主體模組】日本刷卡與行動支付回饋整理表 結束 ==================== -->
 
-<!-- 專屬列印優化 CSS -->
-<style>
-@media print {
-  .print-hide-block, .print-hide-btn {
-    display: none !important;
-  }
-  .interactive-jp-card-container {
-    margin: 0 !important;
-    width: 100% !important;
-  }
-  #jpCardRankTable, #jpMobilePayTable {
-    width: 100% !important;
-    min-width: 100% !important;
-    font-size: 11.5px !important;
-  }
-  #jpCardRankTable th, #jpCardRankTable td,
-  #jpMobilePayTable th, #jpMobilePayTable td {
-    border: 1px solid #ddd !important;
-    padding: 6px 8px !important;
-    color: #000 !important;
-  }
-}
-</style>
-
-<!-- 互動、篩選與列印控制腳本 -->
-<script>
-let activeJPCardCat = 'all';
-let sortJPCardDir = { 0: 1, 1: 1, 2: 1, 4: 1 };
-
-// 列印功能
-function printJPCardTable() {
-  window.print();
-}
-
-// 分類切換
-function setJPCardCategory(cat, el) {
-  activeJPCardCat = cat;
-  document.querySelectorAll('.jpc-filter-btn').forEach(btn => {
-    btn.style.background = '#fff';
-    btn.style.color = '#4b5563';
-    btn.style.fontWeight = 'normal';
-    btn.style.borderColor = '#d1d5db';
-  });
-  el.style.background = '#dbeafe';
-  el.style.color = '#1e3a8a';
-  el.style.fontWeight = 'bold';
-  el.style.borderColor = '#2563eb';
-  filterJPCardTable();
-}
-
-// 關鍵字搜尋過濾（同步過濾信用卡表與行動支付表）
-function filterJPCardTable() {
-  const keyword = document.getElementById('jpCardSearch').value.trim().toLowerCase();
-  
-  // 過濾信用卡表格
-  const cardRows = document.querySelectorAll('#jpCardRankTable tbody tr.jp-filter-row');
-  let visibleCards = 0;
-  cardRows.forEach(row => {
-    const text = row.innerText.toLowerCase();
-    const rowCat = row.getAttribute('data-cat') || '';
-    const matchCat = (activeJPCardCat === 'all') || rowCat.includes(activeJPCardCat);
-    const matchKeyword = text.includes(keyword);
-
-    if (matchCat && matchKeyword) {
-      row.style.display = '';
-      visibleCards++;
-    } else {
-      row.style.display = 'none';
-    }
-  });
-  document.getElementById('jpCreditCardSection').style.display = visibleCards > 0 ? 'block' : 'none';
-
-  // 過濾行動支付表格
-  const payRows = document.querySelectorAll('#jpMobilePayTable tbody tr.jp-filter-row');
-  let visiblePays = 0;
-  payRows.forEach(row => {
-    const text = row.innerText.toLowerCase();
-    const rowCat = row.getAttribute('data-cat') || '';
-    const matchCat = (activeJPCardCat === 'all') || rowCat.includes(activeJPCardCat);
-    const matchKeyword = text.includes(keyword);
-
-    if (matchCat && matchKeyword) {
-      row.style.display = '';
-      visiblePays++;
-    } else {
-      row.style.display = 'none';
-    }
-  });
-  document.getElementById('jpMobilePaySection').style.display = visiblePays > 0 ? 'block' : 'none';
-}
-
-// 點擊表頭排序（信用卡表格）
-function sortJPCardTable(colIndex, type) {
-  const table = document.getElementById('jpCardRankTable');
-  const tbody = table.querySelector('tbody');
-  const rows = Array.from(tbody.querySelectorAll('tr'));
-  const currentDir = sortJPCardDir[colIndex] || 1;
-  const newDir = -currentDir;
-  sortJPCardDir[colIndex] = newDir;
-
-  rows.sort((a, b) => {
-    if (type === 'num') {
-      const valA = parseFloat(a.children[colIndex].getAttribute('data-val')) || 0;
-      const valB = parseFloat(b.children[colIndex].getAttribute('data-val')) || 0;
-      return (valA - valB) * newDir;
-    } else {
-      const valA = a.children[colIndex].innerText.trim();
-      const valB = b.children[colIndex].innerText.trim();
-      return valA.localeCompare(valB, 'zh-Hant') * newDir;
-    }
-  });
-
-  rows.forEach(row => tbody.appendChild(row));
-}
-</script>
-<!-- 日本刷卡與行動支付回饋整理表 互動式純表格模組 結束 -->
-<!-- 日本刷卡與旅遊優惠 推薦相關文章與影片區塊 開始 -->
-<div style="margin: 24px 0; padding: 18px 20px; background: #ffffff; border: 1px solid #9fc5e8; border-radius: 12px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif; box-sizing: border-box;">
+<!-- ==================== 【延伸閱讀】推薦相關文章與影片區塊 開始 ==================== -->
+<div class="print-hide-block" style="margin: 24px 0; padding: 18px 20px; background: #ffffff; border: 1px solid #9fc5e8; border-radius: 12px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif; box-sizing: border-box;">
   
   <!-- 區塊主標題 -->
   <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; border-bottom: 1px solid #e2e8f0; padding-bottom: 10px;">
@@ -445,7 +414,7 @@ function sortJPCardTable(colIndex, type) {
     <span style="font-size: 12px; color: #64748b;">延伸閱讀 ＆ 實拍攻略</span>
   </div>
 
-  <!-- ================= 1. 推薦相關文章 ================= -->
+  <!-- 1. 推薦相關文章 -->
   <div style="font-size: 13.5px; font-weight: 700; color: #1e3a8a; margin-bottom: 10px; display: flex; align-items: center; gap: 6px;">
     <span>📝</span> <span>日本刷卡、機場免稅與購物優惠文章</span>
   </div>
@@ -489,7 +458,7 @@ function sortJPCardTable(colIndex, type) {
 
   </div>
 
-  <!-- ================= 2. 推薦相關影片 ================= -->
+  <!-- 2. 推薦相關影片 -->
   <div style="font-size: 13.5px; font-weight: 700; color: #1e3a8a; margin-bottom: 10px; display: flex; align-items: center; gap: 6px;">
     <span>🎥</span> <span>日本購物優惠 ＆ 哩程機票實拍影片</span>
   </div>
@@ -546,3 +515,165 @@ function sortJPCardTable(colIndex, type) {
   </div>
 
 </div>
+<!-- ==================== 【延伸閱讀】推薦相關文章與影片區塊 結束 ==================== -->
+
+<!-- ==================== 【底部模組】邀請加入小牛仔頻道 開始 ==================== -->
+<div class="cowboy-channel-invite print-hide-block" style="width: 100%; max-width: 100%; box-sizing: border-box; margin: 18px 0 25px 0; padding: 14px 18px; background: linear-gradient(135deg, #F9F6FF 0%, #f3e8ff 100%); border: 1.5px solid #d4c4e9; border-radius: 12px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif; box-shadow: 0 2px 6px rgba(74, 42, 115, 0.05);">
+  
+  <div style="display: flex; align-items: center; gap: 12px; flex: 1 1 260px;">
+    <img src="https://pic.pimg.tw/s875261/logo/s875261.png" alt="小牛仔頻道" style="width: 44px; height: 44px; border-radius: 50%; object-fit: cover; border: 2px solid #8A63D2; flex-shrink: 0; background: #fff;">
+    <div style="line-height: 1.5;">
+      <div style="font-size: 14.5px; font-weight: 800; color: #4A2A73;">
+        🎥 邀請加入【小牛仔頻道】一起省錢玩世界！
+      </div>
+      <div style="font-size: 12.5px; color: #57606a;">
+        每週更新英國・日本・台灣旅遊實拍、機場貴賓室開箱與最新信用卡優惠攻略 🐾
+      </div>
+    </div>
+  </div>
+
+  <div style="display: flex; gap: 8px; align-items: center;">
+    <a href="https://www.youtube.com/@%E5%B0%8F%E7%89%9B%E4%BB%94UK-q5j?sub_confirmation=1" target="_blank" rel="noopener"
+      style="display: inline-flex; align-items: center; gap: 6px; padding: 8px 18px; font-size: 13.5px; font-weight: 700; color: #ffffff !important; background: #4A2A73; border-radius: 20px; text-decoration: none; box-shadow: 0 2px 6px rgba(74, 42, 115, 0.25); transition: 0.2s; white-space: nowrap;">
+      🔔 立即訂閱小牛仔頻道 ➔
+    </a>
+  </div>
+
+</div>
+<!-- ==================== 【底部模組】邀請加入小牛仔頻道 結束 ==================== -->
+
+<!-- 專屬列印優化 CSS -->
+<style>
+@media print {
+  .print-hide-block, .print-hide-btn {
+    display: none !important;
+  }
+  .interactive-jp-card-container {
+    margin: 0 !important;
+    width: 100% !important;
+  }
+  #jpCardRankTable, #jpMobilePayTable {
+    width: 100% !important;
+    min-width: 100% !important;
+    font-size: 11.5px !important;
+  }
+  #jpCardRankTable th, #jpCardRankTable td,
+  #jpMobilePayTable th, #jpMobilePayTable td {
+    border: 1px solid #ddd !important;
+    padding: 6px 8px !important;
+    color: #000 !important;
+  }
+}
+</style>
+
+<!-- 互動、篩選、站內搜尋與列印控制腳本 -->
+<script>
+let activeJPCardCat = 'all';
+let sortJPCardDir = { 0: 1, 1: 1, 2: 1, 4: 1 };
+
+// 1. 精準定向搜尋小牛仔部落格文章
+function searchCowboyUniversal(e) {
+  if (e && e.preventDefault) e.preventDefault();
+  var input = document.getElementById('cowboyUniversalInput');
+  var keyword = input ? input.value.trim() : '';
+  var term = keyword !== '' ? keyword : '日本刷卡優惠';
+  var targetUrl = 'https://www.google.com/search?q=(site:s875261.pixnet.net+OR+site:littlecowboyuk.github.io)+' + encodeURIComponent(term);
+  window.open(targetUrl, '_blank');
+  return false;
+}
+
+// 2. 頂部搜尋框連動下方表格即時過濾
+function syncUniversalToJPTable(val) {
+  var tableSearch = document.getElementById('jpCardSearch');
+  if (tableSearch) {
+    tableSearch.value = val;
+    filterJPCardTable();
+  }
+}
+
+// 3. 列印功能
+function printJPCardTable() {
+  window.print();
+}
+
+// 4. 分類切換
+function setJPCardCategory(cat, el) {
+  activeJPCardCat = cat;
+  document.querySelectorAll('.jpc-filter-btn').forEach(btn => {
+    btn.style.background = '#fff';
+    btn.style.color = '#4b5563';
+    btn.style.fontWeight = 'normal';
+    btn.style.borderColor = '#d1d5db';
+  });
+  el.style.background = '#dbeafe';
+  el.style.color = '#1e3a8a';
+  el.style.fontWeight = 'bold';
+  el.style.borderColor = '#2563eb';
+  filterJPCardTable();
+}
+
+// 5. 關鍵字搜尋過濾（同步過濾信用卡表與行動支付表）
+function filterJPCardTable() {
+  const keyword = document.getElementById('jpCardSearch').value.trim().toLowerCase();
+  
+  // 過濾信用卡表格
+  const cardRows = document.querySelectorAll('#jpCardRankTable tbody tr.jp-filter-row');
+  let visibleCards = 0;
+  cardRows.forEach(row => {
+    const text = row.innerText.toLowerCase();
+    const rowCat = row.getAttribute('data-cat') || '';
+    const matchCat = (activeJPCardCat === 'all') || rowCat.includes(activeJPCardCat);
+    const matchKeyword = text.includes(keyword);
+
+    if (matchCat && matchKeyword) {
+      row.style.display = '';
+      visibleCards++;
+    } else {
+      row.style.display = 'none';
+    }
+  });
+  document.getElementById('jpCreditCardSection').style.display = visibleCards > 0 ? 'block' : 'none';
+
+  // 過濾行動支付表格
+  const payRows = document.querySelectorAll('#jpMobilePayTable tbody tr.jp-filter-row');
+  let visiblePays = 0;
+  payRows.forEach(row => {
+    const text = row.innerText.toLowerCase();
+    const rowCat = row.getAttribute('data-cat') || '';
+    const matchCat = (activeJPCardCat === 'all') || rowCat.includes(activeJPCardCat);
+    const matchKeyword = text.includes(keyword);
+
+    if (matchCat && matchKeyword) {
+      row.style.display = '';
+      visiblePays++;
+    } else {
+      row.style.display = 'none';
+    }
+  });
+  document.getElementById('jpMobilePaySection').style.display = visiblePays > 0 ? 'block' : 'none';
+}
+
+// 6. 點擊表頭排序（信用卡表格）
+function sortJPCardTable(colIndex, type) {
+  const table = document.getElementById('jpCardRankTable');
+  const tbody = table.querySelector('tbody');
+  const rows = Array.from(tbody.querySelectorAll('tr'));
+  const currentDir = sortJPCardDir[colIndex] || 1;
+  const newDir = -currentDir;
+  sortJPCardDir[colIndex] = newDir;
+
+  rows.sort((a, b) => {
+    if (type === 'num') {
+      const valA = parseFloat(a.children[colIndex].getAttribute('data-val')) || 0;
+      const valB = parseFloat(b.children[colIndex].getAttribute('data-val')) || 0;
+      return (valA - valB) * newDir;
+    } else {
+      const valA = a.children[colIndex].innerText.trim();
+      const valB = b.children[colIndex].innerText.trim();
+      return valA.localeCompare(valB, 'zh-Hant') * newDir;
+    }
+  });
+
+  rows.forEach(row => tbody.appendChild(row));
+}
+</script>
