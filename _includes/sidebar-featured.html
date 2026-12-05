@@ -32,24 +32,93 @@
     </div>
 </div>
 
-<!-- 最新文章欄 -->
-<div class="mb-5">
-    <h5 class="font-weight-bold spanborder"><span>最新文章</span></h5>
-    <ol class="list-featured">
+<!-- ==================== 小牛仔 GitHub 專屬多功能側欄 開始 ==================== -->
+<div class="cowboy-github-sidebar" style="width: 100%; max-width: 100%; box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif;">
+
+  <!-- 1. 【小牛仔簡介 ＋ YouTube 頻道訂閱卡】 -->
+  <div style="background: linear-gradient(135deg, #F9F6FF 0%, #f3e8ff 100%); border: 1.5px solid #d4c4e9; border-radius: 14px; padding: 18px 16px; margin-bottom: 20px; text-align: center; box-shadow: 0 3px 10px rgba(74, 42, 115, 0.06);">
+    <img src="/assets/images/avatar1.jpg" alt="小牛仔" style="width: 72px; height: 72px; border-radius: 50%; object-fit: cover; border: 3px solid #8A63D2; margin: 0 auto 10px; display: block; background: #fff;">
+    <div style="font-size: 16px; font-weight: 800; color: #4A2A73; margin-bottom: 6px;">
+      小牛仔的飛行時光 ✈️
+    </div>
+    <p style="font-size: 13px; color: #57606a; line-height: 1.55; margin: 0 0 14px 0;">
+      旅居劍橋・熱愛飛行哩程、機場貴賓室開箱與省錢旅遊攻略，在這裡紀錄小牛仔家的生活點滴 🐾
+    </p>
+    <a href="https://www.youtube.com/@%E5%B0%8F%E7%89%9B%E4%BB%94UK-q5j?sub_confirmation=1" target="_blank" rel="noopener"
+      style="display: inline-block; width: 100%; box-sizing: border-box; padding: 9px 14px; background: #4A2A73; color: #ffffff !important; border-radius: 20px; font-size: 13.5px; font-weight: 700; text-decoration: none; box-shadow: 0 2px 6px rgba(74, 42, 115, 0.25);">
+      🔔 訂閱小牛仔 YouTube 頻道
+    </a>
+  </div>
+
+  <!-- 2. 【智慧切換區】首頁顯示「鎮店懶人包」，文章內頁顯示「最新文章」 -->
+  {% if page.url == "/" %}
+    <!-- 首頁專屬：🔥 鎮店懶人包精選（不與主欄重複） -->
+    <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 16px; margin-bottom: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.03);">
+      <div style="font-size: 15px; font-weight: 800; color: #4A2A73; border-bottom: 2px solid #ede9fe; padding-bottom: 8px; margin-bottom: 12px;">
+        🔥 必看鎮店懶人包
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 10px;">
+        <a href="/japan-credit-card-ranking/" style="display: block; padding: 8px 10px; background: #f8fafc; border-left: 3px solid #2563eb; border-radius: 6px; text-decoration: none; color: #1e293b; font-size: 13.5px; font-weight: 700;">
+          🇯🇵 日本刷卡＆PayPay回饋總表
+        </a>
+        <a href="https://s875261.pixnet.net/blog/posts/858779887513584479" target="_blank" rel="noopener" style="display: block; padding: 8px 10px; background: #f8fafc; border-left: 3px solid #8A63D2; border-radius: 6px; text-decoration: none; color: #1e293b; font-size: 13.5px; font-weight: 700;">
+          ✈️ 桃園機場三大貴賓室比較
+        </a>
+        <a href="https://s875261.pixnet.net/blog/posts/856175480473078034" target="_blank" rel="noopener" style="display: block; padding: 8px 10px; background: #f8fafc; border-left: 3px solid #059669; border-radius: 6px; text-decoration: none; color: #1e293b; font-size: 13.5px; font-weight: 700;">
+          🎓 劍橋 2 天 1 夜散步與學院攻略
+        </a>
+        <a href="https://s875261.pixnet.net/blog/posts/958032912416983057" target="_blank" rel="noopener" style="display: block; padding: 8px 10px; background: #f8fafc; border-left: 3px solid #d97706; border-radius: 6px; text-decoration: none; color: #1e293b; font-size: 13.5px; font-weight: 700;">
+          💷 英國 TopCashback 返利全攻略
+        </a>
+      </div>
+    </div>
+  {% else %}
+    <!-- 文章內頁專屬：自動抓取最新 5 篇文章 -->
+    <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 16px; margin-bottom: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.03);">
+      <div style="font-size: 15px; font-weight: 800; color: #4A2A73; border-bottom: 2px solid #ede9fe; padding-bottom: 8px; margin-bottom: 12px;">
+        🆕 最新旅遊與優惠文章
+      </div>
+      <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px;">
         {% for post in site.posts limit:5 %}
-        <li class="mb-4">
-            <span>
-                <h6 class="font-weight-bold">
-                    <a href="{{ site.baseurl }}{{ post.url }}" class="text-dark">{{ post.title }}</a>
-                </h6>
-                <span class="d-block text-muted small">
-                    {{ post.date | date: '%Y-%m-%d' }}
-                    {% if post.categories.size > 0 %}
-                    ・{{ post.categories | join: ', ' }}
-                    {% endif %}
-                </span>
-            </span>
-        </li>
+          <li style="border-bottom: 1px dashed #e2e8f0; padding-bottom: 8px;">
+            <a href="{{ post.url | relative_url }}" style="text-decoration: none; color: #1e293b; font-size: 13.5px; font-weight: 600; line-height: 1.45; display: block;">
+              📍 {{ post.title }}
+            </a>
+            <span style="font-size: 11.5px; color: #94a3b8;">{{ post.date | date: "%Y-%m-%d" }}</span>
+          </li>
         {% endfor %}
-    </ol>
+      </ul>
+    </div>
+  {% endif %}
+
+  <!-- 3. 【🎁 專屬好康／返利傳送門】 -->
+  <div style="background: #fffbeb; border: 1.5px solid #fde68a; border-radius: 14px; padding: 16px; margin-bottom: 20px;">
+    <div style="font-size: 15px; font-weight: 800; color: #92400e; margin-bottom: 8px;">
+      🎁 讀者專屬返利好康
+    </div>
+    <p style="font-size: 13px; color: #4b5563; line-height: 1.55; margin: 0 0 12px 0;">
+      英國網購與訂房必備！透過好友推薦註冊 <strong>TopCashback</strong>，免費現領 <strong>£10 英鎊</strong>迎新獎勵金，Klook 訂票最高享 13% 回饋！
+    </p>
+    <a href="https://www.topcashback.co.uk/ref/s875261" target="_blank" rel="nofollow ugc noreferrer noopener"
+      style="display: block; text-align: center; padding: 8px 12px; background: #16a34a; color: #ffffff !important; border-radius: 8px; font-size: 13px; font-weight: 700; text-decoration: none;">
+      👉 免費註冊領 £10 獎勵金
+    </a>
+  </div>
+
+  <!-- 4. 【📂 熱門主題與分類導航】（自動讀取全站分類） -->
+  <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 16px; margin-bottom: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.03);">
+    <div style="font-size: 15px; font-weight: 800; color: #4A2A73; border-bottom: 2px solid #ede9fe; padding-bottom: 8px; margin-bottom: 12px;">
+      📂 文章主題分類
+    </div>
+    <div style="display: flex; flex-wrap: wrap; gap: 6px;">
+      {% for category in site.categories %}
+        <a href="{{ '/categories#' | append: category[0] | slugify | relative_url }}"
+          style="background: #F9F6FF; color: #4A2A73; border: 1px solid #d4c4e9; padding: 4px 10px; border-radius: 16px; font-size: 12.5px; font-weight: 600; text-decoration: none;">
+          {{ category[0] }} ({{ category[1].size }})
+        </a>
+      {% endfor %}
+    </div>
+  </div>
+
 </div>
+<!-- ==================== 小牛仔 GitHub 專屬多功能側欄 結束 ==================== -->
