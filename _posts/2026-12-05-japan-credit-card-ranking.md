@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: post
 title: "【日本刷卡與 PayPay 行動支付回饋全攻略】2026最新百貨藥妝、超商、交通景點省錢懶人包"
 date: 2026-12-05
 categories:  [日本旅遊, 日本優惠, 信用卡優惠, 支付優惠]
