@@ -28,10 +28,6 @@ description: "2026最新日本旅遊刷卡與行動支付回饋整理！收錄�
   </iframe>
 </div>
 
-<p style="text-align: right; font-size: 13px; color: #64748b; margin-top: -10px; margin-bottom: 24px;">
-  💡 手機版若想全螢幕操作或列印保存，可 <a href="/japan-card.html" target="_blank" rel="noopener" style="color: #1d4ed8; font-weight: 700; text-decoration: underline;">點此開啟獨立完整版頁面 ➔</a>
-</p>
-
 ---
 
 ## 結語
@@ -42,8 +38,8 @@ description: "2026最新日本旅遊刷卡與行動支付回饋整理！收錄�
 > **延伸閱讀：**
 > * [【日本吃喝優惠】免費補水站、超市宵夜、超商回饋金！](https://s875261.pixnet.net/blog/posts/9577446572)  
 > * [【全日空里程】ANA Mileage Club 日本航空(星空聯盟)哩程累積+兌換活動！](https://s875261.pixnet.net/blog/posts/901743909766385478)  
-* 📌 **更多完整旅遊攻略、機票促銷與住宿開箱**：歡迎前往 [小牛仔的飛行時光（痞客邦主站）](https://s875261.pixnet.net/blog) 看攻略。
-* 🎥 **旅遊實拍與省錢教學影片**：歡迎訂閱 [小牛仔頻道 YouTube](https://www.youtube.com/@%E5%B0%8F%E7%89%9B%E4%BB%94UK-q5j?sub_confirmation=1)，一起省錢玩世界！
+* **更多完整旅遊攻略、機票促銷與住宿開箱**：歡迎前往 [小牛仔的飛行時光（痞客邦主站）](https://s875261.pixnet.net/blog) 看攻略。
+* **旅遊實拍與省錢教學影片**：歡迎訂閱 [小牛仔頻道 YouTube](https://www.youtube.com/@%E5%B0%8F%E7%89%9B%E4%BB%94UK-q5j?sub_confirmation=1)，一起省錢玩世界！
 
 ### 🎥 機場與各地旅遊｜精選
 
