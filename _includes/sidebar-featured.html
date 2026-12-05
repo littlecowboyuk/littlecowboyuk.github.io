@@ -32,10 +32,10 @@
     </div>
 </div>
 
-<!-- ==================== 小牛仔 GitHub 專屬多功能側欄 開始 ==================== -->
-<div class="cowboy-github-sidebar" style="width: 100%; max-width: 100%; box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans TC', sans-serif;">
+<!-- ==================== 小牛仔 GitHub 主題風格一致側欄 開始 ==================== -->
+<div class="cowboy-github-sidebar" style="width: 100%; max-width: 100%; box-sizing: border-box;">
 
-  <!-- 1. 【Featured 精選文章】 -->
+  <!-- 1. 【Featured 精選文章】（維持主題原生雜誌樣式） -->
   <div class="mb-5">
     <h4 class="font-weight-bold spanborder"><span>Featured</span></h4>  
     <ol class="list-featured">				
@@ -58,7 +58,7 @@
     </ol>
   </div> 
 
-  <!-- 2. 【文章分類欄】 -->
+  <!-- 2. 【文章分類欄】（維持主題原生按鈕樣式） -->
   <div class="mb-5">
     <h5 class="font-weight-bold spanborder"><span>文章分類</span></h5>
     <div class="d-flex flex-wrap">
@@ -72,268 +72,113 @@
   </div>
 
   <!-- 3. 【智慧切換區】首頁顯示「必看懶人包」，文章內頁顯示「最新文章」 -->
-  {% if page.url == "/" %}
-    <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 16px; margin-bottom: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.03);">
-      <div style="font-size: 15px; font-weight: 800; color: #4A2A73; border-bottom: 2px solid #ede9fe; padding-bottom: 8px; margin-bottom: 12px;">
-        🔥 必看懶人包
-      </div>
-      <div style="display: flex; flex-direction: column; gap: 10px;">
-        <a href="/japan-credit-card-ranking/" style="display: block; padding: 8px 10px; background: #f8fafc; border-left: 3px solid #2563eb; border-radius: 6px; text-decoration: none; color: #1e293b; font-size: 13.5px; font-weight: 700;">
-          🇯🇵 日本刷卡＆PayPay回饋總表
-        </a>
-        <a href="https://s875261.pixnet.net/blog/posts/858779887513584479" target="_blank" rel="noopener" style="display: block; padding: 8px 10px; background: #f8fafc; border-left: 3px solid #8A63D2; border-radius: 6px; text-decoration: none; color: #1e293b; font-size: 13.5px; font-weight: 700;">
-          ✈️ 桃園機場三大貴賓室比較
-        </a>
-        <a href="https://s875261.pixnet.net/blog/posts/856175480473078034" target="_blank" rel="noopener" style="display: block; padding: 8px 10px; background: #f8fafc; border-left: 3px solid #059669; border-radius: 6px; text-decoration: none; color: #1e293b; font-size: 13.5px; font-weight: 700;">
-          🎓 劍橋2天1夜散步與學院攻略
-        </a>
-        <a href="https://s875261.pixnet.net/blog/posts/958032912416983057" target="_blank" rel="noopener" style="display: block; padding: 8px 10px; background: #f8fafc; border-left: 3px solid #d97706; border-radius: 6px; text-decoration: none; color: #1e293b; font-size: 13.5px; font-weight: 700;">
-          💷 英國 TopCashback 返利全攻略
-        </a>
-      </div>
-    </div>
-  {% else %}
-    <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 16px; margin-bottom: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.03);">
-      <div style="font-size: 15px; font-weight: 800; color: #4A2A73; border-bottom: 2px solid #ede9fe; padding-bottom: 8px; margin-bottom: 12px;">
-        🆕 最新旅遊與優惠文章
-      </div>
-      <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px;">
+  <div class="mb-5">
+    {% if page.url == "/" %}
+      <h5 class="font-weight-bold spanborder"><span>必看懶人包</span></h5>
+      <ul class="list-unstyled" style="margin: 0;">
+        <li class="mb-2 pb-2" style="border-bottom: 1px solid #f1f3f5;">
+          <a href="/japan-credit-card-ranking/" class="text-dark font-weight-bold" style="font-size: 14px; text-decoration: none;">
+            🇯🇵 日本刷卡＆PayPay回饋總表
+          </a>
+        </li>
+        <li class="mb-2 pb-2" style="border-bottom: 1px solid #f1f3f5;">
+          <a href="https://s875261.pixnet.net/blog/posts/858779887513584479" target="_blank" rel="noopener" class="text-dark font-weight-bold" style="font-size: 14px; text-decoration: none;">
+            ✈️ 桃園機場三大貴賓室比較
+          </a>
+        </li>
+        <li class="mb-2 pb-2" style="border-bottom: 1px solid #f1f3f5;">
+          <a href="https://s875261.pixnet.net/blog/posts/856175480473078034" target="_blank" rel="noopener" class="text-dark font-weight-bold" style="font-size: 14px; text-decoration: none;">
+            🎓 劍橋2天1夜散步與學院攻略
+          </a>
+        </li>
+        <li class="mb-2">
+          <a href="https://s875261.pixnet.net/blog/posts/958032912416983057" target="_blank" rel="noopener" class="text-dark font-weight-bold" style="font-size: 14px; text-decoration: none;">
+            💷 英國 TopCashback 返利全攻略
+          </a>
+        </li>
+      </ul>
+    {% else %}
+      <h5 class="font-weight-bold spanborder"><span>最新文章</span></h5>
+      <ul class="list-unstyled" style="margin: 0;">
         {% for post in site.posts limit:5 %}
-          <li style="border-bottom: 1px dashed #e2e8f0; padding-bottom: 8px;">
-            <a href="{{ post.url | relative_url }}" style="text-decoration: none; color: #1e293b; font-size: 13.5px; font-weight: 600; line-height: 1.45; display: block;">
-              📍 {{ post.title }}
+          <li class="mb-3 pb-2" style="border-bottom: 1px solid #f1f3f5;">
+            <a href="{{ post.url | relative_url }}" class="text-dark font-weight-bold" style="font-size: 14px; line-height: 1.45; display: block; text-decoration: none;">
+              {{ post.title }}
             </a>
-            <span style="font-size: 11.5px; color: #94a3b8;">{{ post.date | date: "%Y-%m-%d" }}</span>
+            <small class="text-muted">{{ post.date | date: "%Y-%m-%d" }}</small>
           </li>
         {% endfor %}
       </ul>
-    </div>
-  {% endif %}
+    {% endif %}
+  </div>
 
-  <!-- 4. 【📍 15大熱門地圖推薦】 -->
-  <div class="my-maps-sidebar" style="width: 100%; box-sizing: border-box; padding: 14px; background-color: #f9f9f9; border-radius: 14px; border: 1px solid #e2e8f0; margin-bottom: 20px;">
-    <h3 style="font-size: 16px; font-weight: bold; color: #333; margin-top: 0; margin-bottom: 15px; border-bottom: 2px solid #4A2A73; padding-bottom: 6px; text-align: center;">
-      📍 15大熱門地圖推薦
-    </h3>
+  <!-- 4. 【15大熱門地圖推薦】（統一為 GitHub 主題極簡清單風） -->
+  <div class="mb-5">
+    <h5 class="font-weight-bold spanborder"><span>熱門旅遊地圖 (15)</span></h5>
     
     <!-- 台灣地圖 -->
-    <div style="margin-bottom: 15px;">
-      <h4 style="font-size: 14px; font-weight: bold; color: #d9534f; margin: 0 0 8px 0; border-left: 3px solid #d9534f; padding-left: 6px;">
-        🇹🇼 台灣旅遊地圖 (5)
-      </h4>
-      <ul style="list-style: none; padding: 0; margin: 0;">
-        <li style="margin-bottom: 6px; font-size: 13px;">
-          <a href="https://www.google.com/maps/d/u/0/edit?mid=1Bk5L_ebnaj52ACkzMRdTXG4iMs1hTiA&usp=sharing" target="_blank" rel="noopener" style="color: #4A2A73; text-decoration: none; display: block; padding: 3px 0;">
-            ▶ 1. 【金門3日懶人包】24景點總覽
-          </a>
-        </li>
-        <li style="margin-bottom: 6px; font-size: 13px;">
-          <a href="https://www.google.com/maps/d/u/0/edit?mid=1q_eAdc51dPtAcm1jmRGlEaeyhmZJcq4&usp=sharing" target="_blank" rel="noopener" style="color: #4A2A73; text-decoration: none; display: block; padding: 3px 0;">
-            ▶ 2. 苗栗旅遊10景點一次看
-          </a>
-        </li>
-        <li style="margin-bottom: 6px; font-size: 13px;">
-          <a href="https://www.google.com/maps/d/u/0/edit?mid=10YeNBItx1DVlzcAgsZWlfnwU_EXlWC4&usp=sharing" target="_blank" rel="noopener" style="color: #4A2A73; text-decoration: none; display: block; padding: 3px 0;">
-            ▶ 3. 金門美食3日遊—9間必吃地圖
-          </a>
-        </li>
-        <li style="margin-bottom: 6px; font-size: 13px;">
-          <a href="https://www.google.com/maps/d/u/0/edit?mid=1vjg987bJMxIrULox5NV9sTH_Av5YPCw&usp=sharing" target="_blank" rel="noopener" style="color: #4A2A73; text-decoration: none; display: block; padding: 3px 0;">
-            ▶ 4. 苗栗市美食14間 地圖總覽
-          </a>
-        </li>
-        <li style="margin-bottom: 6px; font-size: 13px;">
-          <a href="https://www.google.com/maps/d/u/0/edit?mid=1cD3iQHIa8h9b8oTLxCvDe_4FJMNkTyg&usp=sharing" target="_blank" rel="noopener" style="color: #4A2A73; text-decoration: none; display: block; padding: 3px 0;">
-            ▶ 5. 2026 苗栗「500碗」地圖
-          </a>
-        </li>
+    <div class="mb-3">
+      <div class="font-weight-bold text-muted mb-2" style="font-size: 12.5px; letter-spacing: 0.5px;">🇹🇼 台灣旅遊地圖</div>
+      <ul class="list-unstyled" style="margin: 0; font-size: 13.5px;">
+        <li class="mb-1"><a href="https://www.google.com/maps/d/u/0/edit?mid=1Bk5L_ebnaj52ACkzMRdTXG4iMs1hTiA&usp=sharing" target="_blank" rel="noopener" class="text-dark">1. 【金門3日懶人包】24景點總覽</a></li>
+        <li class="mb-1"><a href="https://www.google.com/maps/d/u/0/edit?mid=1q_eAdc51dPtAcm1jmRGlEaeyhmZJcq4&usp=sharing" target="_blank" rel="noopener" class="text-dark">2. 苗栗旅遊10景點一次看</a></li>
+        <li class="mb-1"><a href="https://www.google.com/maps/d/u/0/edit?mid=10YeNBItx1DVlzcAgsZWlfnwU_EXlWC4&usp=sharing" target="_blank" rel="noopener" class="text-dark">3. 金門美食3日遊—9間必吃地圖</a></li>
+        <li class="mb-1"><a href="https://www.google.com/maps/d/u/0/edit?mid=1vjg987bJMxIrULox5NV9sTH_Av5YPCw&usp=sharing" target="_blank" rel="noopener" class="text-dark">4. 苗栗市美食14間 地圖總覽</a></li>
+        <li class="mb-1"><a href="https://www.google.com/maps/d/u/0/edit?mid=1cD3iQHIa8h9b8oTLxCvDe_4FJMNkTyg&usp=sharing" target="_blank" rel="noopener" class="text-dark">5. 2026 苗栗「500碗」地圖</a></li>
       </ul>
     </div>
-
-    <hr style="border: 0; border-top: 1px dashed #ccc; margin: 12px 0;">
 
     <!-- 日本地圖 -->
-    <div style="margin-bottom: 15px;">
-      <h4 style="font-size: 14px; font-weight: bold; color: #800080; margin: 0 0 8px 0; border-left: 3px solid #800080; padding-left: 6px;">
-        🇯🇵 日本旅遊地圖 (5)
-      </h4>
-      <ul style="list-style: none; padding: 0; margin: 0;">
-        <li style="margin-bottom: 6px; font-size: 13px;">
-          <a href="https://www.google.com/maps/d/u/0/edit?mid=1GIyp5xfNNVVriGYJroWHFj2_ALmc668&usp=sharing" target="_blank" rel="noopener" style="color: #4A2A73; text-decoration: none; display: block; padding: 3px 0;">
-            ▶ 1. 京都9間特色咖啡廳推薦
-          </a>
-        </li>
-        <li style="margin-bottom: 6px; font-size: 13px;">
-          <a href="https://www.google.com/maps/d/u/0/edit?mid=1IRD7q6C6rBy0maJaSZVokddPtIQG2Vw&usp=sharing" target="_blank" rel="noopener" style="color: #4A2A73; text-decoration: none; display: block; padding: 3px 0;">
-            ▶ 2. 京都車站早餐店12間精選
-          </a>
-        </li>
-        <li style="margin-bottom: 6px; font-size: 13px;">
-          <a href="https://www.google.com/maps/d/u/0/edit?mid=1OtXGmdfbwV6C91EzZlmskk56Vkd9sCI&usp=sharing" target="_blank" rel="noopener" style="color: #4A2A73; text-decoration: none; display: block; padding: 3px 0;">
-            ▶ 3. 10間人氣連鎖餐廳在京都的38處分店資訊
-          </a>
-        </li>
-        <li style="margin-bottom: 6px; font-size: 13px;">
-          <a href="https://www.google.com/maps/d/u/0/edit?mid=1nlACT9fPyoRYDSnhvnNJu1tlKpO-Fv4&usp=sharing" target="_blank" rel="noopener" style="color: #4A2A73; text-decoration: none; display: block; padding: 3px 0;">
-            ▶ 4. 【東京自由行新手】超詳細攻略版：交通・住宿・行程
-          </a>
-        </li>
-        <li style="margin-bottom: 6px; font-size: 13px;">
-          <a href="https://www.google.com/maps/d/u/0/edit?mid=10d6_TtG4yQmkGhWWAeogzpe1rSW3i7U&usp=sharing" target="_blank" rel="noopener" style="color: #4A2A73; text-decoration: none; display: block; padding: 3px 0;">
-            ▶ 5. 錦糸町周邊有什麼景點？
-          </a>
-        </li>
+    <div class="mb-3 pt-2" style="border-top: 1px solid #f1f3f5;">
+      <div class="font-weight-bold text-muted mb-2" style="font-size: 12.5px; letter-spacing: 0.5px;">🇯🇵 日本旅遊地圖</div>
+      <ul class="list-unstyled" style="margin: 0; font-size: 13.5px;">
+        <li class="mb-1"><a href="https://www.google.com/maps/d/u/0/edit?mid=1GIyp5xfNNVVriGYJroWHFj2_ALmc668&usp=sharing" target="_blank" rel="noopener" class="text-dark">1. 京都9間特色咖啡廳推薦</a></li>
+        <li class="mb-1"><a href="https://www.google.com/maps/d/u/0/edit?mid=1IRD7q6C6rBy0maJaSZVokddPtIQG2Vw&usp=sharing" target="_blank" rel="noopener" class="text-dark">2. 京都車站早餐店12間精選</a></li>
+        <li class="mb-1"><a href="https://www.google.com/maps/d/u/0/edit?mid=1OtXGmdfbwV6C91EzZlmskk56Vkd9sCI&usp=sharing" target="_blank" rel="noopener" class="text-dark">3. 10間人氣連鎖餐廳京都38處分店</a></li>
+        <li class="mb-1"><a href="https://www.google.com/maps/d/u/0/edit?mid=1nlACT9fPyoRYDSnhvnNJu1tlKpO-Fv4&usp=sharing" target="_blank" rel="noopener" class="text-dark">4. 【東京自由行新手】交通・住宿・行程</a></li>
+        <li class="mb-1"><a href="https://www.google.com/maps/d/u/0/edit?mid=10d6_TtG4yQmkGhWWAeogzpe1rSW3i7U&usp=sharing" target="_blank" rel="noopener" class="text-dark">5. 錦糸町周邊有什麼景點？</a></li>
       </ul>
     </div>
-
-    <hr style="border: 0; border-top: 1px dashed #ccc; margin: 12px 0;">
 
     <!-- 英國地圖 -->
-    <div style="margin-bottom: 5px;">
-      <h4 style="font-size: 14px; font-weight: bold; color: #5cb85c; margin: 0 0 8px 0; border-left: 3px solid #5cb85c; padding-left: 6px;">
-        🇬🇧 英國探索地圖 (5)
-      </h4>
-      <ul style="list-style: none; padding: 0; margin: 0;">
-        <li style="margin-bottom: 6px; font-size: 13px;">
-          <a href="https://www.google.com/maps/d/u/0/edit?mid=1YkGQVteFIFa_TPVfZfdAo3iMoI-tyCk&usp=sharing" target="_blank" rel="noopener" style="color: #4A2A73; text-decoration: none; display: block; padding: 3px 0;">
-            ▶ 1. 倫敦熱門10大IG打卡景點
-          </a>
-        </li>
-        <li style="margin-bottom: 6px; font-size: 13px;">
-          <a href="https://www.google.com/maps/d/u/0/edit?mid=1fag-qo1W6f2P0yp6d2o9L9gNC1KoDrg&usp=sharing" target="_blank" rel="noopener" style="color: #4A2A73; text-decoration: none; display: block; padding: 3px 0;">
-            ▶ 2. 愛丁堡快閃之旅 21景點地圖 
-          </a>
-        </li>
-        <li style="margin-bottom: 6px; font-size: 13px;">
-          <a href="https://www.google.com/maps/d/u/0/edit?mid=1LW0Q-LilYfvk4GDg5o_BvIwhpvUeY54&usp=sharing" target="_blank" rel="noopener" style="color: #4A2A73; text-decoration: none; display: block; padding: 3px 0;">
-            ▶ 3. 倫敦人氣博物館/公園/市集
-          </a>
-        </li>
-        <li style="margin-bottom: 6px; font-size: 13px;">
-          <a href="https://www.google.com/maps/d/u/0/edit?mid=107LFdWBZWZR9n5Pk1wWWw7suGvasIGs&usp=sharing" target="_blank" rel="noopener" style="color: #4A2A73; text-decoration: none; display: block; padding: 3px 0;">
-            ▶ 4. 劍橋2天1夜旅遊懶人包｜10大景點(地圖標記)
-          </a>
-        </li>
-        <li style="margin-bottom: 6px; font-size: 13px;">
-          <a href="https://www.google.com/maps/d/u/0/edit?mid=1sijDgry59BXriYucHQj_d0rBeKmsfD4&usp=sharing" target="_blank" rel="noopener" style="color: #4A2A73; text-decoration: none; display: block; padding: 3px 0;">
-            ▶ 5. 免費參觀的劍橋學院(8間地圖總覽)
-          </a>
-        </li>
+    <div class="pt-2" style="border-top: 1px solid #f1f3f5;">
+      <div class="font-weight-bold text-muted mb-2" style="font-size: 12.5px; letter-spacing: 0.5px;">🇬🇧 英國探索地圖</div>
+      <ul class="list-unstyled" style="margin: 0; font-size: 13.5px;">
+        <li class="mb-1"><a href="https://www.google.com/maps/d/u/0/edit?mid=1YkGQVteFIFa_TPVfZfdAo3iMoI-tyCk&usp=sharing" target="_blank" rel="noopener" class="text-dark">1. 倫敦熱門10大IG打卡景點</a></li>
+        <li class="mb-1"><a href="https://www.google.com/maps/d/u/0/edit?mid=1fag-qo1W6f2P0yp6d2o9L9gNC1KoDrg&usp=sharing" target="_blank" rel="noopener" class="text-dark">2. 愛丁堡快閃之旅 21景點地圖</a></li>
+        <li class="mb-1"><a href="https://www.google.com/maps/d/u/0/edit?mid=1LW0Q-LilYfvk4GDg5o_BvIwhpvUeY54&usp=sharing" target="_blank" rel="noopener" class="text-dark">3. 倫敦人氣博物館/公園/市集</a></li>
+        <li class="mb-1"><a href="https://www.google.com/maps/d/u/0/edit?mid=107LFdWBZWZR9n5Pk1wWWw7suGvasIGs&usp=sharing" target="_blank" rel="noopener" class="text-dark">4. 劍橋2天1夜旅遊懶人包｜10大景點</a></li>
+        <li class="mb-1"><a href="https://www.google.com/maps/d/u/0/edit?mid=1sijDgry59BXriYucHQj_d0rBeKmsfD4&usp=sharing" target="_blank" rel="noopener" class="text-dark">5. 免費參觀的劍橋學院(8間總覽)</a></li>
       </ul>
     </div>
   </div>
 
-  <!-- 5. 【可愛側欄推薦框 1：TopCashback 10英鎊】 -->
-  <div class="cute-sidebar-box">
-    <div class="cute-badge">✨ 限定好康 ✨</div>
-    <p class="cute-content">
-      還沒有 Topcashback 嗎？<br>
-      用我的推薦連結註冊，<br>
-      直接免費送你 <span class="highlight-text">10 英鎊</span> 唷！💕
-    </p>
-    <a href="https://www.topcashback.co.uk/ref/s875261" target="_blank" rel="nofollow ugc noreferrer noopener" class="cute-submit-btn">
-      點我領 10 英鎊回饋金！ 🐾
-    </a>
-  </div>
+  <!-- 5. 【讀者專屬推薦禮遇】（極簡白底細框＋主題綠/深色按鈕，捨棄痞客邦粉紅框） -->
+  <div class="mb-5">
+    <h5 class="font-weight-bold spanborder"><span>讀者專屬推薦好康</span></h5>
+    
+    <!-- TopCashback 推薦卡片 -->
+    <div style="background: #f8f9fa; border: 1px solid #e9ecef; border-radius: 6px; padding: 14px; margin-bottom: 12px;">
+      <div class="font-weight-bold text-dark mb-1" style="font-size: 14px;">💷 TopCashback 英國返利網</div>
+      <p class="text-muted mb-2" style="font-size: 13px; line-height: 1.5;">
+        透過推薦連結註冊，免費現領 <strong>10 英鎊 (£10)</strong> 迎新回饋金！
+      </p>
+      <a href="https://www.topcashback.co.uk/ref/s875261" target="_blank" rel="nofollow ugc noreferrer noopener" class="btn btn-sm btn-success btn-block font-weight-bold">
+        立即註冊領 £10 回饋金 ➔
+      </a>
+    </div>
 
-  <!-- 6. 【可愛側欄推薦框 2：Klook NT$80】 -->
-  <div class="cute-sidebar-box">
-    <div class="cute-badge">✨ 限定好康 ✨</div>
-    <p class="cute-content">
-      還沒有 Klook 嗎？<br>
-      用我的推薦連結註冊，<br>
-      直接獲得 <span class="highlight-text">NT$80</span> 優惠碼唷！💕
-    </p>
-    <a href="https://www.klook.com/zh-TW/invite/EY37LK?c=TWD&utm_source=link-input-copy&utm_medium=link-input-copy&utm_campaign=platform-share" target="_blank" rel="nofollow ugc noreferrer noopener" class="cute-submit-btn">
-      點我領 NT$80 優惠碼 🐾
-    </a>
-  </div>
-
-  <!-- 7. 【可愛側欄推薦框 3：Trip.com 推薦碼 O9XB2C】 -->
-  <div class="cute-sidebar-box">
-    <div class="cute-badge">✈️ 機票訂房好康 ✨</div>
-    <p class="cute-content">
-      訂機票、飯店或高鐵票嗎？<br>
-      註冊 Trip.com 輸入專屬推薦碼：<br>
-      <span class="highlight-text" style="font-size: 16px; letter-spacing: 1px;">O9XB2C</span><br>
-      新戶現領旅遊優惠大禮包！💕
-    </p>
-    <a href="https://tw.trip.com/" target="_blank" rel="nofollow ugc noreferrer noopener" onclick="copyTripCode()" class="cute-submit-btn">
-      複製推薦碼 O9XB2C 前往 🐾
-    </a>
+    <!-- Klook 推薦卡片 -->
+    <div style="background: #f8f9fa; border: 1px solid #e9ecef; border-radius: 6px; padding: 14px;">
+      <div class="font-weight-bold text-dark mb-1" style="font-size: 14px;">🎟️ Klook 旅遊體驗與票券</div>
+      <p class="text-muted mb-2" style="font-size: 13px; line-height: 1.5;">
+        透過推薦連結註冊新帳號，直接獲得 <strong>NT$80</strong> 旅遊優惠碼！
+      </p>
+      <a href="https://www.klook.com/zh-TW/invite/EY37LK?c=TWD&utm_source=link-input-copy&utm_medium=link-input-copy&utm_campaign=platform-share" target="_blank" rel="nofollow ugc noreferrer noopener" class="btn btn-sm btn-dark btn-block font-weight-bold">
+        立即註冊領 NT$80 優惠碼 ➔
+      </a>
+    </div>
   </div>
 
 </div>
-
-<!-- 專屬可愛樣式 CSS（統一合併版，100% 貼齊側欄寬度） -->
-<style>
-.cute-sidebar-box {
-  background-color: #fff6f7;
-  border: 2px dashed #ffb7c5;
-  border-radius: 18px;
-  padding: 18px 14px;
-  text-align: center;
-  box-shadow: 0 4px 10px rgba(255, 183, 197, 0.2);
-  margin: 15px 0;
-  width: 100%;
-  max-width: 100%;
-  box-sizing: border-box;
-  font-family: "Arial", "Microsoft JhengHei", sans-serif;
-}
-
-.cute-badge {
-  font-size: 14px;
-  font-weight: bold;
-  color: #e65c7b;
-  background-color: #ffe3e8;
-  padding: 4px 12px;
-  border-radius: 20px;
-  display: inline-block;
-  margin-bottom: 12px;
-  letter-spacing: 1px;
-}
-
-.cute-content {
-  font-size: 13px;
-  color: #5a5253;
-  line-height: 1.65;
-  margin: 0 0 14px 0;
-}
-
-.highlight-text {
-  color: #ff4769;
-  font-weight: bold;
-  font-size: 15px;
-  background: linear-gradient(transparent 60%, #ffdee4 40%);
-}
-
-.cute-submit-btn {
-  display: inline-block;
-  background: linear-gradient(135deg, #ff8fa5 0%, #ff597c 100%);
-  color: #ffffff !important;
-  text-decoration: none !important;
-  padding: 8px 16px;
-  border-radius: 25px;
-  font-size: 13px;
-  font-weight: bold;
-  box-shadow: 0 4px 0 #cc3d59;
-  transition: all 0.2s ease;
-  cursor: pointer;
-}
-
-.cute-submit-btn:hover {
-  transform: translateY(2px);
-  box-shadow: 0 2px 0 #cc3d59;
-  background: linear-gradient(135deg, #ff597c 0%, #e64063 100%);
-}
-</style>
-
-<script>
-// 點擊 Trip.com 按鈕時自動幫讀者複製推薦碼 O9XB2C
-function copyTripCode() {
-  if (navigator.clipboard) {
-    navigator.clipboard.writeText('O9XB2C');
-  }
-}
-</script>
-<!-- ==================== 小牛仔 GitHub 專屬多功能側欄 結束 ==================== -->
+<!-- ==================== 小牛仔 GitHub 主題風格一致側欄 結束 ==================== -->
