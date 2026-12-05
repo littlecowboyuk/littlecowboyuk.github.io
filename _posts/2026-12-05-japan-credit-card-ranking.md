@@ -3,7 +3,7 @@ layout: post
 title: "【日本刷卡與 PayPay 行動支付回饋全攻略】2026最新百貨藥妝、超商、交通景點省錢懶人包"
 date: 2026-12-05
 categories:  [日本旅遊, 日本優惠, 信用卡優惠, 支付優惠]
-tags: [featured, 日本攻略, 日本旅遊, 日本優惠, 機場優惠, 信用卡優惠,  支付優惠, Japan Travel, Japan]
+tags: [日本攻略, 日本旅遊, 日本優惠, 機場優惠, 信用卡優惠,  支付優惠, Japan Travel, Japan]
 image: https://pimg.1px.tw/blog/s875261/post/869581652592903198/882560037757600443.jpg
 description: "2026最新日本旅遊刷卡與行動支付回饋整理！收錄高回饋神卡、PayPay掃碼最高30.5%、指定百貨藥妝量販店加碼，以及超商、餐廳、交通與東京鐵塔門票優惠。"
 ---
