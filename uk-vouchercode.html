@@ -679,7 +679,7 @@
 
 </div>
 
-<!-- 專屬列印優化 CSS -->
+<!-- 專屬列印優化 CSS 與防反白複製設定 -->
 <style>
 @media print {
   .print-hide-block, .print-hide-btn {
@@ -699,6 +699,23 @@
     padding: 6px 8px !important;
     color: #000 !important;
   }
+}
+
+/* 限制表格內容反白選取（保留搜尋框正常輸入） */
+.interactive-tw-deals-container,
+.interactive-uk-deals-container,
+.interactive-jp-deals-container {
+  -webkit-user-select: none; /* Safari / Chrome */
+  -moz-user-select: none;    /* Firefox */
+  -ms-user-select: none;     /* IE / Edge */
+  user-select: none;         /* 標準語法 */
+}
+
+.interactive-tw-deals-container input,
+.interactive-uk-deals-container input,
+.interactive-jp-deals-container input {
+  -webkit-user-select: text !important;
+  user-select: text !important;
 }
 </style>
 
