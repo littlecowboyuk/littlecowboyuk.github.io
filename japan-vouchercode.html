@@ -415,6 +415,45 @@
   }
 }
 </style>
+<!-- 專屬列印優化 CSS 與防反白複製設定 -->
+<style>
+@media print {
+  .print-hide-block, .print-hide-btn {
+    display: none !important;
+  }
+  .interactive-uk-deals-container {
+    margin: 0 !important;
+    width: 100% !important;
+  }
+  #ukDealsTable {
+    width: 100% !important;
+    min-width: 100% !important;
+    font-size: 12px !important;
+  }
+  #ukDealsTable th, #ukDealsTable td {
+    border: 1px solid #ddd !important;
+    padding: 6px 8px !important;
+    color: #000 !important;
+  }
+}
+
+/* 限制表格內容反白選取（保留搜尋框正常輸入） */
+.interactive-tw-deals-container,
+.interactive-uk-deals-container,
+.interactive-jp-deals-container {
+  -webkit-user-select: none; /* Safari / Chrome */
+  -moz-user-select: none;    /* Firefox */
+  -ms-user-select: none;     /* IE / Edge */
+  user-select: none;         /* 標準語法 */
+}
+
+.interactive-tw-deals-container input,
+.interactive-uk-deals-container input,
+.interactive-jp-deals-container input {
+  -webkit-user-select: text !important;
+  user-select: text !important;
+}
+</style>
 
 <!-- 互動、篩選、複製與列印控制腳本（獨立命名，不與台灣/英國版衝突） -->
 <script>
