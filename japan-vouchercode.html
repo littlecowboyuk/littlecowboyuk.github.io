@@ -307,7 +307,7 @@
         </tr>
 
         <!-- ==================== 【獨立色系區塊 3：日本旅遊返利導購 ＆ 推薦註冊領回饋】 ==================== -->
-        <!-- 13. Klook 客路 × TopCashback（已更新為導購疊加優惠） -->
+        <!-- 13. Klook 客路 × TopCashback -->
         <tr data-cat="返利 旅遊" style="background: linear-gradient(90deg, #f0fdf4 0%, #dcfce7 100%); border-top: 2px solid #16a34a;">
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #bbf7d0; font-weight: bold; color: #15803d;">13</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #bbf7d0;">
@@ -356,7 +356,7 @@
       💡 <strong>日本旅遊省錢提醒：</strong>信用卡海外加碼（如國泰 CUBE 日本冬日遊、富邦 J 卡交通卡 10%）多需<strong>「先至銀行 APP 切換權益或準時完成限量登錄」</strong>才符合回饋計算資格，建議出發前先完成設定！
     </div>
 
-    <!-- 推薦相關文章（已新增：日本新制退稅 標註最新） -->
+    <!-- 推薦相關文章 -->
     <div style="margin-top: 10px; padding-top: 10px; border-top: 1px dashed #fecdd3;">
       <div style="font-weight: 700; color: #be123c; margin-bottom: 4px;">📌 延伸閱讀＆日本旅遊省錢攻略文章：</div>
       <div>• 🧾 <a href="https://s875261.pixnet.net/blog/posts/962722847363383901" target="_blank" style="color: #be123c; font-weight: 700; text-decoration: underline;">【日本新制退稅懶人包】日本免稅退稅新制度、流程與注意事項全攻略</a> <span style="background: #e11d48; color: #ffffff; font-size: 11px; padding: 1px 6px; border-radius: 10px; margin-left: 4px;">最新</span></div>
@@ -365,7 +365,7 @@
       <div>• 💳 <a href="https://s875261.pixnet.net/blog/posts/965551788105089561" target="_blank" style="color: #be123c; font-weight: 600; text-decoration: underline;">【哩程攻略】信用卡紅利轉哩程，限時哩程加贈活動懶人包！</a></div>
     </div>
 
-    <!-- 推薦相關影片（已新增：飯店開箱影片推薦 標註最新） -->
+    <!-- 推薦相關影片 -->
     <div style="margin-top: 12px; padding-top: 10px; border-top: 1px dashed #fecdd3;">
       <div style="font-weight: 700; color: #be123c; margin-bottom: 8px;">🎬 推薦相關精選影音（飯店開箱 ＆ 機場貴賓室）：</div>
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px;">
@@ -393,7 +393,7 @@
 
 </div>
 
-<!-- 專屬列印優化 CSS -->
+<!-- 專屬列印優化 CSS 與防反白複製設定 -->
 <style>
 @media print {
   .print-hide-block, .print-hide-btn {
@@ -414,48 +414,22 @@
     color: #000 !important;
   }
 }
-</style>
-<!-- 專屬列印優化 CSS 與防反白複製設定 -->
-<style>
-@media print {
-  .print-hide-block, .print-hide-btn {
-    display: none !important;
-  }
-  .interactive-uk-deals-container {
-    margin: 0 !important;
-    width: 100% !important;
-  }
-  #ukDealsTable {
-    width: 100% !important;
-    min-width: 100% !important;
-    font-size: 12px !important;
-  }
-  #ukDealsTable th, #ukDealsTable td {
-    border: 1px solid #ddd !important;
-    padding: 6px 8px !important;
-    color: #000 !important;
-  }
-}
 
 /* 限制表格內容反白選取（保留搜尋框正常輸入） */
-.interactive-tw-deals-container,
-.interactive-uk-deals-container,
 .interactive-jp-deals-container {
-  -webkit-user-select: none; /* Safari / Chrome */
-  -moz-user-select: none;    /* Firefox */
-  -ms-user-select: none;     /* IE / Edge */
-  user-select: none;         /* 標準語法 */
+  -webkit-user-select: none !important;
+  -moz-user-select: none !important;
+  -ms-user-select: none !important;
+  user-select: none !important;
 }
 
-.interactive-tw-deals-container input,
-.interactive-uk-deals-container input,
 .interactive-jp-deals-container input {
   -webkit-user-select: text !important;
   user-select: text !important;
 }
 </style>
 
-<!-- 互動、篩選、複製與列印控制腳本（獨立命名，不與台灣/英國版衝突） -->
+<!-- 互動、篩選、複製、列印與防右鍵複製控制腳本 -->
 <script>
 let activeJPDealsCat = 'all';
 let sortJPDealsDir = { 1: 1, 2: 1 };
@@ -553,5 +527,27 @@ function sortJPDealsTable(colIndex) {
 
   rows.forEach(row => tbody.appendChild(row));
 }
+
+// 限制右鍵選單、手動複製與快捷鍵（不影響「📋」按鈕與搜尋框）
+(function() {
+  const jpContainer = document.querySelector('.interactive-jp-deals-container');
+  if (jpContainer) {
+    jpContainer.addEventListener('contextmenu', function(e) {
+      if (e.target.tagName !== 'INPUT') e.preventDefault();
+    });
+    jpContainer.addEventListener('copy', function(e) {
+      if (e.target.tagName !== 'INPUT') e.preventDefault();
+    });
+    jpContainer.addEventListener('dragstart', function(e) {
+      e.preventDefault();
+    });
+  }
+  document.addEventListener('keydown', function(e) {
+    if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+    if ((e.ctrlKey || e.metaKey) && ['c', 'u', 's', 'a'].includes(e.key.toLowerCase())) {
+      e.preventDefault();
+    }
+  });
+})();
 </script>
 <!-- 日本最新優惠（含優惠碼） 互動式純表格模組 結束 -->
