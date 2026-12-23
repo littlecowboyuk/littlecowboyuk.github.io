@@ -8,7 +8,7 @@
   <!-- 表格頂部標題與工具橫幅 -->
   <div style="background-color: #e8f0fe; color: #1a4fd8; padding: 12px 18px; border-radius: 12px 12px 0 0; border: 1px solid #bfdbfe; border-bottom: none; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
     <div style="font-weight: 800; font-size: 18px; letter-spacing: 0.8px; display: flex; align-items: center; gap: 6px;">
-      🇬🇧 英國最新優惠情報站（旅遊住宿・吃喝外送・購物聖誕優惠碼） ///2026.12.16更新///
+      🇬🇧 英國最新優惠情報站（旅遊住宿・吃喝外送・購物聖誕優惠碼） ///2026.12.23更新///
     </div>
     
     <!-- 一鍵列印按鈕 -->
@@ -50,7 +50,7 @@
   <div class="print-hide-block" style="background: #f8fafc; border: 1px solid #bfdbfe; border-bottom: none; padding: 12px 14px; display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: center;">
     <!-- 搜尋框 -->
     <div style="flex: 1 1 240px;">
-      <input type="text" id="ukDealsSearch" placeholder="🔍 搜尋品牌、折扣碼或關鍵字（如: adidas、Gift Card、Glasgow、Avios、Nandos）..." onkeyup="filterUKDealsTable()"
+      <input type="text" id="ukDealsSearch" placeholder="🔍 搜尋品牌、折扣碼或關鍵字（如: FLIX10、聖誕蔬菜、Aldi、Lidl、Tesco）..." onkeyup="filterUKDealsTable()"
         style="width: 100%; padding: 8px 12px; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 13px; outline: none; box-sizing: border-box; background: #fff;">
     </div>
     <!-- 分類快選按鈕（清楚區分各區色系） -->
@@ -249,21 +249,26 @@
           </td>
         </tr>
 
-        <!-- 7-3. 格拉斯哥地鐵（Glasgow Subway）130 週年紀念活動（新增・統一藍色系） -->
+        <!-- 7-3. FlixBus 英國國內線 10% OFF（新增・統一藍色系） -->
         <tr data-cat="旅遊" style="background-color: #f8fafc;">
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #dbeafe; font-weight: bold; color: #1d4ed8;">7-3</td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #dbeafe;">
-            <span style="background: #dbeafe; color: #1e40af; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🚇 旅遊・蘇格蘭地鐵</span>
+            <span style="background: #dbeafe; color: #1e40af; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🚌 旅遊・客運</span>
           </td>
           <td style="padding: 12px; border-bottom: 1px solid #dbeafe; font-weight: 700; color: #1e3a8a;">
-            格拉斯哥地鐵（Glasgow Subway）130 週年紀念
+            FlixBus UK 英國國內線長途巴士
           </td>
           <td style="padding: 12px; text-align: center; border-bottom: 1px solid #dbeafe;">
-            <span style="background: #2563eb; color: #ffffff; padding: 2px 7px; border-radius: 4px; font-size: 11.5px; font-weight: bold;">12/14 全線免費搭</span>
-            <div style="font-size: 11px; color: #1d4ed8; margin-top: 4px; font-weight: 600;">12/14 – 12/18 慶祝活動</div>
+            <div style="display: inline-flex; align-items: center; gap: 4px; margin-bottom: 4px;">
+              <code style="background: #ffffff; color: #1e40af; padding: 2px 6px; border-radius: 4px; font-weight: bold; font-size: 12px; border: 1px solid #93c5fd;">FLIX10</code>
+              <button type="button" onclick="copyUKCode(this, 'FLIX10')" style="padding: 2px 6px; font-size: 11px; cursor: pointer; border: 1px solid #93c5fd; border-radius: 4px; background: #fff;" title="複製FLIX10折扣碼">📋</button>
+            </div>
+            <div style="font-size: 11px; color: #991b1b; font-weight: 600;">12/22 23:59 截止（已結束）</div>
           </td>
           <td style="padding: 12px; border-bottom: 1px solid #dbeafe; color: #1e3a8a; line-height: 1.6;">
-            <strong>格拉斯哥地鐵（Glasgow Subway）</strong>於 <strong>2026 年 12 月 14 日</strong>迎來 <strong>130 週年紀念</strong>，營運單位 <strong>Strathclyde Partnership for Transport（SPT）</strong>於 12/14 當日推出<strong>全線免費搭乘</strong>，並搭配 <strong>12 月 14 日至 18 日</strong>的站內與線上週年慶祝活動！
+            輸入優惠碼 <strong>FLIX10</strong> 預訂英國國內線（UK domestic）FlixBus 車票享 <strong>10% off（9折）</strong>。<br>
+            • <strong>訂票期限：</strong>2026 年 12 月 22 日 23:59（英國時間）前預訂。<br>
+            • <strong>適用搭乘日：</strong>2026 年 12 月 2 日至 2027 年 1 月 31 日（<strong>排除 2026/12/23 – 2027/1/3</strong>）。
           </td>
         </tr>
 
@@ -621,6 +626,29 @@
           </td>
           <td style="padding: 12px; border-bottom: 1px solid #fde68a; color: #78350f; line-height: 1.6;">
             <strong>12 月 1 日 – 12 日</strong>下載 Boots App 並綁定 Advantage Card，每日點擊「<strong>12 Days of Gifting</strong>」門窗並於「My Offers」啟用優惠，即可在門市或官網享當日專屬美妝保養好康。
+          </td>
+        </tr>
+
+        <!-- 26-1. 英國超市聖誕蔬菜超便宜總整理（新增・統一暖琥珀黃色系） -->
+        <tr data-cat="購物 吃喝 聖誕" style="background-color: #fffbeb;">
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #fde68a; font-weight: bold; color: #b45309;">26-1</td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #fde68a;">
+            <span style="background: #fef3c7; color: #92400e; border: 1px solid #d97706; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: bold;">🥕 購物・聖誕蔬菜</span>
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #fde68a; font-weight: 700; color: #78350f;">
+            英國各大超市聖誕蔬菜超低價（8p–15p 大戰）
+          </td>
+          <td style="padding: 12px; text-align: center; border-bottom: 1px solid #fde68a;">
+            <span style="background: #d97706; color: #ffffff; padding: 2px 8px; border-radius: 4px; font-size: 11.5px; font-weight: bold;">每袋約 8p – 15p</span>
+            <div style="font-size: 11px; color: #b45309; margin-top: 4px; font-weight: 600;">12/19 – 12/24 為主</div>
+          </td>
+          <td style="padding: 12px; border-bottom: 1px solid #fde68a; color: #78350f; line-height: 1.65;">
+            英國超市每年聖誕節前夕皆會推出「<strong>聖誕大餐蔬菜超低價</strong>」促銷（常見品項包含紅蘿蔔、歐洲防風草 Parsnips、球芽甘藍 Brussels sprouts、馬鈴薯、花椰菜等，實際售價與日期依各分店當日公告為準）：<br>
+            • <strong>Aldi（Super Six）：</strong>通常約 <strong>8p – 15p</strong> 起，無需會員卡，數量有限售完為止。<br>
+            • <strong>Lidl（Festive Veg）：</strong>通常約 <strong>8p – 15p</strong> 起，搭配 Lidl Plus App 另有會員專屬加碼券。<br>
+            • <strong>Tesco：</strong>多搭配 <strong>Clubcard Price</strong> 推出約 <strong>15p</strong> 左右袋裝蔬菜優惠。<br>
+            • <strong>Sainsbury's：</strong>多搭配 <strong>Nectar Price</strong> 推出約 <strong>15p</strong> 左右聖誕根莖蔬菜優惠。<br>
+            • <strong>Asda / Morrisons：</strong>往年多在 <strong>8p – 15p</strong> 區間跟進，建議出發前至各超市官網或 App 確認當週最新 DM。
           </td>
         </tr>
 
