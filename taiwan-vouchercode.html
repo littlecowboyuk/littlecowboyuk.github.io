@@ -1162,6 +1162,8 @@
 
 </div>
 
+
+<!-- 專屬列印優化 CSS 與防反白複製設定 -->
 <!-- 專屬欄寬調窄、手機版自動卡片化、防反白選取與列印優化 CSS -->
 <style>
 /* ===== 電腦版（桌面版）維持原本 5 欄表格 ===== */
@@ -1315,16 +1317,36 @@
 
 <!-- 互動、篩選、複製、列印與防右鍵複製控制腳本 -->
 <script>
-let activeTWDealsCat = 'all';
-let sortTWDealsDir = { 1: 1, 2: 1 };
+let activeUKDealsCat = 'all';
+let sortUKDealsDir = { 1: 1, 2: 1 };
 
 // 列印功能
-function printTWDealsTable() {
+function printUKDealsTable() {
   window.print();
 }
 
+// 複製 TopCashback 推薦連結
+function copyUKReferral(btn) {
+  const refLink = "https://www.topcashback.co.uk/ref/s875261";
+  navigator.clipboard.writeText(refLink).then(() => {
+    const oldText = btn.innerText;
+    btn.innerText = "✅ 已複製！";
+    btn.style.background = "#dcfce7";
+    btn.style.color = "#15803d";
+    btn.style.borderColor = "#86efac";
+    setTimeout(() => {
+      btn.innerText = oldText;
+      btn.style.background = "#ffffff";
+      btn.style.color = "#374151";
+      btn.style.borderColor = "#d1d5db";
+    }, 2000);
+  }).catch(() => {
+    alert("推薦連結：" + refLink);
+  });
+}
+
 // 一鍵複製折扣碼
-function copyTWCode(btn, code) {
+function copyUKCode(btn, code) {
   navigator.clipboard.writeText(code).then(() => {
     const oldText = btn.innerText;
     btn.innerText = "已複製！";
@@ -1343,29 +1365,24 @@ function copyTWCode(btn, code) {
 }
 
 // 分類切換
-function setTWDealsCategory(cat, el) {
-  activeTWDealsCat = cat;
-  document.querySelectorAll('.twd-filter-btn').forEach(btn => {
+function setUKDealsCategory(cat, el) {
+  activeUKDealsCat = cat;
+  document.querySelectorAll('.ukd-filter-btn').forEach(btn => {
     btn.style.background = '#fff';
     btn.style.color = '#4b5563';
     btn.style.fontWeight = 'normal';
     btn.style.borderColor = '#d1d5db';
   });
-  if (cat === '聖誕元旦') {
-    el.style.background = '#fee2e2';
-    el.style.color = '#b91c1c';
-    el.style.fontWeight = 'bold';
-    el.style.borderColor = '#dc2626';
-  } else if (cat === '機票哩程') {
+  if (cat === '旅遊') {
     el.style.background = '#e0f2fe';
     el.style.color = '#0369a1';
     el.style.fontWeight = 'bold';
     el.style.borderColor = '#0284c7';
-  } else if (cat === '旅遊') {
-    el.style.background = '#dcfce7';
-    el.style.color = '#15803d';
+  } else if (cat === '劍橋') {
+    el.style.background = '#ccfbf1';
+    el.style.color = '#115e59';
     el.style.fontWeight = 'bold';
-    el.style.borderColor = '#16a34a';
+    el.style.borderColor = '#0d9488';
   } else if (cat === '吃喝') {
     el.style.background = '#ffedd5';
     el.style.color = '#9a3412';
@@ -1376,44 +1393,29 @@ function setTWDealsCategory(cat, el) {
     el.style.color = '#92400e';
     el.style.fontWeight = 'bold';
     el.style.borderColor = '#d97706';
-  } else if (cat === '集章免費') {
-    el.style.background = '#ccfbf1';
-    el.style.color = '#115e59';
-    el.style.fontWeight = 'bold';
-    el.style.borderColor = '#0d9488';
-  } else if (cat === '限量登錄') {
-    el.style.background = '#ede9fe';
-    el.style.color = '#5b21b6';
-    el.style.fontWeight = 'bold';
-    el.style.borderColor = '#7c3aed';
-  } else if (cat === '2027新訊') {
-    el.style.background = '#e0e7ff';
-    el.style.color = '#3730a3';
-    el.style.fontWeight = 'bold';
-    el.style.borderColor = '#4f46e5';
   } else if (cat === '返利') {
-    el.style.background = '#ffe4e6';
-    el.style.color = '#be123c';
-    el.style.fontWeight = 'bold';
-    el.style.borderColor = '#f43f5e';
-  } else {
     el.style.background = '#dcfce7';
     el.style.color = '#166534';
     el.style.fontWeight = 'bold';
     el.style.borderColor = '#16a34a';
+  } else {
+    el.style.background = '#dbeafe';
+    el.style.color = '#1e3a8a';
+    el.style.fontWeight = 'bold';
+    el.style.borderColor = '#2563eb';
   }
-  filterTWDealsTable();
+  filterUKDealsTable();
 }
 
 // 關鍵字搜尋過濾
-function filterTWDealsTable() {
-  const keyword = document.getElementById('twDealsSearch').value.trim().toLowerCase();
-  const rows = document.querySelectorAll('#twDealsTable tbody tr');
+function filterUKDealsTable() {
+  const keyword = document.getElementById('ukDealsSearch').value.trim().toLowerCase();
+  const rows = document.querySelectorAll('#ukDealsTable tbody tr');
 
   rows.forEach(row => {
     const text = row.innerText.toLowerCase();
     const rowCat = row.getAttribute('data-cat') || '';
-    const matchCat = (activeTWDealsCat === 'all') || rowCat.includes(activeTWDealsCat);
+    const matchCat = (activeUKDealsCat === 'all') || rowCat.includes(activeUKDealsCat);
     const matchKeyword = text.includes(keyword);
 
     if (matchCat && matchKeyword) {
@@ -1425,13 +1427,13 @@ function filterTWDealsTable() {
 }
 
 // 點擊表頭排序
-function sortTWDealsTable(colIndex) {
-  const table = document.getElementById('twDealsTable');
+function sortUKDealsTable(colIndex) {
+  const table = document.getElementById('ukDealsTable');
   const tbody = table.querySelector('tbody');
   const rows = Array.from(tbody.querySelectorAll('tr'));
-  const currentDir = sortTWDealsDir[colIndex] || 1;
+  const currentDir = sortUKDealsDir[colIndex] || 1;
   const newDir = -currentDir;
-  sortTWDealsDir[colIndex] = newDir;
+  sortUKDealsDir[colIndex] = newDir;
 
   rows.sort((a, b) => {
     const valA = a.children[colIndex].innerText.trim();
@@ -1490,10 +1492,10 @@ function sortTWDealsTable(colIndex) {
       e.preventDefault();
       return false;
     }
-   }, true);
+  }, true);
 })();
 </script>
-<!-- 台灣最新優惠（含優惠碼） 互動式純表格模組 結束 -->
+<!-- 英國最新優惠（含優惠碼） 互動式純表格模組 結束 -->
     <div style="display: flex; align-items: center; justify-content: center; gap: 10px; flex-wrap: wrap; margin: 14px 0;">
   <button type="button" onclick="shareToLine()" style="background: #06C755; color: #fff; border: none; padding: 7px 14px; border-radius: 20px; font-size: 13px; font-weight: 700; cursor: pointer;">
     💬 傳到 LINE 給親友
@@ -1506,15 +1508,14 @@ function sortTWDealsTable(colIndex) {
 <script>
 function shareToLine() {
   // 填入你的痞客邦對應文章網址（不要填 GitHub 網址，流量才會回流部落格！）
-  var blogUrl = "https://s875261.pixnet.net/blog/posts/965166964672514064";
+  var blogUrl = "https://s875261.pixnet.net/blog/posts/965884301709099750";
   var text = "分享一個超實用的最新優惠懶人包！\n" + blogUrl;
   window.open("https://line.me/R/msg/text/?" + encodeURIComponent(text), "_blank");
 }
 function copyShareUrl() {
-  var blogUrl = "https://s875261.pixnet.net/blog/posts/965166964672514064";
+  var blogUrl = "https://s875261.pixnet.net/blog/posts/965884301709099750";
   navigator.clipboard.writeText(blogUrl).then(function() {
     alert("已複製部落格連結！歡迎分享給朋友 💜");
   });
 }
 </script>
-
