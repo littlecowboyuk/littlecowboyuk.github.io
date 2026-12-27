@@ -1162,119 +1162,38 @@
 
 </div>
 
-
-<!-- 專屬列印優化 CSS 與防反白複製設定 -->
-<!-- 專屬欄寬調窄、手機版自動卡片化、防反白選取與列印優化 CSS -->
+<!-- 專屬欄寬調窄、防反白選取與列印優化 CSS -->
 <style>
-/* ===== 電腦版（桌面版）維持原本 5 欄表格 ===== */
 #twDealsTable {
   table-layout: fixed !important;
   width: 100% !important;
   min-width: 100% !important;
 }
 #twDealsTable th:nth-child(1), #twDealsTable td:nth-child(1) {
-  width: 34px !important;
+  width: 30px !important;
   padding: 8px 2px !important;
   font-size: 12px !important;
 }
 #twDealsTable th:nth-child(2), #twDealsTable td:nth-child(2) {
-  width: 86px !important;
+  width: 82px !important;
   padding: 8px 4px !important;
   word-break: break-word !important;
 }
 #twDealsTable th:nth-child(3), #twDealsTable td:nth-child(3) {
-  width: 140px !important;
+  width: 130px !important;
   padding: 8px 6px !important;
   word-break: break-word !important;
 }
 #twDealsTable th:nth-child(4), #twDealsTable td:nth-child(4) {
-  width: 115px !important;
+  width: 110px !important;
   padding: 8px 4px !important;
   word-break: break-word !important;
 }
 #twDealsTable th:nth-child(5), #twDealsTable td:nth-child(5) {
   width: auto !important;
-  padding: 10px 10px !important;
+  padding: 10px 8px !important;
   word-break: break-word !important;
   overflow-wrap: break-word !important;
-}
-
-/* ===== 手機版（寬度小於 768px）自動轉為「滿版卡片式」排版 ===== */
-@media screen and (max-width: 768px) {
-  #twDealsTable,
-  #twDealsTable tbody,
-  #twDealsTable tr,
-  #twDealsTable td {
-    display: block !important;
-    width: 100% !important;
-    box-sizing: border-box !important;
-  }
-
-  /* 隱藏表頭，避免佔空間 */
-  #twDealsTable thead {
-    display: none !important;
-  }
-
-  /* 每筆優惠變成一張獨立卡片 */
-  #twDealsTable tr {
-    margin-bottom: 12px !important;
-    border-radius: 10px !important;
-    border: 1px solid #cbd5e1 !important;
-    padding: 10px 12px !important;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05) !important;
-  }
-
-  /* 移除原本單格底線與固定寬度，全部滿版 */
-  #twDealsTable td {
-    border-bottom: none !important;
-    padding: 4px 0 !important;
-    text-align: left !important;
-    width: 100% !important;
-    max-width: 100% !important;
-  }
-
-  /* 第 1 欄（編號）與第 2 欄（大類標籤）改為並排在卡片最上方 */
-  #twDealsTable td:nth-child(1) {
-    display: inline-block !important;
-    width: auto !important;
-    margin-right: 6px !important;
-    font-size: 13px !important;
-  }
-  #twDealsTable td:nth-child(1)::before {
-    content: "#";
-  }
-  #twDealsTable td:nth-child(2) {
-    display: inline-block !important;
-    width: auto !important;
-  }
-
-  /* 第 3 欄（活動名稱）加粗放大當卡片標題 */
-  #twDealsTable td:nth-child(3) {
-    font-size: 15.5px !important;
-    line-height: 1.45 !important;
-    padding-top: 6px !important;
-    padding-bottom: 4px !important;
-  }
-
-  /* 第 4 欄（優惠碼/期限）靠左顯示 */
-  #twDealsTable td:nth-child(4) {
-    text-align: left !important;
-    padding-bottom: 8px !important;
-    margin-bottom: 6px !important;
-    border-bottom: 1px dashed rgba(0, 0, 0, 0.12) !important;
-  }
-
-  /* 第 5 欄（優惠內容）100% 滿版寬度，徹底解決變一直線問題 */
-  #twDealsTable td:nth-child(5) {
-    font-size: 14px !important;
-    line-height: 1.65 !important;
-    padding: 2px 0 !important;
-  }
-
-  /* 讓內文中的超連結與網址自動斷行，不撐爆手機畫面 */
-  #twDealsTable a {
-    word-break: break-all !important;
-  }
 }
 
 /* 限制表格內容反白選取（保留搜尋框正常輸入） */
@@ -1317,36 +1236,16 @@
 
 <!-- 互動、篩選、複製、列印與防右鍵複製控制腳本 -->
 <script>
-let activeUKDealsCat = 'all';
-let sortUKDealsDir = { 1: 1, 2: 1 };
+let activeTWDealsCat = 'all';
+let sortTWDealsDir = { 1: 1, 2: 1 };
 
 // 列印功能
-function printUKDealsTable() {
+function printTWDealsTable() {
   window.print();
 }
 
-// 複製 TopCashback 推薦連結
-function copyUKReferral(btn) {
-  const refLink = "https://www.topcashback.co.uk/ref/s875261";
-  navigator.clipboard.writeText(refLink).then(() => {
-    const oldText = btn.innerText;
-    btn.innerText = "✅ 已複製！";
-    btn.style.background = "#dcfce7";
-    btn.style.color = "#15803d";
-    btn.style.borderColor = "#86efac";
-    setTimeout(() => {
-      btn.innerText = oldText;
-      btn.style.background = "#ffffff";
-      btn.style.color = "#374151";
-      btn.style.borderColor = "#d1d5db";
-    }, 2000);
-  }).catch(() => {
-    alert("推薦連結：" + refLink);
-  });
-}
-
 // 一鍵複製折扣碼
-function copyUKCode(btn, code) {
+function copyTWCode(btn, code) {
   navigator.clipboard.writeText(code).then(() => {
     const oldText = btn.innerText;
     btn.innerText = "已複製！";
@@ -1365,24 +1264,29 @@ function copyUKCode(btn, code) {
 }
 
 // 分類切換
-function setUKDealsCategory(cat, el) {
-  activeUKDealsCat = cat;
-  document.querySelectorAll('.ukd-filter-btn').forEach(btn => {
+function setTWDealsCategory(cat, el) {
+  activeTWDealsCat = cat;
+  document.querySelectorAll('.twd-filter-btn').forEach(btn => {
     btn.style.background = '#fff';
     btn.style.color = '#4b5563';
     btn.style.fontWeight = 'normal';
     btn.style.borderColor = '#d1d5db';
   });
-  if (cat === '旅遊') {
+  if (cat === '聖誕元旦') {
+    el.style.background = '#fee2e2';
+    el.style.color = '#b91c1c';
+    el.style.fontWeight = 'bold';
+    el.style.borderColor = '#dc2626';
+  } else if (cat === '機票哩程') {
     el.style.background = '#e0f2fe';
     el.style.color = '#0369a1';
     el.style.fontWeight = 'bold';
     el.style.borderColor = '#0284c7';
-  } else if (cat === '劍橋') {
-    el.style.background = '#ccfbf1';
-    el.style.color = '#115e59';
+  } else if (cat === '旅遊') {
+    el.style.background = '#dcfce7';
+    el.style.color = '#15803d';
     el.style.fontWeight = 'bold';
-    el.style.borderColor = '#0d9488';
+    el.style.borderColor = '#16a34a';
   } else if (cat === '吃喝') {
     el.style.background = '#ffedd5';
     el.style.color = '#9a3412';
@@ -1393,29 +1297,44 @@ function setUKDealsCategory(cat, el) {
     el.style.color = '#92400e';
     el.style.fontWeight = 'bold';
     el.style.borderColor = '#d97706';
+  } else if (cat === '集章免費') {
+    el.style.background = '#ccfbf1';
+    el.style.color = '#115e59';
+    el.style.fontWeight = 'bold';
+    el.style.borderColor = '#0d9488';
+  } else if (cat === '限量登錄') {
+    el.style.background = '#ede9fe';
+    el.style.color = '#5b21b6';
+    el.style.fontWeight = 'bold';
+    el.style.borderColor = '#7c3aed';
+  } else if (cat === '2027新訊') {
+    el.style.background = '#e0e7ff';
+    el.style.color = '#3730a3';
+    el.style.fontWeight = 'bold';
+    el.style.borderColor = '#4f46e5';
   } else if (cat === '返利') {
+    el.style.background = '#ffe4e6';
+    el.style.color = '#be123c';
+    el.style.fontWeight = 'bold';
+    el.style.borderColor = '#f43f5e';
+  } else {
     el.style.background = '#dcfce7';
     el.style.color = '#166534';
     el.style.fontWeight = 'bold';
     el.style.borderColor = '#16a34a';
-  } else {
-    el.style.background = '#dbeafe';
-    el.style.color = '#1e3a8a';
-    el.style.fontWeight = 'bold';
-    el.style.borderColor = '#2563eb';
   }
-  filterUKDealsTable();
+  filterTWDealsTable();
 }
 
 // 關鍵字搜尋過濾
-function filterUKDealsTable() {
-  const keyword = document.getElementById('ukDealsSearch').value.trim().toLowerCase();
-  const rows = document.querySelectorAll('#ukDealsTable tbody tr');
+function filterTWDealsTable() {
+  const keyword = document.getElementById('twDealsSearch').value.trim().toLowerCase();
+  const rows = document.querySelectorAll('#twDealsTable tbody tr');
 
   rows.forEach(row => {
     const text = row.innerText.toLowerCase();
     const rowCat = row.getAttribute('data-cat') || '';
-    const matchCat = (activeUKDealsCat === 'all') || rowCat.includes(activeUKDealsCat);
+    const matchCat = (activeTWDealsCat === 'all') || rowCat.includes(activeTWDealsCat);
     const matchKeyword = text.includes(keyword);
 
     if (matchCat && matchKeyword) {
@@ -1427,13 +1346,13 @@ function filterUKDealsTable() {
 }
 
 // 點擊表頭排序
-function sortUKDealsTable(colIndex) {
-  const table = document.getElementById('ukDealsTable');
+function sortTWDealsTable(colIndex) {
+  const table = document.getElementById('twDealsTable');
   const tbody = table.querySelector('tbody');
   const rows = Array.from(tbody.querySelectorAll('tr'));
-  const currentDir = sortUKDealsDir[colIndex] || 1;
+  const currentDir = sortTWDealsDir[colIndex] || 1;
   const newDir = -currentDir;
-  sortUKDealsDir[colIndex] = newDir;
+  sortTWDealsDir[colIndex] = newDir;
 
   rows.sort((a, b) => {
     const valA = a.children[colIndex].innerText.trim();
@@ -1495,7 +1414,7 @@ function sortUKDealsTable(colIndex) {
   }, true);
 })();
 </script>
-<!-- 英國最新優惠（含優惠碼） 互動式純表格模組 結束 -->
+<!-- 台灣最新優惠（含優惠碼） 互動式純表格模組 結束 -->
     <div style="display: flex; align-items: center; justify-content: center; gap: 10px; flex-wrap: wrap; margin: 14px 0;">
   <button type="button" onclick="shareToLine()" style="background: #06C755; color: #fff; border: none; padding: 7px 14px; border-radius: 20px; font-size: 13px; font-weight: 700; cursor: pointer;">
     💬 傳到 LINE 給親友
@@ -1508,12 +1427,12 @@ function sortUKDealsTable(colIndex) {
 <script>
 function shareToLine() {
   // 填入你的痞客邦對應文章網址（不要填 GitHub 網址，流量才會回流部落格！）
-  var blogUrl = "https://s875261.pixnet.net/blog/posts/965884301709099750";
+  var blogUrl = "https://s875261.pixnet.net/blog/posts/965166964672514064";
   var text = "分享一個超實用的最新優惠懶人包！\n" + blogUrl;
   window.open("https://line.me/R/msg/text/?" + encodeURIComponent(text), "_blank");
 }
 function copyShareUrl() {
-  var blogUrl = "https://s875261.pixnet.net/blog/posts/965884301709099750";
+  var blogUrl = "https://s875261.pixnet.net/blog/posts/965166964672514064";
   navigator.clipboard.writeText(blogUrl).then(function() {
     alert("已複製部落格連結！歡迎分享給朋友 💜");
   });
