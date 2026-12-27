@@ -1412,6 +1412,29 @@ function sortTWDealsTable(colIndex) {
       e.preventDefault();
       return false;
     }
+    <div style="display: flex; align-items: center; justify-content: center; gap: 10px; flex-wrap: wrap; margin: 14px 0;">
+  <button type="button" onclick="shareToLine()" style="background: #06C755; color: #fff; border: none; padding: 7px 14px; border-radius: 20px; font-size: 13px; font-weight: 700; cursor: pointer;">
+    💬 傳到 LINE 給親友
+  </button>
+  <button type="button" onclick="copyShareUrl()" style="background: #4A2A73; color: #fff; border: none; padding: 7px 14px; border-radius: 20px; font-size: 13px; font-weight: 700; cursor: pointer;">
+    🔗 複製本頁連結
+  </button>
+</div>
+
+<script>
+function shareToLine() {
+  // 填入你的痞客邦對應文章網址（不要填 GitHub 網址，流量才會回流部落格！）
+  var blogUrl = "https://s875261.pixnet.net/blog/posts/你的文章編號";
+  var text = "分享一個超實用的最新優惠懶人包！\n" + blogUrl;
+  window.open("https://line.me/R/msg/text/?" + encodeURIComponent(text), "_blank");
+}
+function copyShareUrl() {
+  var blogUrl = "https://s875261.pixnet.net/blog/posts/你的文章編號";
+  navigator.clipboard.writeText(blogUrl).then(function() {
+    alert("已複製部落格連結！歡迎分享給朋友 💜");
+  });
+}
+</script>
   }, true);
 })();
 </script>
