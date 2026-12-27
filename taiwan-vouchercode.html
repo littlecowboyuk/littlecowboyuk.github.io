@@ -1163,38 +1163,117 @@
 
 </div>
 
-<!-- 專屬欄寬調窄、防反白選取與列印優化 CSS -->
+<!-- 專屬欄寬調窄、手機版自動卡片化、防反白選取與列印優化 CSS -->
 <style>
+/* ===== 電腦版（桌面版）維持原本 5 欄表格 ===== */
 #twDealsTable {
   table-layout: fixed !important;
   width: 100% !important;
   min-width: 100% !important;
 }
 #twDealsTable th:nth-child(1), #twDealsTable td:nth-child(1) {
-  width: 30px !important;
+  width: 34px !important;
   padding: 8px 2px !important;
   font-size: 12px !important;
 }
 #twDealsTable th:nth-child(2), #twDealsTable td:nth-child(2) {
-  width: 82px !important;
+  width: 86px !important;
   padding: 8px 4px !important;
   word-break: break-word !important;
 }
 #twDealsTable th:nth-child(3), #twDealsTable td:nth-child(3) {
-  width: 130px !important;
+  width: 140px !important;
   padding: 8px 6px !important;
   word-break: break-word !important;
 }
 #twDealsTable th:nth-child(4), #twDealsTable td:nth-child(4) {
-  width: 110px !important;
+  width: 115px !important;
   padding: 8px 4px !important;
   word-break: break-word !important;
 }
 #twDealsTable th:nth-child(5), #twDealsTable td:nth-child(5) {
   width: auto !important;
-  padding: 10px 8px !important;
+  padding: 10px 10px !important;
   word-break: break-word !important;
   overflow-wrap: break-word !important;
+}
+
+/* ===== 手機版（寬度小於 768px）自動轉為「滿版卡片式」排版 ===== */
+@media screen and (max-width: 768px) {
+  #twDealsTable,
+  #twDealsTable tbody,
+  #twDealsTable tr,
+  #twDealsTable td {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  /* 隱藏表頭，避免佔空間 */
+  #twDealsTable thead {
+    display: none !important;
+  }
+
+  /* 每筆優惠變成一張獨立卡片 */
+  #twDealsTable tr {
+    margin-bottom: 12px !important;
+    border-radius: 10px !important;
+    border: 1px solid #cbd5e1 !important;
+    padding: 10px 12px !important;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05) !important;
+  }
+
+  /* 移除原本單格底線與固定寬度，全部滿版 */
+  #twDealsTable td {
+    border-bottom: none !important;
+    padding: 4px 0 !important;
+    text-align: left !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  /* 第 1 欄（編號）與第 2 欄（大類標籤）改為並排在卡片最上方 */
+  #twDealsTable td:nth-child(1) {
+    display: inline-block !important;
+    width: auto !important;
+    margin-right: 6px !important;
+    font-size: 13px !important;
+  }
+  #twDealsTable td:nth-child(1)::before {
+    content: "#";
+  }
+  #twDealsTable td:nth-child(2) {
+    display: inline-block !important;
+    width: auto !important;
+  }
+
+  /* 第 3 欄（活動名稱）加粗放大當卡片標題 */
+  #twDealsTable td:nth-child(3) {
+    font-size: 15.5px !important;
+    line-height: 1.45 !important;
+    padding-top: 6px !important;
+    padding-bottom: 4px !important;
+  }
+
+  /* 第 4 欄（優惠碼/期限）靠左顯示 */
+  #twDealsTable td:nth-child(4) {
+    text-align: left !important;
+    padding-bottom: 8px !important;
+    margin-bottom: 6px !important;
+    border-bottom: 1px dashed rgba(0, 0, 0, 0.12) !important;
+  }
+
+  /* 第 5 欄（優惠內容）100% 滿版寬度，徹底解決變一直線問題 */
+  #twDealsTable td:nth-child(5) {
+    font-size: 14px !important;
+    line-height: 1.65 !important;
+    padding: 2px 0 !important;
+  }
+
+  /* 讓內文中的超連結與網址自動斷行，不撐爆手機畫面 */
+  #twDealsTable a {
+    word-break: break-all !important;
+  }
 }
 
 /* 限制表格內容反白選取（保留搜尋框正常輸入） */
