@@ -9,7 +9,7 @@
   <!-- 表格頂部標題與工具橫幅 -->
   <div style="background-color: #e3f5ea; color: #1e7f4f; padding: 12px 18px; border-radius: 12px 12px 0 0; border: 1px solid #bbf7d0; border-bottom: none; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
     <div style="font-weight: 800; font-size: 18px; letter-spacing: 0.8px; display: flex; align-items: center; gap: 6px;">
-      🇹🇼 台灣最新優惠情報站（聖誕元旦・機票哩程・旅遊・吃喝・購物優惠碼） ///2026.12.30更新///
+      🇹🇼 台灣最新優惠情報站（元旦樂園・機票哩程・旅遊・吃喝・購物優惠碼） ///2027.1.1更新///
     </div>
     
     <!-- LINE 分享、複製連結與一鍵列印按鈕群組 -->
@@ -57,13 +57,13 @@
   <div class="print-hide-block" style="background: #f6faf7; border: 1px solid #bbf7d0; border-bottom: none; padding: 12px 14px; display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: center;">
     <!-- 搜尋框 -->
     <div style="flex: 1 1 240px;">
-      <input type="text" id="twDealsSearch" placeholder="🔍 搜尋關鍵字、折扣碼或品牌（如: 北捷跨年、森里號、紫南宮、吉鶴卡、健康幣）..." onkeyup="filterTWDealsTable()"
+      <input type="text" id="twDealsSearch" placeholder="🔍 搜尋關鍵字、折扣碼或品牌（如: 元旦、小人國、風獅爺、台灣Pay、吉鶴卡）..." onkeyup="filterTWDealsTable()"
         style="width: 100%; padding: 8px 12px; border: 1px solid #d1d5db; border-radius: 6px; font-size: 13px; outline: none; box-sizing: border-box; background: #fff;">
     </div>
     <!-- 分類快選按鈕 -->
     <div style="display: flex; gap: 6px; flex-wrap: wrap;">
       <button type="button" class="twd-filter-btn active" onclick="setTWDealsCategory('all', this)" style="border: 1px solid #16a34a; background: #dcfce7; color: #166534; padding: 5px 12px; border-radius: 6px; font-size: 12.5px; cursor: pointer; font-weight: bold;">全部優惠</button>
-      <button type="button" class="twd-filter-btn" onclick="setTWDealsCategory('聖誕元旦', this)" style="border: 1px solid #dc2626; background: #fef2f2; color: #b91c1c; padding: 5px 12px; border-radius: 6px; font-size: 12.5px; cursor: pointer; font-weight: bold;">🎄 聖誕＆元旦</button>
+      <button type="button" class="twd-filter-btn" onclick="setTWDealsCategory('聖誕元旦', this)" style="border: 1px solid #dc2626; background: #fef2f2; color: #b91c1c; padding: 5px 12px; border-radius: 6px; font-size: 12.5px; cursor: pointer; font-weight: bold;">🎉 元旦＆樂園</button>
       <button type="button" class="twd-filter-btn" onclick="setTWDealsCategory('機票哩程', this)" style="border: 1px solid #0284c7; background: #e0f2fe; color: #0369a1; padding: 5px 12px; border-radius: 6px; font-size: 12.5px; cursor: pointer; font-weight: bold;">✈️ 機票＆哩程</button>
       <button type="button" class="twd-filter-btn" onclick="setTWDealsCategory('旅遊', this)" style="border: 1px solid #16a34a; background: #f0fdf4; color: #15803d; padding: 5px 12px; border-radius: 6px; font-size: 12.5px; cursor: pointer; font-weight: bold;">🚄 旅遊交通住宿</button>
       <button type="button" class="twd-filter-btn" onclick="setTWDealsCategory('吃喝', this)" style="border: 1px solid #ea580c; background: #ffedd5; color: #9a3412; padding: 5px 12px; border-radius: 6px; font-size: 12.5px; cursor: pointer; font-weight: bold;">🍔 吃喝/速食/超商</button>
@@ -92,18 +92,18 @@
         </tr>
       </thead>
       <tbody>
-        <!-- ==================== 【第零大類：聖誕節＆元旦資訊專區（節慶紅一致色系）】 ==================== -->
-        <!-- 1. 台北捷運跨年 42 小時不收班＆元旦指定車站免費搭乘 -->
+        <!-- ==================== 【第零大類：元旦＆樂園活動專區（節慶紅一致色系）】 ==================== -->
+        <!-- 1. 台北捷運跨年營運 42 小時＆元旦免費搭乘 -->
         <tr data-cat="聖誕元旦 旅遊 集章免費" style="background: linear-gradient(90deg, #fef2f2 0%, #fee2e2 100%); border-top: 2px solid #dc2626;">
           <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #fecaca; font-weight: bold; color: #b91c1c;">1</td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #fecaca;">
-            <span style="background: #dc2626; color: #ffffff; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">🎄 聖誕＆元旦</span>
+            <span style="background: #dc2626; color: #ffffff; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">🎉 元旦・交通</span>
           </td>
           <td style="padding: 10px 8px; border-bottom: 1px solid #fecaca; font-weight: 700; color: #7f1d1d;">
             台北捷運跨年營運 42 小時＆元旦免費搭乘
           </td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #fecaca;">
-            <span style="background: #dc2626; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">12/31 – 2027/1/1</span>
+            <span style="background: #dc2626; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">2026/12/31 – 2027/1/1</span>
             <div style="font-size: 11px; color: #b91c1c; margin-top: 3px; font-weight: 600;">42小時 / 免費搭</div>
           </td>
           <td style="padding: 10px 10px; border-bottom: 1px solid #fecaca; color: #7f1d1d; line-height: 1.65;">
@@ -115,23 +115,22 @@
           </td>
         </tr>
 
-        <!-- 2. 聖誕節＆元旦免費入園／參觀景點總整理 -->
+        <!-- 2. 2027 元旦免費入園／參觀景點總整理 -->
         <tr data-cat="聖誕元旦 集章免費 旅遊" style="background: linear-gradient(90deg, #fef2f2 0%, #fee2e2 100%);">
           <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #fecaca; font-weight: bold; color: #b91c1c;">2</td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #fecaca;">
-            <span style="background: #dc2626; color: #ffffff; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">🎄 聖誕＆元旦</span>
+            <span style="background: #dc2626; color: #ffffff; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">🎉 元旦・免費</span>
           </td>
           <td style="padding: 10px 8px; border-bottom: 1px solid #fecaca; font-weight: 700; color: #7f1d1d;">
-            聖誕節＆元旦免費景點總整理（自來水園區・故宮・科博館等）
+            2027 元旦免費景點總整理（故宮・科博館・921園區等）
           </td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #fecaca;">
-            <span style="background: #dc2626; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">12/25・12/28・1/1</span>
+            <span style="background: #dc2626; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">2027/1/1 元旦</span>
             <div style="font-size: 11px; color: #b91c1c; margin-top: 3px; font-weight: 600;">全天免費入園/館</div>
           </td>
           <td style="padding: 10px 10px; border-bottom: 1px solid #fecaca; color: #7f1d1d; line-height: 1.65;">
-            1️⃣ <strong>自來水園區（12/25 聖誕節）：</strong>當天<strong>全天免費入園</strong>！2026 公館聖誕季推戶外管樂芭蕾音樂會、下午美食市集與親子魔術秀。<br>
-            2️⃣ <strong>國立故宮博物院（12/28・2027/1/1）：</strong><strong>12 月 28 日故宮南院</strong>開館紀念免費入館（12/25～28 耶誕連假天天開館）；<strong>2027 年 1 月 1 日元旦當天</strong>，<strong>北院第一展覽館與南院雙雙開放免費參觀</strong>。<br>
-            3️⃣ <strong>元旦免費景點（2027/1/1 免費開放）：</strong><br>
+            1️⃣ <strong>國立故宮博物院（2027/1/1）：</strong>元旦當天，<strong>北院第一展覽館與南院雙雙開放免費參觀</strong>。<br>
+            2️⃣ <strong>元旦免費景點（2027/1/1 免費開放）：</strong><br>
 - 📍 <strong>台中北區｜國立自然科學博物館：</strong>本館展示場、科學中心、植物園。<br>
 - 📍 <strong>台中霧峰｜921 地震教育園區：</strong>走進地震現場，認識大自然的力量。<br>
 - 📍 <strong>南投竹山｜車籠埔斷層保存園區：</strong>近距離觀察斷層，探索地底的秘密。<br>
@@ -139,181 +138,96 @@
           </td>
         </tr>
 
-        <!-- 3. 聖誕＆元旦主題樂園優惠總整理 -->
+        <!-- 3. 2027 元旦主題樂園優惠總整理（含原 #24 麗寶台中人優惠＆小人國長榮聯名） -->
         <tr data-cat="聖誕元旦 旅遊" style="background: linear-gradient(90deg, #fef2f2 0%, #fee2e2 100%);">
           <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #fecaca; font-weight: bold; color: #b91c1c;">3</td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #fecaca;">
-            <span style="background: #dc2626; color: #ffffff; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">🎄 聖誕＆樂園</span>
+            <span style="background: #dc2626; color: #ffffff; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">🎡 元旦・樂園</span>
           </td>
           <td style="padding: 10px 8px; border-bottom: 1px solid #fecaca; font-weight: 700; color: #7f1d1d;">
-            聖誕節 6 大主題樂園優惠（劍湖山・麗寶・六福村・義大・小人國・綠舞）
+            2027 元旦主題樂園優惠總整理（麗寶・小人國・各大樂園） <span style="background: #e11d48; color: #fff; font-size: 10px; padding: 1px 4px; border-radius: 4px; margin-left: 2px;">NEW</span>
           </td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #fecaca;">
-            <span style="background: #dc2626; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">12/24 – 12/30</span>
-            <div style="font-size: 11px; color: #b91c1c; margin-top: 3px; font-weight: 600;">免費入園 / $250起</div>
+            <span style="background: #dc2626; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">2027/1/1 – 2/4</span>
+            <div style="font-size: 11px; color: #b91c1c; margin-top: 3px; font-weight: 600;">買1送1 / $265起</div>
           </td>
           <td style="padding: 10px 10px; border-bottom: 1px solid #fecaca; color: #7f1d1d; line-height: 1.65;">
-            1️⃣ <strong>劍湖山世界：</strong>即日起至 <strong>12/30</strong>，穿著指定聖誕角色服裝入園享 <strong>299 元</strong> 優惠價；自駕前往且車牌號碼含 <strong>A、B、C、D、E</strong> 任一字母，也可享 <strong>299 元或 399 元</strong> 折扣。<br>
-            2️⃣ <strong>麗寶樂園：</strong><strong>12/25 至 12/27</strong> 期間，18 歲以下遊客搭配指定購票方案可享 <strong>免費入園</strong>。<br>
-            3️⃣ <strong>六福村主題遊樂園：</strong><strong>12/25 至 12/27</strong> 推出「耶誕變裝大作戰」，全身變裝達 70% 以上享 <strong>599 元</strong> 優惠；桃竹鄉親享 <strong>499 元</strong>，一大一小親子套票則為 <strong>999 元</strong>。<br>
-            4️⃣ <strong>義大遊樂世界：</strong><strong>12/24 至 12/27</strong> 期間，購票與入園穿著任一紅色或白色服飾，享 <strong>588 元</strong> 優惠（或選擇 <strong>699 元</strong> 方案加贈 100 元餐飲商品抵用券）。<br>
-            5️⃣ <strong>小人國主題樂園：</strong>12 月指定假日期間，現場捐出 <strong>3 張 2026 年 11–12 月紙本發票</strong>，即可以 <strong>333 元</strong>（約 3.2 折）購買門票。<br>
-            6️⃣ <strong>綠舞莊園日式主題遊樂區：</strong>穿著紅或綠色衣物符合條件，可享 <strong>250 元</strong> 優惠門票。
+            1️⃣ <strong>麗寶樂園（台中人限定｜原 #24 移入）：</strong><strong>2027/01/01（五）– 01/31（日）</strong>（01/30 不適用），設籍「<strong>台中市的市民</strong>」或「<strong>身分證字號 B 或 L 開頭</strong>」，探索世界全票 <strong>900 元買一送一</strong>，平均一人 <strong>450 元</strong>！（<a href="https://pse.is/a2cm84" target="_blank" rel="noopener" style="color: #b91c1c; font-weight: 700; text-decoration: underline;">詳情</a>）<br>
+            2️⃣ <strong>小人國主題樂園 × 長榮航空聯名優惠（2027/1/4 – 2/4）：</strong>「迷你台灣區」迎來 <strong>25:1 比例長榮航空全新塗裝飛機模型</strong>，推出聯名票價優惠：<br>
+            • <strong>長榮航空在職員工：</strong>本人<strong>免費入園</strong>；同行親友最多 3 名，每人 <strong>265 元</strong>（原價 1,050 元，須由員工陪同同時入園）。<br>
+            • <strong>長榮航空旅客：</strong>憑機票或登機證，每人 <strong>265 元</strong>。<br>
+            • <strong>其他航空公司旅客：</strong>憑機票或登機證（含立榮航空），每人 <strong>365 元</strong>。<br>
+            🔗 <strong>活動網址：</strong><a href="https://wow.com.tw/tw/news/show.aspx?num=3521&kind=11&page=1&" target="_blank" rel="noopener" style="color: #b91c1c; font-weight: 700; text-decoration: underline;">小人國聯名優惠詳情</a><br>
+            3️⃣ <strong>其他各大樂園（劍湖山・六福村・義大等）：</strong><span style="font-size: 12px;">※ 2027 元旦連假最新對號／變裝／壽星優惠方案請以各樂園官網最新公告為準。</span>
           </td>
         </tr>
 
-        <!-- 4. 故宮南院 免費參觀＆新春揮毫活動 -->
+        <!-- 4. 故宮南院 元旦免費參觀＆新春揮毫活動 -->
         <tr data-cat="聖誕元旦 集章免費 旅遊" style="background: linear-gradient(90deg, #fef2f2 0%, #fee2e2 100%);">
           <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #fecaca; font-weight: bold; color: #b91c1c;">4</td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #fecaca;">
-            <span style="background: #dc2626; color: #ffffff; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">🎄 元旦・參觀</span>
+            <span style="background: #dc2626; color: #ffffff; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">🎉 元旦・參觀</span>
           </td>
           <td style="padding: 10px 8px; border-bottom: 1px solid #fecaca; font-weight: 700; color: #7f1d1d;">
-            故宮南院 免費參觀＆新春揮毫活動
+            故宮南院 元旦免費參觀＆新春揮毫活動
           </td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #fecaca;">
-            <span style="background: #dc2626; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">12/28・2027/1/1</span>
+            <span style="background: #dc2626; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">2027/1/1</span>
             <div style="font-size: 11px; color: #b91c1c; margin-top: 3px; font-weight: 600;">全館免費參觀</div>
           </td>
           <td style="padding: 10px 10px; border-bottom: 1px solid #fecaca; color: #7f1d1d; line-height: 1.65;">
-            1️⃣ <strong>免費參觀日：</strong><br>
-            ▲ <strong>115 年 12 月 28 日（星期一）</strong>開館紀念日 <strong>免費參觀</strong><br>
-            ▲ <strong>116 年 1 月 1 日（星期五）</strong>元旦 <strong>免費參觀</strong><br>
+            1️⃣ <strong>免費參觀日：</strong><strong>116 年 1 月 1 日（星期五）</strong>元旦 <strong>全館免費參觀</strong><br>
             2️⃣ <strong>新春揮毫活動：</strong><br>
 - <strong>時間：</strong><strong>116 年 1 月 1 日（星期五）上午 10:50</strong> 大師新春開筆<br>
 - <strong>地點：</strong>國立故宮博物院南部院區二樓大廳
           </td>
         </tr>
 
-        <!-- 5. 六福村史努比聖誕集章任務 -->
-        <tr data-cat="聖誕元旦 集章免費 旅遊" style="background: linear-gradient(90deg, #fef2f2 0%, #fee2e2 100%);">
+        <!-- 5. 跨年元旦燈區活動總整理（僅留延續至 1 月初之燈區） -->
+        <tr data-cat="聖誕元旦 旅遊 集章免費" style="background: linear-gradient(90deg, #fef2f2 0%, #fee2e2 100%);">
           <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #fecaca; font-weight: bold; color: #b91c1c;">5</td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #fecaca;">
-            <span style="background: #dc2626; color: #ffffff; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">🎄 聖誕・集章</span>
+            <span style="background: #dc2626; color: #ffffff; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">🎉 元旦・燈區</span>
           </td>
           <td style="padding: 10px 8px; border-bottom: 1px solid #fecaca; font-weight: 700; color: #7f1d1d;">
-            <a href="https://www.leofoovillage.com.tw/Infos/News/2026-snoopy-christmas" target="_blank" rel="noopener" style="color: #b91c1c; text-decoration: underline;">六福村史努比聖誕集章任務</a>
+            元旦連假延續燈區總整理（華泰・高雄・屏東・花蓮）
           </td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #fecaca;">
-            <span style="background: #dc2626; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">至 2027/1/3 止</span>
-            <div style="font-size: 11px; color: #b91c1c; margin-top: 3px; font-weight: 600;">換限量杯墊</div>
+            <span style="background: #dc2626; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">至 2027/1/3–1/4</span>
+            <div style="font-size: 11px; color: #b91c1c; margin-top: 3px; font-weight: 600;">免費賞燈</div>
           </td>
           <td style="padding: 10px 10px; border-bottom: 1px solid #fecaca; color: #7f1d1d; line-height: 1.65;">
-            <strong>2027/01/03 前</strong>於園區內<strong>史努比花生學校、主題商店、咖啡館等 5 處指定點</strong>集章並完成合照打卡，有機會兌換<strong>限量 SNOOPY 杯墊</strong>。<br>
-            🔗 <strong>活動網址：</strong><a href="https://www.leofoovillage.com.tw/Infos/News/2026-snoopy-christmas" target="_blank" rel="noopener" style="color: #b91c1c; font-weight: 700; text-decoration: underline;">立即查看六福村史努比聖誕集章任務詳情</a>
-          </td>
-        </tr>
-
-        <!-- 6. 耶誕節全台演唱會＆燈區市集活動 -->
-        <tr data-cat="聖誕元旦 旅遊 集章免費" style="background: linear-gradient(90deg, #fef2f2 0%, #fee2e2 100%);">
-          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #fecaca; font-weight: bold; color: #b91c1c;">6</td>
-          <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #fecaca;">
-            <span style="background: #dc2626; color: #ffffff; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">🎄 耶誕・活動</span>
-          </td>
-          <td style="padding: 10px 8px; border-bottom: 1px solid #fecaca; font-weight: 700; color: #7f1d1d;">
-            全台耶誕節演唱會＆燈區市集活動總整理
-          </td>
-          <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #fecaca;">
-            <span style="background: #dc2626; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">12/25 – 2027/1/4</span>
-            <div style="font-size: 11px; color: #b91c1c; margin-top: 3px; font-weight: 600;">免費開唱 / 燈光秀</div>
-          </td>
-          <td style="padding: 10px 10px; border-bottom: 1px solid #fecaca; color: #7f1d1d; line-height: 1.65;">
-1. <strong>苗栗耶誕城演唱會（12/25–12/27，竹南李科永紀念圖書館後方大草地）：</strong>以「CHILL TONIGHT」為主題，集結丁噹、林凡、蕭秉治、卓義峯、怕胖團、甜約翰、旺福、鳳小岳＆壓克力柿子等陣容；12/27 閉幕式另有抽獎活動。<br>
-2. <strong>新北歡樂耶誕城（板橋市民廣場及周邊｜即日起–12/27）：</strong>每日 17:30–23:00 亮燈，整點與半點有 3D 光雕主燈秀，聯名《卡娜赫拉的小動物》打造四大展區。<br>
-3. <strong>華泰名品城聖誕村（中壢青埔｜即日起–2027/1/3）：</strong>20 米巨型聖誕樹每日 16:30–20:00 每半小時飄雪燈音秀；12/25 19:00–20:00 有聖誕遊行與馬戲表演。<br>
-4. <strong>高雄聖誕生活節（中央公園｜燈區至 2027/1/3；演唱會至 12/27）：</strong>26 公尺主燈「星光之冠」整點與半點有飄雪燈光秀，週末由滅火器、美秀集團、阿爆等免費開唱。<br>
-5. <strong>高流聖誕趴 KMC XMAS（高雄流行音樂中心｜12/25–12/27 15:00–21:00，燈飾至 1/3）：</strong>珊瑚礁群與鯨魚堤岸沿岸舉辦歐陸市集與免費舞台演出（洪佩瑜、小男孩樂團等），港邊夜景極佳。<br>
-6. <strong>屏東聖誕節（屏東公園｜即日起–2027/1/3 17:30–22:00）：</strong>12 組樂園主題燈飾與夢幻泡泡秀；可順逛台鐵橋下「屏花漾聖誕市集」（12/25–12/27 16:00–21:00）或東港王船文化館「日王市集」（12/25–12/26）。<br>
-7. <strong>花蓮幸福聖誕城（縣府前石雕公園及 13 鄉鎮｜市集 12/23–12/27；燈區至 2027/1/4）：</strong>每日 17:00–22:00 亮燈，石雕公園有「愛的辦桌」聖誕市集與手作攤位，並串聯光復、富里等鄉鎮燈飾。
+1. <strong>華泰名品城聖誕村（中壢青埔｜至 2027/1/3）：</strong>20 米巨型聖誕樹每日 16:30–20:00 每半小時飄雪燈音秀。<br>
+2. <strong>高雄中央公園＆高流燈區（至 2027/1/3）：</strong>26 公尺主燈「星光之冠」整點與半點飄雪燈光秀，高流港邊燈飾同步展至 1/3。<br>
+3. <strong>屏東公園燈區（至 2027/1/3 17:30–22:00）：</strong>12 組樂園主題燈飾與夢幻泡泡秀。<br>
+4. <strong>花蓮縣府石雕公園＆13 鄉鎮燈區（至 2027/1/4）：</strong>每日 17:00–22:00 亮燈，串聯光復、富里等鄉鎮燈飾。
           </td>
         </tr>
 
         <!-- ==================== 【第一大類：機票＆哩程專區（天空藍一致色系）】 ==================== -->
-        <!-- 7. 長榮航空「長榮共享帳戶」 -->
-        <tr data-cat="機票哩程 旅遊" style="background: linear-gradient(90deg, #f0f9ff 0%, #e0f2fe 100%); border-top: 2px solid #0284c7;">
+        <!-- 6. 長榮航空哩程三大好康（原 #7、#8、#9 整合） -->
+        <tr data-cat="機票哩程 旅遊 返利" style="background: linear-gradient(90deg, #f0f9ff 0%, #e0f2fe 100%); border-top: 2px solid #0284c7;">
+          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #bae6fd; font-weight: bold; color: #0369a1;">6</td>
+          <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #bae6fd;">
+            <span style="background: #e0f2fe; color: #0369a1; border: 1px solid #0284c7; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">✈️ 長榮・哩程</span>
+          </td>
+          <td style="padding: 10px 8px; border-bottom: 1px solid #bae6fd; font-weight: 700; color: #0c4a6e;">
+            長榮航空哩程三大好康（共享帳戶・買哩65折・ShopBack）
+          </td>
+          <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #bae6fd;">
+            <span style="background: #0284c7; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">買哩至 2027/1/8</span>
+            <div style="font-size: 11px; color: #0369a1; margin-top: 3px; font-weight: 600;">最高 65 折 / 6人共享</div>
+          </td>
+          <td style="padding: 10px 10px; border-bottom: 1px solid #bae6fd; color: #0c4a6e; line-height: 1.65;">
+            1️⃣ <strong>長榮共享帳戶：</strong>最多 <strong>6 位</strong>無限萬哩遊會員組成共享帳戶，集中運用哩程兌換長榮／立榮國際線機票或升等（轉入 24 小時內可取消）。<a href="https://bit.ly/4BifOmJ" target="_blank" rel="noopener" style="color: #0369a1; font-weight: 700; text-decoration: underline;">專頁連結</a>｜<a href="https://s875261.pixnet.net/blog/posts/877123115409165699" target="_blank" rel="noopener" style="color: #0369a1; font-weight: 600; text-decoration: underline;">哩程攻略</a><br>
+            2️⃣ <strong>買哩最高 65 折（至 2027/1/8）：</strong>購買或加值 <strong>50,000 哩以上享 65 折</strong>（36,000–49,000 哩 7 折、16,000–35,000 哩 8 折），年度上限 <strong>15 萬哩</strong>。<a href="https://www.evaair.com/zh-tw/plan-and-book/special-offers/promotions/ff-promotion/202612-purchase-miles-promo.html" target="_blank" rel="noopener" style="color: #0369a1; font-weight: 700; text-decoration: underline;">買哩促銷專頁</a><br>
+            3️⃣ <strong>長榮 × ShopBack 贈 500 哩：</strong>ShopBack 新會員旅遊類單筆滿 TWD $1,000 加贈 <strong>500 哩</strong>，且 TWD $1 回饋可直接兌換 1.52 哩。<a href="https://app.shopback.com/kW10ytwnR8b" target="_blank" rel="nofollow ugc noreferrer noopener" style="color: #0369a1; font-weight: 700; text-decoration: underline;">邀請連結</a>
+          </td>
+        </tr>
+
+        <!-- 7. 立榮航空松山-花蓮 5折 -->
+        <tr data-cat="機票哩程 旅遊" style="background: linear-gradient(90deg, #f0f9ff 0%, #e0f2fe 100%);">
           <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #bae6fd; font-weight: bold; color: #0369a1;">7</td>
-          <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #bae6fd;">
-            <span style="background: #e0f2fe; color: #0369a1; border: 1px solid #0284c7; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">✈️ 哩程・新功能</span>
-          </td>
-          <td style="padding: 10px 8px; border-bottom: 1px solid #bae6fd; font-weight: 700; color: #0c4a6e;">
-            <a href="https://bit.ly/4BifOmJ" target="_blank" rel="noopener" style="color: #0369a1; text-decoration: underline;">長榮航空「長榮共享帳戶」🌟</a>
-          </td>
-          <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #bae6fd;">
-            <span style="background: #0284c7; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">最多 6 人共享</span>
-            <div style="font-size: 11px; color: #0369a1; margin-top: 3px;">24小時內可取消</div>
-          </td>
-          <td style="padding: 10px 10px; border-bottom: 1px solid #bae6fd; color: #0c4a6e; line-height: 1.65;">
-- <strong>#哩程集中管理：</strong>最多 <strong>6 位</strong>無限萬哩遊會員組成共享帳戶，搭機、長榮航空聯名卡消費及生日月搭機贈哩等指定來源哩程，都能轉入集中運用。<br>
-- <strong>#靈活兌換獎勵：</strong>共享帳戶內有效哩程可用於兌換<strong>長榮航空及立榮航空國際線酬賓機票、艙位升等</strong>。<br>
-- <strong>#三步驟輕鬆啟用：</strong>由 <strong>1 位年滿 18 歲主要會員</strong>建立帳戶，邀請最多 <strong>5 位成員</strong>加入、授予使用權限即可共享。<br>
-- <strong>轉入限制＆撤回規則：</strong><strong>不行轉入</strong>之哩程包含購買哩程、加值哩程、恢復哩程、搭機填寫問卷或參加其他活動抽獎獲贈；轉入後 <strong>24 小時內可自行取消</strong>，過 24 小時後之下一個整點正式生效，之後<strong>不能撤回</strong>。<br>
-            🔗 <strong>長榮共享帳戶：</strong><a href="https://bit.ly/4BifOmJ" target="_blank" rel="noopener" style="color: #0369a1; font-weight: 700; text-decoration: underline;">https://bit.ly/4BifOmJ</a><br>
-            📌 <strong>相關文章：</strong><a href="https://s875261.pixnet.net/blog/posts/877123115409165699" target="_blank" rel="noopener" style="color: #0369a1; font-weight: 600; text-decoration: underline;">【長榮航空哩程攻略】EVA Airline 哩程累積、兌換、升等</a>
-          </td>
-        </tr>
-
-        <!-- 8. 長榮航空（EVA Air）買哩最高 65 折 -->
-        <tr data-cat="機票哩程 旅遊" style="background: linear-gradient(90deg, #f0f9ff 0%, #e0f2fe 100%);">
-          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #bae6fd; font-weight: bold; color: #0369a1;">8</td>
-          <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #bae6fd;">
-            <span style="background: #e0f2fe; color: #0369a1; border: 1px solid #0284c7; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">✈️ 哩程・買哩</span>
-          </td>
-          <td style="padding: 10px 8px; border-bottom: 1px solid #bae6fd; font-weight: 700; color: #0c4a6e;">
-            <a href="https://www.evaair.com/zh-tw/plan-and-book/special-offers/promotions/ff-promotion/202612-purchase-miles-promo.html" target="_blank" rel="noopener" style="color: #0369a1; text-decoration: underline;">長榮航空（EVA Air）買哩最高 65 折</a>
-          </td>
-          <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #bae6fd;">
-            <span style="background: #0284c7; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">12/22 – 2027/1/8</span>
-            <div style="font-size: 11px; color: #0369a1; margin-top: 3px; font-weight: 600;">最高 65 折</div>
-          </td>
-          <td style="padding: 10px 10px; border-bottom: 1px solid #bae6fd; color: #0c4a6e; line-height: 1.65;">
-            活動期間 <strong>2026 年 12 月 22 日至 2027 年 1 月 8 日</strong>，購買或加值 <strong>50,000 哩以上享 65 折</strong>（<strong>36,000–49,000 哩 7 折</strong>、<strong>16,000–35,000 哩 8 折</strong>），年度上限 <strong>15 萬哩</strong>，適合差額補齊開票。<br>
-            🔗 <strong>活動網址：</strong><a href="https://www.evaair.com/zh-tw/plan-and-book/special-offers/promotions/ff-promotion/202612-purchase-miles-promo.html" target="_blank" rel="noopener" style="color: #0369a1; font-weight: 700; text-decoration: underline;">立即前往長榮航空買哩促銷專頁</a>
-          </td>
-        </tr>
-
-        <!-- 9. 長榮航空攜手現金回饋平台 ShopBack -->
-        <tr data-cat="機票哩程 旅遊 返利" style="background: linear-gradient(90deg, #f0f9ff 0%, #e0f2fe 100%);">
-          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #bae6fd; font-weight: bold; color: #0369a1;">9</td>
-          <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #bae6fd;">
-            <span style="background: #e0f2fe; color: #0369a1; border: 1px solid #0284c7; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">✈️ 機票・哩程</span>
-          </td>
-          <td style="padding: 10px 8px; border-bottom: 1px solid #bae6fd; font-weight: 700; color: #0c4a6e;">
-            長榮航空 × ShopBack 免費送 500 哩
-          </td>
-          <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #bae6fd;">
-            <span style="background: #0284c7; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">12/31 止</span>
-          </td>
-          <td style="padding: 10px 10px; border-bottom: 1px solid #bae6fd; color: #0c4a6e; line-height: 1.6;">
-            ShopBack 新會員在旅遊類（機票、住宿、行程）單筆消費滿 TWD $1,000，除原有現金回饋外再<strong>免費加贈長榮 500 哩</strong>；且 TWD $1 現金回饋可直接兌換 1.52 哩程！<br>
-            🔗 <strong>ShopBack 邀請連結：</strong><a href="https://app.shopback.com/kW10ytwnR8b" target="_blank" rel="nofollow ugc noreferrer noopener" style="color: #0369a1; font-weight: 700; text-decoration: underline;">https://app.shopback.com/kW10ytwnR8b</a><br>
-            📌 <strong>相關文章：</strong><a href="https://s875261.pixnet.net/blog/posts/9578125362" target="_blank" style="color: #0369a1; font-weight: 600; text-decoration: underline;">【星空聯盟/寰宇一家/天合聯盟】各大航空哩程賺分活動</a>
-          </td>
-        </tr>
-
-        <!-- 10. 日本 JAL 跨太平洋航線加碼登錄 -->
-        <tr data-cat="機票哩程 旅遊" style="background: linear-gradient(90deg, #f0f9ff 0%, #e0f2fe 100%);">
-          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #bae6fd; font-weight: bold; color: #0369a1;">10</td>
-          <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #bae6fd;">
-            <span style="background: #e0f2fe; color: #0369a1; border: 1px solid #0284c7; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">✈️ 哩程・加碼</span>
-          </td>
-          <td style="padding: 10px 8px; border-bottom: 1px solid #bae6fd; font-weight: 700; color: #0c4a6e;">
-            <span style="background: #e11d48; color: #ffffff; padding: 1px 5px; border-radius: 4px; font-size: 10.5px; font-weight: 700; margin-right: 4px;">日本</span><a href="https://www.jal.co.jp/ar/en/121campaign/2026/09-amr-bonusmile/" target="_blank" rel="noopener" style="color: #0369a1; text-decoration: underline;">JAL 跨太平洋航線加碼登錄</a>
-          </td>
-          <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #bae6fd;">
-            <span style="background: #0284c7; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">登錄至 12/31</span>
-            <div style="font-size: 11px; color: #0369a1; margin-top: 3px;">最高贈 5,000 哩</div>
-          </td>
-          <td style="padding: 10px 10px; border-bottom: 1px solid #bae6fd; color: #0c4a6e; line-height: 1.65;">
-            JAL Mileage Bank 會員於 <strong>12/31 前</strong>完成線上登錄，並於出發前登錄、搭乘指定跨太平洋航班（適用至 <strong>2027/3/4</strong>），可獲額外獎勵哩程：<br>
-- <strong>Premium Economy Class：</strong>贈 <strong>5,000 Bonus Miles</strong><br>
-- <strong>Economy Class：</strong>贈 <strong>2,500 Bonus Miles</strong><br>
-            🔗 <strong>活動網址：</strong><a href="https://www.jal.co.jp/ar/en/121campaign/2026/09-amr-bonusmile/" target="_blank" rel="noopener" style="color: #0369a1; font-weight: 700; text-decoration: underline;">立即前往 JAL 跨太平洋哩程加碼登錄頁</a>
-          </td>
-        </tr>
-
-        <!-- 11. 立榮航空松山-花蓮 5折 -->
-        <tr data-cat="機票哩程 旅遊" style="background: linear-gradient(90deg, #f0f9ff 0%, #e0f2fe 100%);">
-          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #bae6fd; font-weight: bold; color: #0369a1;">11</td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #bae6fd;">
             <span style="background: #e0f2fe; color: #0369a1; border: 1px solid #0284c7; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">✈️ 機票・優惠</span>
           </td>
@@ -329,27 +243,9 @@
           </td>
         </tr>
 
-        <!-- 12. 台新銀行年末玩旅季 -->
-        <tr data-cat="機票哩程 旅遊 購物" style="background: linear-gradient(90deg, #f0f9ff 0%, #e0f2fe 100%);">
-          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #bae6fd; font-weight: bold; color: #0369a1;">12</td>
-          <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #bae6fd;">
-            <span style="background: #e0f2fe; color: #0369a1; border: 1px solid #0284c7; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">✈️ 哩程・加碼</span>
-          </td>
-          <td style="padding: 10px 8px; border-bottom: 1px solid #bae6fd; font-weight: 700; color: #0c4a6e;">
-            <a href="https://www.taishinbank.com.tw/TSB/personal/common/bonus/TSBankBonus-002318/?googsrc=ai-uk" target="_blank" rel="noopener" style="color: #0369a1; text-decoration: underline;">台新銀行年末玩旅季・轉點加碼</a>
-          </td>
-          <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #bae6fd;">
-            <span style="background: #0284c7; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">最高 10%・12/31 止</span>
-          </td>
-          <td style="padding: 10px 10px; border-bottom: 1px solid #bae6fd; color: #0c4a6e; line-height: 1.6;">
-            透過 <strong>Richart Life APP</strong> 將台新 Point 兌換指定航空哩程（含<strong>長榮、華航、亞洲萬里通</strong>等），<strong>每滿 100 點回饋 5%～10%</strong>，單一航空兌滿 10,000 點再加碼 <strong>1,000 點</strong>，並可抽<strong>日本來回機票與 RIMOWA 行李箱</strong>！<br>
-            🔗 <strong>活動網址：</strong><a href="https://www.taishinbank.com.tw/TSB/personal/common/bonus/TSBankBonus-002318/?googsrc=ai-uk" target="_blank" rel="noopener" style="color: #0369a1; font-weight: 700; text-decoration: underline;">立即前往台新銀行年末玩旅季活動頁</a>
-          </td>
-        </tr>
-
-        <!-- 13. 國泰「亞洲萬里通」年終雙重隱藏加碼 -->
+        <!-- 8. 國泰「亞洲萬里通」年終雙重隱藏加碼 -->
         <tr data-cat="機票哩程 旅遊" style="background: linear-gradient(90deg, #f0f9ff 0%, #e0f2fe 100%);">
-          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #bae6fd; font-weight: bold; color: #0369a1;">13</td>
+          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #bae6fd; font-weight: bold; color: #0369a1;">8</td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #bae6fd;">
             <span style="background: #e0f2fe; color: #0369a1; border: 1px solid #0284c7; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">✈️ 哩程・加碼</span>
           </td>
@@ -366,9 +262,9 @@
         </tr>
 
         <!-- ==================== 【第二大類：旅遊交通住宿類（翠綠一致色系）】 ==================== -->
-        <!-- 14. 阿里山林鐵「森里號」首航住宿禮遇（12/30 新增） -->
+        <!-- 9. 阿里山林鐵「森里號」首航住宿禮遇 -->
         <tr data-cat="旅遊" style="background: linear-gradient(90deg, #f0fdf4 0%, #dcfce7 100%); border-top: 2px solid #16a34a;">
-          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #bbf7d0; font-weight: bold; color: #15803d;">14</td>
+          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #bbf7d0; font-weight: bold; color: #15803d;">9</td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #bbf7d0;">
             <span style="background: #dcfce7; color: #166534; border: 1px solid #16a34a; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">🚂 旅遊・住宿</span>
           </td>
@@ -380,13 +276,13 @@
             <div style="font-size: 11px; color: #15803d; margin-top: 3px; font-weight: 600;">憑搭乘證明優惠</div>
           </td>
           <td style="padding: 10px 10px; border-bottom: 1px solid #bbf7d0; color: #14532d; line-height: 1.65;">
-            林鐵全新高階觀光列車「<strong>森里號</strong>」將於 <strong>2027 年 1 月 1 日啟航</strong>，憑搭乘證明入住<strong>阿里山賓館</strong>和<strong>咖啡館飲品</strong>享優惠！
+            林鐵全新高階觀光列車「<strong>森里號</strong>」於 <strong>2027 年 1 月 1 日啟航</strong>，憑搭乘證明入住<strong>阿里山賓館</strong>和<strong>咖啡館飲品</strong>享優惠！
           </td>
         </tr>
 
-        <!-- 15. 高鐵少年優惠專案（12～18歲） -->
+        <!-- 10. 高鐵少年優惠專案（12～18歲） -->
         <tr data-cat="旅遊" style="background: linear-gradient(90deg, #f0fdf4 0%, #dcfce7 100%);">
-          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #bbf7d0; font-weight: bold; color: #15803d;">15</td>
+          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #bbf7d0; font-weight: bold; color: #15803d;">10</td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #bbf7d0;">
             <span style="background: #dcfce7; color: #166534; border: 1px solid #16a34a; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">🚄 旅遊・高鐵</span>
           </td>
@@ -394,18 +290,18 @@
             高鐵「少年優惠專案」（12～18 歲）
           </td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #bbf7d0;">
-            <span style="background: #16a34a; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">12/21 0:00 開賣</span>
+            <span style="background: #16a34a; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">2027/1/18 – 2/5</span>
             <div style="font-size: 11px; color: #15803d; margin-top: 3px; font-weight: 600;">最高享 5 折優惠</div>
           </td>
           <td style="padding: 10px 10px; border-bottom: 1px solid #bbf7d0; color: #14532d; line-height: 1.65;">
 - <strong>適用期間與折扣：</strong><strong>2027 年 1 月 18 日 ～ 2 月 5 日</strong>，指定車次標準車廂對號座享 <strong>5 折、75 折或 88 折</strong>。<br>
-- <strong>開賣與購票方式：</strong><strong>2026 年 12 月 21 日凌晨 0 時起</strong>開放購買，可透過<strong>網路、T-EX App、便利商店及車站窗口</strong>購票，乘車票種須選「<strong>少年</strong>」並攜帶<strong>正本證件</strong>備查。
+- <strong>開賣與購票方式：</strong>已開放購買，可透過<strong>網路、T-EX App、便利商店及車站窗口</strong>購票，乘車票種須選「<strong>少年</strong>」並攜帶<strong>正本證件</strong>備查。
           </td>
         </tr>
 
-        <!-- 16. 高鐵大學生寒假返鄉 5 折 -->
+        <!-- 11. 高鐵大學生寒假返鄉 5 折 -->
         <tr data-cat="旅遊" style="background: linear-gradient(90deg, #f0fdf4 0%, #dcfce7 100%);">
-          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #bbf7d0; font-weight: bold; color: #15803d;">16</td>
+          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #bbf7d0; font-weight: bold; color: #15803d;">11</td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #bbf7d0;">
             <span style="background: #dcfce7; color: #166534; border: 1px solid #16a34a; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">🚄 旅遊・高鐵</span>
           </td>
@@ -424,9 +320,9 @@
           </td>
         </tr>
 
-        <!-- 17. 日本 東橫 INN「歲末・新春特賣」 -->
+        <!-- 12. 日本 東橫 INN「歲末・新春特賣」 -->
         <tr data-cat="旅遊" style="background: linear-gradient(90deg, #f0fdf4 0%, #dcfce7 100%);">
-          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #bbf7d0; font-weight: bold; color: #15803d;">17</td>
+          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #bbf7d0; font-weight: bold; color: #15803d;">12</td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #bbf7d0;">
             <span style="background: #dcfce7; color: #166534; border: 1px solid #16a34a; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">🏨 旅遊・日本</span>
           </td>
@@ -443,9 +339,9 @@
           </td>
         </tr>
 
-        <!-- 18. 三鶯線常客回饋 -->
+        <!-- 13. 三鶯線常客回饋 -->
         <tr data-cat="旅遊" style="background: linear-gradient(90deg, #f0fdf4 0%, #dcfce7 100%);">
-          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #bbf7d0; font-weight: bold; color: #15803d;">18</td>
+          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #bbf7d0; font-weight: bold; color: #15803d;">13</td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #bbf7d0;">
             <span style="background: #dcfce7; color: #166534; border: 1px solid #16a34a; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">🚇 旅遊・交通</span>
           </td>
@@ -462,9 +358,9 @@
           </td>
         </tr>
 
-        <!-- 19. 全支付乘車碼 12/8 於桃園捷運新上線 -->
+        <!-- 14. 全支付乘車碼 12/8 於桃園捷運新上線 -->
         <tr data-cat="旅遊" style="background: linear-gradient(90deg, #f0fdf4 0%, #dcfce7 100%);">
-          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #bbf7d0; font-weight: bold; color: #15803d;">19</td>
+          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #bbf7d0; font-weight: bold; color: #15803d;">14</td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #bbf7d0;">
             <span style="background: #dcfce7; color: #166534; border: 1px solid #16a34a; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">🚇 旅遊・交通</span>
           </td>
@@ -473,7 +369,7 @@
           </td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #bbf7d0;">
             <span style="background: #16a34a; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">最高 10% 全點回饋</span>
-            <div style="font-size: 11px; color: #15803d; margin-top: 3px;">12/8 – 2027/3/7</div>
+            <div style="font-size: 11px; color: #15803d; margin-top: 3px;">至 2027/3/7</div>
           </td>
           <td style="padding: 10px 10px; border-bottom: 1px solid #bbf7d0; color: #14532d; line-height: 1.6;">
 - <strong>桃捷專屬回饋：</strong>使用<strong>全支付乘車碼</strong>搭乘桃園捷運，連結全支付帳戶或綁定國泰世華信用卡付款，享<strong>最高 10% 全點回饋</strong>（每帳號每週上限 16 全點）。<br>
@@ -482,51 +378,9 @@
           </td>
         </tr>
 
-        <!-- 20. LINE Pay Money 首加入 TPASS -->
+        <!-- 15. 台鐵假期開賣 -->
         <tr data-cat="旅遊" style="background: linear-gradient(90deg, #f0fdf4 0%, #dcfce7 100%);">
-          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #bbf7d0; font-weight: bold; color: #15803d;">20</td>
-          <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #bbf7d0;">
-            <span style="background: #dcfce7; color: #166534; border: 1px solid #16a34a; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">🚌 旅遊・交通</span>
-          </td>
-          <td style="padding: 10px 8px; border-bottom: 1px solid #bbf7d0; font-weight: 700; color: #14532d;">
-            <a href="https://web-tw-pay.line.me/cms/event/template1.3/a120d186-5e63-4e58-b654-4fbe02df9d8d" target="_blank" rel="noopener" style="color: #15803d; text-decoration: underline;">【LINE Pay Money 首加入 TPASS】最高 63%</a>
-          </td>
-          <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #bbf7d0;">
-            <span style="background: #16a34a; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">12/31 止</span>
-            <div style="font-size: 11px; color: #15803d; margin-top: 3px; font-weight: 600;">最高 63% 回饋</div>
-            <div style="font-size: 10.5px; color: #15803d;">抽最高 16,888 點</div>
-          </td>
-          <td style="padding: 10px 10px; border-bottom: 1px solid #bbf7d0; color: #14532d; line-height: 1.6;">
-            登錄 <strong>TPASS 2.0+ 常客優惠</strong>最高享 <strong>63% 回饋</strong>（乘車碼前 10 趟 10%、滿 30 筆 20%、常客最高 30%＋早鳥 3%），再領〈好樂投〉抽獎券 63 張抽最高 16,888 點（<strong>到期日：12/31</strong>）。<br>
-            🔗 <strong>活動網址：</strong><a href="https://web-tw-pay.line.me/cms/event/template1.3/a120d186-5e63-4e58-b654-4fbe02df9d8d" target="_blank" rel="noopener" style="color: #15803d; font-weight: 600; text-decoration: underline;">立即查看 LINE Pay Money × TPASS 活動詳情</a>
-          </td>
-        </tr>
-
-        <!-- 21. Taiwan Pass 台鐵版 5 折 -->
-        <tr data-cat="旅遊" style="background: linear-gradient(90deg, #f0fdf4 0%, #dcfce7 100%);">
-          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #bbf7d0; font-weight: bold; color: #15803d;">21</td>
-          <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #bbf7d0;">
-            <span style="background: #dcfce7; color: #166534; border: 1px solid #16a34a; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">🚄 旅遊・交通</span>
-          </td>
-          <td style="padding: 10px 8px; border-bottom: 1px solid #bbf7d0; font-weight: 700; color: #14532d;">
-            <a href="https://www.kkday.com/zh-tw/product/284326?cid=23161" target="_blank" rel="noopener" style="color: #15803d; text-decoration: underline;">Taiwan Pass 台鐵版 5 折 (#環島神券)</a>
-          </td>
-          <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #bbf7d0;">
-            <span style="background: #16a34a; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">12月底前開通</span>
-            <div style="font-size: 11px; color: #15803d; margin-top: 3px;">LINE Pay 週末 18%</div>
-          </td>
-          <td style="padding: 10px 10px; border-bottom: 1px solid #bbf7d0; color: #14532d; line-height: 1.65;">
-            <strong>12 月底前開通（開通後不能退），免取票、明年一整年都能用！</strong><br>
-- <strong>LINE Pay 攻略：</strong>從 LINE Pay 找體驗進 Klook 購買台鐵三日券，<strong>最後一波 18% 回饋</strong>（名額有限）。<br>
-- <strong>效期規則提醒：</strong>① 火車票啟用後 ➔ ② 交通卡須 <strong>30 天內開通、7 天內用畢</strong> ➔ ③ 第二樣兌換後，第三項景區接駁須 <strong>7 天內開通並用畢</strong>。<br>
-- <strong>網友實測：</strong>$1,250 三日券搭出 $2,757 價值（光火車現省 $1,507），還加換北北基好玩卡（捷運二日遊）超划算！<br>
-            📌 <strong>相關文章：</strong><a href="https://s875261.pixnet.net/blog/posts/880367530487530052" target="_blank" style="color: #15803d; font-weight: 600; text-decoration: underline;">【交通懶人包】TPASS 通勤月票、TPASS 2.0+ 常客回饋加碼 5-15%！</a>
-          </td>
-        </tr>
-
-        <!-- 22. 台鐵假期開賣 -->
-        <tr data-cat="旅遊" style="background: linear-gradient(90deg, #f0fdf4 0%, #dcfce7 100%);">
-          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #bbf7d0; font-weight: bold; color: #15803d;">22</td>
+          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #bbf7d0; font-weight: bold; color: #15803d;">15</td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #bbf7d0;">
             <span style="background: #dcfce7; color: #166534; border: 1px solid #16a34a; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">🚂 旅遊・交通</span>
           </td>
@@ -541,9 +395,9 @@
           </td>
         </tr>
 
-        <!-- 23. 台鐵 e 訂通 APP 再升級 -->
+        <!-- 16. 台鐵 e 訂通 APP 再升級（修正為 2027 年 3 月開始） -->
         <tr data-cat="旅遊" style="background: linear-gradient(90deg, #f0fdf4 0%, #dcfce7 100%);">
-          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #bbf7d0; font-weight: bold; color: #15803d;">23</td>
+          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #bbf7d0; font-weight: bold; color: #15803d;">16</td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #bbf7d0;">
             <span style="background: #dcfce7; color: #166534; border: 1px solid #16a34a; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">🚂 旅遊・台鐵</span>
           </td>
@@ -552,102 +406,56 @@
           </td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #bbf7d0;">
             <span style="background: #16a34a; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">APP 新功能</span>
-            <div style="font-size: 11px; color: #15803d; margin-top: 3px;">明年 3 月再開放</div>
+            <div style="font-size: 11px; color: #15803d; margin-top: 3px;">2027年3月開始</div>
           </td>
           <td style="padding: 10px 10px; border-bottom: 1px solid #bbf7d0; color: #14532d; line-height: 1.6;">
-            <strong>台鐵 e 訂通 APP 再升級：</strong>新增花東優惠「<strong>選擇常用乘客</strong>」功能，旅客預先設定證號，未來免重複輸入；預計<strong>明年 3 月</strong>更將推出<strong>花東實名制加班車可在 APP 訂票</strong>。
+            <strong>台鐵 e 訂通 APP 再升級：</strong>新增花東優惠「<strong>選擇常用乘客</strong>」功能，旅客預先設定證號，未來免重複輸入；預計 <strong>2027 年 3 月開始</strong>更將推出<strong>花東實名制加班車可在 APP 訂票</strong>。
           </td>
         </tr>
 
-        <!-- 24. 台中人限定！麗寶探索世界買一送一 -->
+        <!-- 17. 雙北公車 399 定期票（修正為今年預計推出） -->
         <tr data-cat="旅遊" style="background: linear-gradient(90deg, #f0fdf4 0%, #dcfce7 100%);">
-          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #bbf7d0; font-weight: bold; color: #15803d;">24</td>
-          <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #bbf7d0;">
-            <span style="background: #dcfce7; color: #166534; border: 1px solid #16a34a; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">🎡 旅遊・樂園</span>
-          </td>
-          <td style="padding: 10px 8px; border-bottom: 1px solid #bbf7d0; font-weight: 700; color: #14532d;">
-            <a href="https://pse.is/a2cm84" target="_blank" rel="noopener" style="color: #15803d; text-decoration: underline;">台中人限定！麗寶探索世界買一送一</a>
-          </td>
-          <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #bbf7d0;">
-            <span style="background: #16a34a; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">2027/1/1–1/31</span>
-            <div style="font-size: 11px; color: #15803d; margin-top: 3px; font-weight: 600;">雙人 $900</div>
-          </td>
-          <td style="padding: 10px 10px; border-bottom: 1px solid #bbf7d0; color: #14532d; line-height: 1.65;">
-            🎟️ <strong>台中市民限定｜探索世界全票 900 元買一送一</strong><br>
-            📅 <strong>活動日期：</strong><strong>2027/01/01（五）– 01/31（日）</strong>，<strong>01/30 不適用</strong>。<br>
-            🔥 設籍於「<strong>台中市的市民</strong>」或「<strong>身分字號為 B 或 L 開頭</strong>」，<strong>雙人同行只要 900 元</strong>，平均一人 <strong>450 元</strong>！<br>
-            🔗 <strong>活動網址：</strong><a href="https://pse.is/a2cm84" target="_blank" rel="noopener" style="color: #15803d; font-weight: 700; text-decoration: underline;">https://pse.is/a2cm84</a>
-          </td>
-        </tr>
-
-        <!-- 25. 雙北公車 399 定期票 -->
-        <tr data-cat="旅遊" style="background: linear-gradient(90deg, #f0fdf4 0%, #dcfce7 100%);">
-          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #bbf7d0; font-weight: bold; color: #15803d;">25</td>
+          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #bbf7d0; font-weight: bold; color: #15803d;">17</td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #bbf7d0;">
             <span style="background: #dcfce7; color: #166534; border: 1px solid #16a34a; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">🚌 旅遊・交通</span>
           </td>
           <td style="padding: 10px 8px; border-bottom: 1px solid #bbf7d0; font-weight: 700; color: #14532d;">
-            雙北公車「399 定期票」預計明年推出
+            雙北公車「399 定期票」今年預計推出
           </td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #bbf7d0;">
             <span style="background: #16a34a; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">30 天無限搭</span>
           </td>
           <td style="padding: 10px 10px; border-bottom: 1px solid #bbf7d0; color: #14532d; line-height: 1.6;">
-            定期票 <strong>30 天內不限次數搭乘雙北公車</strong>，公車通勤族省荷包新選擇。
-          </td>
-        </tr>
-
-        <!-- 26. 國旅住宿補助 -->
-        <tr data-cat="旅遊" style="background: linear-gradient(90deg, #f0fdf4 0%, #dcfce7 100%);">
-          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #bbf7d0; font-weight: bold; color: #15803d;">26</td>
-          <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #bbf7d0;">
-            <span style="background: #dcfce7; color: #166534; border: 1px solid #16a34a; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">🏨 旅遊・住宿</span>
-          </td>
-          <td style="padding: 10px 8px; border-bottom: 1px solid #bbf7d0; font-weight: 700; color: #14532d;">
-            2026 國旅住宿補助方案
-          </td>
-          <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #bbf7d0;">
-            <span style="background: #16a34a; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">最高折 $2,000</span>
-            <div style="font-size: 11px; color: #15803d; margin-top: 3px;">12/31 止</div>
-          </td>
-          <td style="padding: 10px 10px; border-bottom: 1px solid #bbf7d0; color: #14532d; line-height: 1.6;">
-            國內旅遊住宿最高折抵 <strong>2,000 元</strong>（活動至 <strong>12/31 止</strong>）！<br>
-            📌 <strong>相關文章：</strong><a href="https://s875261.pixnet.net/blog/posts/953340469532639341" target="_blank" style="color: #15803d; font-weight: 600; text-decoration: underline;">【2026國旅住宿補助懶人包】最夯住宿熱門地點排名與申請教學</a>
+            <strong>今年預計推出</strong>，定期票 <strong>30 天內不限次數搭乘雙北公車</strong>，公車通勤族省荷包新選擇。
           </td>
         </tr>
 
         <!-- ==================== 【第三大類：吃喝類（暖橘一致色系）】 ==================== -->
-        <!-- 27. 四大超商跨年＆元旦優惠總整理（已移除 12/27 過期內容） -->
+        <!-- 18. 四大超商元旦優惠總整理 -->
         <tr data-cat="吃喝 購物" style="background: linear-gradient(90deg, #fff7ed 0%, #ffedd5 100%); border-top: 2px solid #ea580c;">
-          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #fed7aa; font-weight: bold; color: #c2410c;">27</td>
+          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #fed7aa; font-weight: bold; color: #c2410c;">18</td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #fed7aa;">
             <span style="background: #ffedd5; color: #9a3412; border: 1px solid #ea580c; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">☕ 吃喝・超商</span>
           </td>
           <td style="padding: 10px 8px; border-bottom: 1px solid #fed7aa; font-weight: 700; color: #7c2d12;">
-            四大超商跨年＆元旦優惠總整理
+            四大超商元旦優惠總整理
           </td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #fed7aa;">
             <span style="background: #ea580c; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">至 2027/1/5 止</span>
             <div style="font-size: 11px; color: #c2410c; margin-top: 3px; font-weight: 600;">買1送1 / 寄杯</div>
           </td>
           <td style="padding: 10px 10px; border-bottom: 1px solid #fed7aa; color: #7c2d12; line-height: 1.65;">
-1. <strong>7-ELEVEN：</strong><br>
-- <strong>聯名飲品贈點（12/23 – 2027/1/5）：</strong>指定聯名飲品（奶蓋鬍子伯爵茶、香鑽水果伯爵茶）<strong>單杯贈 20 點 OPENPOINT</strong>。<br>
-  2. <strong>全家 FamilyMart：</strong><br>
-- <strong>咖啡＆霜淇淋（至 12/29）：</strong>Let's Café 大阿里山優遊吧斯綜合美式／拿鐵、大杯仙女醇奶茶<strong>第 2 杯 10 元</strong>；Fami!ce 霜淇淋 <strong>2 支 55 元</strong>（平均第 2 支約 6 元）；每日 17:00～20:59 單支 29 元（至 2027/1/4）。<br>
-- <strong>滿額贈（至 12/29）：</strong>單筆滿 688 元享哈根達斯迷你杯／衛生紙／單品咖啡三選一；指定衛生紙買 1 送 2、零食飲料 5 折起。<br>
-  3. <strong>萊爾富 Hi-Life（至 2027/1/5）：</strong><br>
-- <strong>門市咖啡：</strong>Hi café 大杯卡布奇諾<strong>買 1 送 1</strong>、特大杯美式／拿鐵<strong>第 2 杯 10 元</strong>、大杯特濃美式／拿鐵<strong>第 2 杯 5 元</strong>。<br>
-- <strong>APP 寄杯：</strong>大杯美式買 30 送 30、大杯拿鐵買 30 送 25。<br>
-  4. <strong>OKmart：</strong><br>
-- <strong>OKmall 雲端商城（至 12/31）：</strong>指定莊園咖啡<strong>買 10 送 10</strong>（限量售完為止）。<br>
-<span style="font-size: 12px; color: #9a3412;">※ 各超商 12/31～1/1 最新跨年快閃咖啡優惠依門市與 APP 公告為主。</span>
+1. <strong>7-ELEVEN（至 2027/1/5）：</strong>指定聯名飲品（奶蓋鬍子伯爵茶、香鑽水果伯爵茶）<strong>單杯贈 20 點 OPENPOINT</strong>。<br>
+2. <strong>全家 FamilyMart（至 2027/1/4）：</strong>Fami!ce 霜淇淋每日 17:00～20:59 單支 <strong>29 元</strong>。<br>
+3. <strong>萊爾富 Hi-Life（至 2027/1/5）：</strong>門市 Hi café 大杯卡布奇諾<strong>買 1 送 1</strong>、特大杯美式／拿鐵<strong>第 2 杯 10 元</strong>、大杯特濃美式／拿鐵<strong>第 2 杯 5 元</strong>；APP 寄杯大杯美式買 30 送 30、大杯拿鐵買 30 送 25。<br>
+4. <strong>OKmart：</strong>元旦最新咖啡寄杯與門市快閃活動依 OKmall 雲端商城與門市公告為主。<br>
+<span style="font-size: 12px; color: #9a3412;">※ 各超商 2027/1/1 最新元旦快閃咖啡／點心優惠依各品牌官方 APP 公告為主。</span>
           </td>
         </tr>
 
-        <!-- 28. LINE 禮物本週「限時兌換 1+1」買 1 送 1 電子票券 -->
+        <!-- 19. LINE 禮物本週「限時兌換 1+1」買 1 送 1 電子票券 -->
         <tr data-cat="吃喝 購物" style="background: linear-gradient(90deg, #fff7ed 0%, #ffedd5 100%);">
-          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #fed7aa; font-weight: bold; color: #c2410c;">28</td>
+          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #fed7aa; font-weight: bold; color: #c2410c;">19</td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #fed7aa;">
             <span style="background: #ffedd5; color: #9a3412; border: 1px solid #ea580c; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">☕ 吃喝・票券</span>
           </td>
@@ -664,9 +472,9 @@
           </td>
         </tr>
 
-        <!-- 29. 統一發票 9~10 月中獎獎金加碼 -->
+        <!-- 20. 統一發票 9~10 月中獎獎金加碼 -->
         <tr data-cat="吃喝 購物" style="background: linear-gradient(90deg, #fff7ed 0%, #ffedd5 100%);">
-          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #fed7aa; font-weight: bold; color: #c2410c;">29</td>
+          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #fed7aa; font-weight: bold; color: #c2410c;">20</td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #fed7aa;">
             <span style="background: #ffedd5; color: #9a3412; border: 1px solid #ea580c; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">🧾 吃喝・超商</span>
           </td>
@@ -684,48 +492,48 @@
         </tr>
 
         <!-- ==================== 【第四大類：購物＆信用卡點數優惠（琥珀黃一致色系）】 ==================== -->
-        <!-- 30. 日本 國泰世華 CUBE 卡「日本冬日遊」快閃權益 -->
-        <tr data-cat="購物 旅遊" style="background: linear-gradient(90deg, #fffbeb 0%, #fef3c7 100%); border-top: 2px solid #d97706;">
-          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #fde68a; font-weight: bold; color: #b45309;">30</td>
+        <!-- 21. 台灣Pay 筆筆享20%現金回饋（新增） -->
+        <tr data-cat="購物 旅遊 吃喝" style="background: linear-gradient(90deg, #fffbeb 0%, #fef3c7 100%); border-top: 2px solid #d97706;">
+          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #fde68a; font-weight: bold; color: #b45309;">21</td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #fde68a;">
-            <span style="background: #fef3c7; color: #92400e; border: 1px solid #d97706; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">💳 購物・日本</span>
+            <span style="background: #fef3c7; color: #92400e; border: 1px solid #d97706; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">💳 購物・行動支付</span>
           </td>
           <td style="padding: 10px 8px; border-bottom: 1px solid #fde68a; font-weight: 700; color: #78350f;">
-            <span style="background: #e11d48; color: #ffffff; padding: 1px 5px; border-radius: 4px; font-size: 10.5px; font-weight: 700; margin-right: 4px;">日本</span>國泰世華 CUBE 卡「日本冬日遊」快閃權益
+            台灣Pay 筆筆享 20% 現金回饋 <span style="background: #e11d48; color: #fff; font-size: 10px; padding: 1px 4px; border-radius: 4px; margin-left: 2px;">NEW</span>
           </td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #fde68a;">
-            <span style="background: #d97706; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">12 月限定權益</span>
+            <span style="background: #d97706; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">20% 現金回饋</span>
+            <div style="font-size: 11px; color: #b45309; margin-top: 3px;">單筆不限金額</div>
           </td>
-          <td style="padding: 10px 10px; border-bottom: 1px solid #fde68a; color: #78350f; line-height: 1.6;">
-            12 月針對國泰世華 <strong>CUBE 卡（JCB 晶緻／極緻卡）</strong>推出「<strong>日本冬日遊</strong>」快閃權益！切換權益享<strong>日本實體消費 3.5%</strong>、<strong>日本機場免稅店最高 4% 回饋</strong>。
-          </td>
-        </tr>
-
-        <!-- 31. 國泰 CUBE × 可樂旅遊優惠碼 CUBE26H2 -->
-        <tr data-cat="購物 旅遊" style="background: linear-gradient(90deg, #fffbeb 0%, #fef3c7 100%);">
-          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #fde68a; font-weight: bold; color: #b45309;">31</td>
-          <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #fde68a;">
-            <span style="background: #fef3c7; color: #92400e; border: 1px solid #d97706; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">💳 購物・折扣碼</span>
-          </td>
-          <td style="padding: 10px 8px; border-bottom: 1px solid #fde68a; font-weight: 700; color: #78350f;">
-            <a href="https://www.colatour.com.tw/webDM/bankCard/cathay/cube/sale.html" target="_blank" rel="noopener" style="color: #b45309; text-decoration: underline;">國泰世華 CUBE × 可樂旅遊國內外旅遊</a>
-          </td>
-          <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #fde68a;">
-            <div style="display: inline-flex; align-items: center; gap: 3px; margin-bottom: 3px;">
-              <code style="background: #ffffff; color: #0f172a; padding: 2px 5px; border-radius: 4px; font-weight: bold; font-size: 11.5px; border: 1px solid #fbbf24;">CUBE26H2</code>
-              <button type="button" onclick="copyTWCode(this, 'CUBE26H2')" style="padding: 1px 5px; font-size: 10px; cursor: pointer; border: 1px solid #fbbf24; border-radius: 4px; background: #fff;" title="複製折扣碼">📋</button>
-            </div>
-            <div style="font-size: 11px; color: #b45309;">至 12/31 止</div>
-          </td>
-          <td style="padding: 10px 10px; border-bottom: 1px solid #fde68a; color: #78350f; line-height: 1.6;">
-            輸碼 <strong>CUBE26H2</strong>（出發效期至 2027/9/30）：團體旅遊折 3%、國內外自由行／全球訂房折 5%、國內外票券／全球機票折 1%。
+          <td style="padding: 10px 10px; border-bottom: 1px solid #fde68a; color: #78350f; line-height: 1.65;">
+            即日起至<strong>新北投溫泉</strong>或<strong>日月潭形象商圈</strong>，於有受理「<strong>台灣Pay</strong>」交易之活動店家掃碼支付成功，<strong>單筆消費不限金額，筆筆享 20% 現金回饋！</strong><br>
+            （非即時回饋，回饋金額小數點後四捨五入）
           </td>
         </tr>
 
         <!-- ==================== 【第五大類：免費・集章・抽獎・公益專區（湖水綠一致色系）】 ==================== -->
-        <!-- 32. 中華郵政 × 客家幣 2.0 抽 50 元數位券 -->
-        <tr data-cat="集章免費 購物" style="background: linear-gradient(90deg, #f0fdfa 0%, #ccfbf1 100%); border-top: 2px solid #0d9488;">
-          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #99f6e4; font-weight: bold; color: #0f766e;">32</td>
+        <!-- 22. 六福村史努比集章任務（原 #5 移入集章區） -->
+        <tr data-cat="集章免費 旅遊 聖誕元旦" style="background: linear-gradient(90deg, #f0fdfa 0%, #ccfbf1 100%); border-top: 2px solid #0d9488;">
+          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #99f6e4; font-weight: bold; color: #0f766e;">22</td>
+          <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #99f6e4;">
+            <span style="background: #ccfbf1; color: #115e59; border: 1px solid #0d9488; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">🎁 集章・樂園</span>
+          </td>
+          <td style="padding: 10px 8px; border-bottom: 1px solid #99f6e4; font-weight: 700; color: #134e4a;">
+            <a href="https://www.leofoovillage.com.tw/Infos/News/2026-snoopy-christmas" target="_blank" rel="noopener" style="color: #0f766e; text-decoration: underline;">六福村史努比集章任務</a>
+          </td>
+          <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #99f6e4;">
+            <span style="background: #0d9488; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">至 2027/1/3 止</span>
+            <div style="font-size: 11px; color: #0f766e; margin-top: 3px; font-weight: 600;">換限量杯墊</div>
+          </td>
+          <td style="padding: 10px 10px; border-bottom: 1px solid #99f6e4; color: #134e4a; line-height: 1.65;">
+            <strong>2027/01/03 前</strong>於園區內<strong>史努比花生學校、主題商店、咖啡館等 5 處指定點</strong>集章並完成合照打卡，有機會兌換<strong>限量 SNOOPY 杯墊</strong>。<br>
+            🔗 <strong>活動網址：</strong><a href="https://www.leofoovillage.com.tw/Infos/News/2026-snoopy-christmas" target="_blank" rel="noopener" style="color: #0f766e; font-weight: 700; text-decoration: underline;">立即查看六福村史努比集章任務詳情</a>
+          </td>
+        </tr>
+
+        <!-- 23. 中華郵政 × 客家幣 2.0 抽 50 元數位券 -->
+        <tr data-cat="集章免費 購物" style="background: linear-gradient(90deg, #f0fdfa 0%, #ccfbf1 100%);">
+          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #99f6e4; font-weight: bold; color: #0f766e;">23</td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #99f6e4;">
             <span style="background: #ccfbf1; color: #115e59; border: 1px solid #0d9488; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">🎁 抽獎・數位券</span>
           </td>
@@ -743,28 +551,27 @@
           </td>
         </tr>
 
-        <!-- 33. 台中亮點券＆台北南港中研市場消費券 -->
+        <!-- 24. 台中亮點券（已刪除 #33-2 南港中研市場） -->
         <tr data-cat="集章免費 吃喝 旅遊" style="background: linear-gradient(90deg, #f0fdfa 0%, #ccfbf1 100%);">
-          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #99f6e4; font-weight: bold; color: #0f766e;">33</td>
+          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #99f6e4; font-weight: bold; color: #0f766e;">24</td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #99f6e4;">
             <span style="background: #ccfbf1; color: #115e59; border: 1px solid #0d9488; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">🎟️ 免費・消費券</span>
           </td>
           <td style="padding: 10px 8px; border-bottom: 1px solid #99f6e4; font-weight: 700; color: #134e4a;">
-            台中 $200 亮點券＆台北南港中研市場 $100 券
+            台中 $200「台中亮點券」
           </td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #99f6e4;">
             <span style="background: #0d9488; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">至 2027/2/10</span>
             <div style="font-size: 11px; color: #0f766e; margin-top: 3px;">限量消費券</div>
           </td>
           <td style="padding: 10px 10px; border-bottom: 1px solid #99f6e4; color: #134e4a; line-height: 1.65;">
-            1️⃣ <strong>台中 $200「台中亮點券」：</strong>自 <strong>2026/11/1 起至 2027/2/10</strong>，前往台中指定發券地點完成條件，即可現場領取面額 <strong>$200 紙本亮點券</strong>折抵合作店家消費。<br>
-            2️⃣ <strong>台北南港中研市場 100 元消費券：</strong><strong>12/15</strong> 整修試營運開市，<strong>上午 11:15 起</strong>現場免費發放 <strong>100 元抵用券</strong>（<strong>限量 300 份</strong>，無須事先報名，限當日 13:00 前使用完畢；<a href="https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&sms=72544237BBE4C5F6&s=FD38AF4476305487" target="_blank" rel="noopener" style="color: #0f766e; font-weight: 700; text-decoration: underline;">詳情</a>）。
+            自 <strong>2026/11/1 起至 2027/2/10</strong>，前往台中指定發券地點完成條件，即可現場領取面額 <strong>$200 紙本亮點券</strong>折抵合作店家消費。
           </td>
         </tr>
 
-        <!-- 34. 日本 MyJapan+ by JCB APP 會員月月抽日本機票 50% OFF -->
+        <!-- 25. 日本 MyJapan+ by JCB APP 會員月月抽日本機票 50% OFF -->
         <tr data-cat="集章免費 機票哩程 旅遊 購物" style="background: linear-gradient(90deg, #f0fdfa 0%, #ccfbf1 100%);">
-          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #99f6e4; font-weight: bold; color: #0f766e;">34</td>
+          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #99f6e4; font-weight: bold; color: #0f766e;">25</td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #99f6e4;">
             <span style="background: #ccfbf1; color: #115e59; border: 1px solid #0d9488; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">🎁 抽獎・日本</span>
           </td>
@@ -782,9 +589,9 @@
           </td>
         </tr>
 
-        <!-- 35. 日本 長榮航空 × PREMIUM OUTLETS® 登機證兌換好禮 -->
+        <!-- 26. 日本 長榮航空 × PREMIUM OUTLETS® 登機證兌換好禮 -->
         <tr data-cat="集章免費 旅遊 機票哩程" style="background: linear-gradient(90deg, #f0fdfa 0%, #ccfbf1 100%);">
-          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #99f6e4; font-weight: bold; color: #0f766e;">35</td>
+          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #99f6e4; font-weight: bold; color: #0f766e;">26</td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #99f6e4;">
             <span style="background: #ccfbf1; color: #115e59; border: 1px solid #0d9488; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">🆓 免費・日本</span>
           </td>
@@ -792,125 +599,106 @@
             <span style="background: #e11d48; color: #ffffff; padding: 1px 5px; border-radius: 4px; font-size: 10.5px; font-weight: 700; margin-right: 4px;">日本</span><a href="https://www.evaair.com/zh-tw/plan-and-book/special-offers/promotions/flight/2026EVAPREMIUMOUTLETS.html" target="_blank" rel="noopener" style="color: #0f766e; text-decoration: underline;">長榮航空 × PREMIUM OUTLETS® 贈柴犬小提袋</a>
           </td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #99f6e4;">
-            <span style="background: #0d9488; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">2026/12/1–2027/3/31</span>
+            <span style="background: #0d9488; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">至 2027/3/31</span>
             <div style="font-size: 11px; color: #0f766e; margin-top: 3px;">憑登機證兌換</div>
           </td>
           <td style="padding: 10px 10px; border-bottom: 1px solid #99f6e4; color: #134e4a; line-height: 1.65;">
-            1️⃣ <strong>兌換期間：</strong><strong>2026/12/1 ～ 2027/3/31</strong>（共 4 個月，搭乘與兌換皆須於此期間內）。<br>
+            1️⃣ <strong>兌換期間：</strong><strong>2026/12/1 ～ 2027/3/31</strong>（搭乘與兌換皆須於此期間內）。<br>
             2️⃣ <strong>適用航班與方式：</strong>搭乘<strong>長榮航空台灣出發至日本全部航線</strong>，於日本全國 <strong>10 間 PREMIUM OUTLETS®</strong> 商場服務中心出示紙本或電子登機證，即可領取<strong>獨家好禮（柴犬小提袋）乙份</strong>。<br>
             3️⃣ <strong>對象設施（10 間）：</strong>仙台泉、佐野、阿見、酒酒井、深谷花園、御殿場、臨空、神戶三田、土岐、鳥栖 PREMIUM OUTLETS®。<br>
             🔗 <strong>活動網址：</strong><a href="https://www.evaair.com/zh-tw/plan-and-book/special-offers/promotions/flight/2026EVAPREMIUMOUTLETS.html" target="_blank" rel="noopener" style="color: #0f766e; font-weight: 700; text-decoration: underline;">立即查看長榮航空 × PREMIUM OUTLETS® 活動詳情</a>
           </td>
         </tr>
 
-        <!-- 36. 2026 繽紛耶誕玩台北 LINE 集章＆台中梨山聖誕市集＆日月潭 BINGO 集章 -->
+        <!-- 27. 繽紛耶誕玩台北 LINE 集章＆台中梨山市集（已刪除 #36-3 日月潭） -->
         <tr data-cat="集章免費 旅遊 購物" style="background: linear-gradient(90deg, #f0fdfa 0%, #ccfbf1 100%);">
-          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #99f6e4; font-weight: bold; color: #0f766e;">36</td>
+          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #99f6e4; font-weight: bold; color: #0f766e;">27</td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #99f6e4;">
             <span style="background: #ccfbf1; color: #115e59; border: 1px solid #0d9488; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">🎁 集章・抽獎</span>
           </td>
           <td style="padding: 10px 8px; border-bottom: 1px solid #99f6e4; font-weight: 700; color: #134e4a;">
-            2026 繽紛耶誕玩台北・梨山聖誕市集・日月潭 BINGO 集章
+            2026 繽紛耶誕玩台北・梨山雲端市集集章
           </td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #99f6e4;">
-            <span style="background: #0d9488; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">集章進行中</span>
+            <span style="background: #0d9488; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">至 2027/1/3–1/5</span>
           </td>
           <td style="padding: 10px 10px; border-bottom: 1px solid #99f6e4; color: #134e4a; line-height: 1.65;">
-            1️⃣ <strong>2026 繽紛耶誕玩台北 LINE 集章抽百萬好禮（2026/12/4–2027/1/3）：</strong>加入「2026 繽紛耶誕玩台北」LINE 官方帳號，走訪台北市政府及 <strong>17 大合作百貨</strong>（含台北 101、統一時代、SOGO、遠百信義 A13 等超過 80 處燈飾）掃描 QR Code 集章；集滿 <strong>1/3/5/7/9 章</strong>可玩「尋光即時抽」（最高抽 5 次百貨禮券）；集滿 <strong>5/10/15 章</strong>可抽 <strong>iPhone 18 Pro Max</strong> 及最大獎 <strong>10 萬元百貨禮券</strong>（<a href="https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&s=7984EC29C34165C9" target="_blank" rel="noopener" style="color: #0f766e; font-weight: 700; text-decoration: underline;">詳情</a>）。<br>
-            2️⃣ <strong>台中梨山「雲端上的聖誕市集」集章摸彩（2026/12/3–2027/1/5）：</strong>每日 <strong>13:00–20:00</strong> 於梨山耶穌堂市集任兩攤消費集滿 <strong>2 枚印章</strong>即可兌換摸彩券，每週六抽出飯店住宿券與涵碧樓下午茶券，壓軸大獎為<strong>日本來回機票</strong>（<a href="https://www.trimt-nsa.gov.tw/zh-tw/news/22576/" target="_blank" rel="noopener" style="color: #0f766e; font-weight: 700; text-decoration: underline;">詳情</a>）。<br>
-            3️⃣ <strong>日月潭好行五線譜樂章 BINGO 集章（至 2026/12/28）：</strong>串聯日月潭線、日月潭機場線、日月潭環湖線、日月潭阿里山線、車埕線，於車上或指定遊客中心領卡完成九宮格任務核章抽好禮（<a href="https://www.facebook.com/sunmoonlaketw/posts/%E6%90%AD%E5%8F%B0%E7%81%A3%E5%A5%BD%E8%A1%8C%E7%8E%A9bingo%E5%BE%9E%E6%97%A5%E6%9C%88%E6%BD%AD%E9%A3%9B%E6%9D%B1%E4%BA%AC-%E6%97%A5%E6%9C%88%E6%BD%AD%E5%A5%BD%E8%A1%8C%E4%BA%94%E7%B7%9A%E8%AD%9C%E6%A8%82%E7%AB%A0bingo%E5%A5%BD%E7%A6%AE%E5%A4%A7%E6%94%BE%E9%80%81-%E8%AA%B0%E8%AA%AA%E6%97%85%E9%81%8A%E5%8F%AA%E8%83%BD%E6%8B%8D%E7%85%A7%E6%89%93%E5%8D%A1-%E9%80%99%E5%80%8B12%E6%9C%88%E4%BE%86%E6%97%A8%E6%9C%88%E6%BD%AD%E7%8E%A9%E9%81%8A%E6%88%B2%E8%A7%A3%E4%BB%BB%E5%8B%99%E9%9B%86%E7%AB%A0%E6%8B%BF%E5%A5%BD%E7%A6%AE%E9%82%84%E6%9C%89%E6%A9%9F%E6%9C%83%E6%8A%8A%E6%97%A5%E6%9C%AC%E6%9D%B1%E4%BA%AC/1581813177317088/?googsrc=ai-uk" target="_blank" rel="noopener" style="color: #0f766e; font-weight: 700; text-decoration: underline;">詳情</a>｜<a href="https://s875261.pixnet.net/blog/posts/913843866786809497" target="_blank" rel="noopener" style="color: #0f766e; font-weight: 700; text-decoration: underline;">📖 更多台灣好行公車資訊</a>）。
+            1️⃣ <strong>2026 繽紛耶誕玩台北 LINE 集章抽百萬好禮（至 2027/1/3）：</strong>加入 LINE 官方帳號，走訪台北市政府及 <strong>17 大合作百貨</strong>掃描 QR Code 集章；集滿 <strong>1/3/5/7/9 章</strong>可玩「尋光即時抽」；集滿 <strong>5/10/15 章</strong>抽 <strong>iPhone 18 Pro Max</strong> 及最大獎 <strong>10 萬元百貨禮券</strong>（<a href="https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&s=7984EC29C34165C9" target="_blank" rel="noopener" style="color: #0f766e; font-weight: 700; text-decoration: underline;">詳情</a>）。<br>
+            2️⃣ <strong>台中梨山「雲端上的聖誕市集」集章摸彩（至 2027/1/5）：</strong>每日 <strong>13:00–20:00</strong> 於梨山耶穌堂市集任兩攤消費集滿 <strong>2 枚印章</strong>兌換摸彩券，壓軸大獎為<strong>日本來回機票</strong>（<a href="https://www.trimt-nsa.gov.tw/zh-tw/news/22576/" target="_blank" rel="noopener" style="color: #0f766e; font-weight: 700; text-decoration: underline;">詳情</a>）。
           </td>
         </tr>
 
-        <!-- 37. ibon 紅利送電・亞萬/小樹點・新竹免費巴士 -->
+        <!-- 28. ibon 紅利送電・亞萬/小樹點・免費風獅爺年曆（新增 #37 內容） -->
         <tr data-cat="集章免費 購物 旅遊 機票哩程 吃喝" style="background: linear-gradient(90deg, #f0fdfa 0%, #ccfbf1 100%);">
-          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #99f6e4; font-weight: bold; color: #0f766e;">37</td>
+          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #99f6e4; font-weight: bold; color: #0f766e;">28</td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #99f6e4;">
             <span style="background: #ccfbf1; color: #115e59; border: 1px solid #0d9488; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">⚡ 免費・好康</span>
           </td>
           <td style="padding: 10px 8px; border-bottom: 1px solid #99f6e4; font-weight: 700; color: #134e4a;">
-            ibon 紅利送電・亞萬/小樹點・新竹香山免費巴士
+            ibon 紅利送電・亞萬/小樹點・2027 風獅爺立體年曆 <span style="background: #e11d48; color: #fff; font-size: 10px; padding: 1px 4px; border-radius: 4px; margin-left: 2px;">NEW</span>
           </td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #99f6e4;">
             <span style="background: #0d9488; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">免費/1點起兌換</span>
           </td>
           <td style="padding: 10px 10px; border-bottom: 1px solid #99f6e4; color: #134e4a; line-height: 1.65;">
-            1️⃣ <strong>ibon 紅利點數兌換免費送電 1 小時（2026/12/1–2027/1/31）：</strong>至 7-ELEVEN 使用 ibon 機台完成任一筆 #紅利點數兌換，即送【ibon 行動電源 1 小時免費兌換券】乙張。<br>
+            1️⃣ <strong>ibon 紅利點數兌換免費送電 1 小時（至 2027/1/31）：</strong>至 7-ELEVEN 使用 ibon 機台完成任一筆 #紅利點數兌換，即送【ibon 行動電源 1 小時免費兌換券】乙張。<br>
             2️⃣ <strong>免費獲得亞萬 50 里數：</strong>「亞洲萬里通」APP，「賞里啟程」簽到並且勾選「推送通知偏好」，就能免費獲得 <strong>50 里數</strong>。<br>
-            3️⃣ <strong>國泰小樹點 1 點兌換：</strong>遠傳漫遊免費 1GB、中華漫遊贈 512MB、台哥大 99 元漫遊折抵、<strong>蝦皮購物 VIP 會員 3 個月</strong>（限首次訂閱）。（📖 <a href="https://s875261.pixnet.net/blog/posts/857554781663609982" target="_blank" style="color: #0f766e; text-decoration: underline;">旅遊 eSIM 優惠試算</a>）<br>
-            4️⃣ <strong>新竹香山線免費巴士：</strong>新竹香山線 12 月指定日免費搭（<a href="https://www.hsinchusightseeingbus.com.tw/roadmap-winter/xiangshan-winter.html" target="_blank" rel="noopener" style="color: #0f766e; font-weight: 700; text-decoration: underline;">時刻表</a>）。
+            3️⃣ <strong>國泰小樹點 1 點兌換：</strong>遠傳漫遊免費 1GB、中華漫遊贈 512MB、台哥大 99 元漫遊折抵。（📖 <a href="https://s875261.pixnet.net/blog/posts/857554781663609982" target="_blank" style="color: #0f766e; text-decoration: underline;">旅遊 eSIM 優惠試算</a>）<br>
+            4️⃣ <strong>免費送 #2027年風獅爺立體年曆 🎁（新增）：</strong>以金城鎮「泗湖風獅爺」為設計主角，即日起只要入館參觀，就能獲得一份立體年曆！趁著元旦假期來趟博物館小旅行，把風獅爺帶回家吧！（<a href="https://www.facebook.com/share/1EQZCEbaJE/?mibextid=wwXIfr" target="_blank" rel="noopener" style="color: #0f766e; font-weight: 700; text-decoration: underline;">活動詳情</a>）
           </td>
         </tr>
 
-        <!-- 38. 樂園點數・日本青森集章＆多項抽獎 -->
+        <!-- 29. 日本青森集章・合法旅宿抽獎・借書集點看大師真跡（新增 #38 內容） -->
         <tr data-cat="集章免費 旅遊 購物" style="background: linear-gradient(90deg, #f0fdfa 0%, #ccfbf1 100%);">
-          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #99f6e4; font-weight: bold; color: #0f766e;">38</td>
+          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #99f6e4; font-weight: bold; color: #0f766e;">29</td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #99f6e4;">
             <span style="background: #ccfbf1; color: #115e59; border: 1px solid #0d9488; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">🆓 免費・集章</span>
           </td>
           <td style="padding: 10px 8px; border-bottom: 1px solid #99f6e4; font-weight: 700; color: #134e4a;">
-            樂園點數・日本青森美術館集章・旅遊抽獎
+            日本青森集章・旅宿抽獎・借書集點換中美館門票 <span style="background: #e11d48; color: #fff; font-size: 10px; padding: 1px 4px; border-radius: 4px; margin-left: 2px;">NEW</span>
           </td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #99f6e4;">
-            <span style="background: #0d9488; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">至 12/31・2027/1/31</span>
-            <div style="font-size: 11px; color: #0f766e; margin-top: 3px;">集章／登錄抽獎</div>
+            <span style="background: #0d9488; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">116/1/5 起兌換</span>
+            <div style="font-size: 11px; color: #0f766e; margin-top: 3px;">集章／限量兌換</div>
           </td>
           <td style="padding: 10px 10px; border-bottom: 1px solid #99f6e4; color: #134e4a; line-height: 1.65;">
-            1️⃣ <strong>平日住宿補助免費換「樂園點數」：</strong><strong>12/31 前</strong>平日住宿補助另享免費換最高 <strong>2,000 點「樂園點數」</strong>，可兌換全台 18 家遊樂園門票。<br>
-            2️⃣ <strong>日本青森美術館集章優惠：</strong>集章最高折 <strong>2,500 日圓</strong>（至 <strong>2027/1/31</strong>，<a href="https://www.facebook.com/evaairwayscorp.tw/posts/%E8%97%9D%E9%81%8A%E9%9D%92%E6%A3%AE%E9%9B%86%E7%AB%A0%E6%9C%80%E9%AB%98%E5%8F%AF%E6%8A%98%E6%8A%B52500%E6%97%A5%E5%9C%93-%E6%97%85%E8%A1%8C%E4%B8%8D%E5%8F%AA%E7%9C%8B%E9%A2%A8%E6%99%AF%E6%9B%B4%E8%83%BD%E7%8E%A9%E5%87%BA%E6%BB%BB%E6%BB%9F%E8%97%9D%E8%A1%93%E6%84%9F-%E6%90%AD%E9%95%B7%E6%A6%AE%E8%88%AA%E5%A4%A9%E5%A4%A9%E7%9B%B4%E9%A3%9B%E9%9D%92%E6%A3%AE%E5%B1%95%E9%96%8B%E4%B8%80%E5%A0%B4%E5%85%85%E6%BB%BF%E9%A9%9A%E5%96%9C%E7%9A%84%E8%97%9D%E8%A1%93%E6%8E%A2%E7%B4%A2%E4%B9%8B%E6%97%85%E5%BE%9E%E7%89%B9%E8%89%B2%E5%BB%89%E7%AF%86%E7%95%B6%E4%BB%A3%E8%97%9D%E8%A1%93%E5%88%B0%E5%89%B5%E6%84%8F%E7%BE%8E%E8%A1%93%E9%A4%A8%E8%B5%B0%E8%A8%AA%E9%9D%92%E6%A3%AE/1458500363105917/?googsrc=ai-uk" target="_blank" rel="noopener" style="color: #0f766e; text-decoration: underline;">詳情</a>）。<br>
-            3️⃣ <strong>合法旅宿登錄抽大獎：</strong>至 <a href="https://www.taiwan.net.tw/m1.aspx?sNo=0044663" target="_blank" rel="noopener" style="color: #0f766e; text-decoration: underline;">臺灣旅宿網</a> 登錄抽好禮。<br>
-            4️⃣ <strong>uTagGo 亮點停車場抽獎：</strong>eTag 扣繳停車費抽 <strong>1 萬元旅遊金</strong>（<a href="https://www.taiwan.net.tw/m1.aspx?sNo=0044652" target="_blank" rel="noopener" style="color: #0f766e; text-decoration: underline;">詳情</a>）。<br>
-            5️⃣ <strong>YouBike 減碳存摺活動：</strong><strong>12/31 前</strong>參加 <a href="https://lihi2.com/M3r9H/FBQ4" target="_blank" rel="noopener" style="color: #0f766e; text-decoration: underline;">YouBike 減碳存摺</a> 抽獎。
+            1️⃣ <strong>日本青森美術館集章優惠：</strong>集章最高折 <strong>2,500 日圓</strong>（至 <strong>2027/1/31</strong>，<a href="https://www.facebook.com/evaairwayscorp.tw/posts/%E8%97%9D%E9%81%8A%E9%9D%92%E6%A3%AE%E9%9B%86%E7%AB%A0%E6%9C%80%E9%AB%98%E5%8F%AF%E6%8A%98%E6%8A%B52500%E6%97%A5%E5%9C%93-%E6%97%85%E8%A1%8C%E4%B8%8D%E5%8F%AA%E7%9C%8B%E9%A2%A8%E6%99%AF%E6%9B%B4%E8%83%BD%E7%8E%A9%E5%87%BA%E6%BB%BB%E6%BB%9F%E8%97%9D%E8%A1%93%E6%84%9F-%E6%90%AD%E9%95%B7%E6%A6%AE%E8%88%AA%E5%A4%A9%E5%A4%A9%E7%9B%B4%E9%A3%9B%E9%9D%92%E6%A3%AE%E5%B1%95%E9%96%8B%E4%B8%80%E5%A0%B4%E5%85%85%E6%BB%BF%E9%A9%9A%E5%96%9C%E7%9A%84%E8%97%9D%E8%A1%93%E6%8E%A2%E7%B4%A2%E4%B9%8B%E6%97%85%E5%BE%9E%E7%89%B9%E8%89%B2%E5%BB%89%E7%AF%86%E7%95%B6%E4%BB%A3%E8%97%93%E8%A1%93%E5%88%B0%E5%89%B5%E6%84%8F%E7%BE%8E%E8%A1%93%E9%A4%A8%E8%B5%B0%E8%A8%AA%E9%9D%92%E6%A3%AE/1458500363105917/?googsrc=ai-uk" target="_blank" rel="noopener" style="color: #0f766e; text-decoration: underline;">詳情</a>）。<br>
+            2️⃣ <strong>合法旅宿登錄抽大獎：</strong>至 <a href="https://www.taiwan.net.tw/m1.aspx?sNo=0044663" target="_blank" rel="noopener" style="color: #0f766e; text-decoration: underline;">臺灣旅宿網</a> 登錄抽好禮。<br>
+            3️⃣ <strong>#借書集點看大師真跡！#中美館國際特展門票限量兌換（新增）：</strong>只要「<strong>閱讀存摺</strong>」<strong>120 點</strong>，就能兌換原價 300 元的臺中市立美術館《蠍子與青蛙：國巨基金會典藏展》門票（飽覽畢卡索、安迪・沃荷、傑夫・昆斯等名作）。<br>
+            ➤ <strong>開放兌換時間：</strong><strong>116/1/5（二）起</strong>，換完為止。<br>
+            ➤ <strong>限定分館與名額（共 100 張）：</strong>總館 60 張｜西屯分館 20 張｜四張犁分館 20 張。<br>
+            ⚠️ <strong>使用提醒：</strong>一經驗票入場限當日有效，請於展期 <strong>2027/4/4 前</strong>使用完畢。（<a href="https://www.facebook.com/share/19gFAVarT1/?mibextid=wwXIfr" target="_blank" rel="noopener" style="color: #0f766e; font-weight: 700; text-decoration: underline;">活動詳情</a>）
           </td>
         </tr>
 
-        <!-- 39. 抽獎：2.1 萬份健康幣聖誕好禮得主出爐 -->
+        <!-- 30. 抽獎：2.1 萬份健康幣好禮得主出爐 -->
         <tr data-cat="集章免費 吃喝" style="background: linear-gradient(90deg, #f0fdfa 0%, #ccfbf1 100%);">
-          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #99f6e4; font-weight: bold; color: #0f766e;">39</td>
+          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #99f6e4; font-weight: bold; color: #0f766e;">30</td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #99f6e4;">
             <span style="background: #ccfbf1; color: #115e59; border: 1px solid #0d9488; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">🎁 抽獎・兌換</span>
           </td>
           <td style="padding: 10px 8px; border-bottom: 1px solid #99f6e4; font-weight: 700; color: #134e4a;">
-            <a href="https://www.mohw.gov.tw/cp-16-88891-1.html" target="_blank" rel="noopener" style="color: #0f766e; text-decoration: underline;">2.1 萬份健康幣聖誕好禮得主出爐（Health GO 查詢）</a>
+            <a href="https://www.mohw.gov.tw/cp-16-88891-1.html" target="_blank" rel="noopener" style="color: #0f766e; text-decoration: underline;">2.1 萬份健康幣好禮得主出爐（Health GO 查詢）</a>
           </td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #99f6e4;">
             <span style="background: #0d9488; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">12/24 公布</span>
             <div style="font-size: 11px; color: #0f766e; margin-top: 3px; font-weight: 600;">免費換約 $200 組合</div>
           </td>
           <td style="padding: 10px 10px; border-bottom: 1px solid #99f6e4; color: #134e4a; line-height: 1.65;">
-            <strong>2026 年 12 月 24 日公布</strong>，快到「<strong>Health GO</strong>」查詢是否中獎！每人可免費兌換<strong>價值約 200 元的超商健康組合</strong>（<strong>7-ELEVEN 限 2027 年 1 月 14 日前</strong>、<strong>全家限 2027 年 2 月 14 日前</strong>兌換）。<br>
+            快到「<strong>Health GO</strong>」查詢是否中獎！每人可免費兌換<strong>價值約 200 元的超商健康組合</strong>（<strong>7-ELEVEN 限 2027 年 1 月 14 日前</strong>、<strong>全家限 2027 年 2 月 14 日前</strong>兌換）。<br>
             🔗 <strong>活動網址：</strong><a href="https://www.mohw.gov.tw/cp-16-88891-1.html" target="_blank" rel="noopener" style="color: #0f766e; font-weight: 700; text-decoration: underline;">立即查看衛福部公告詳情</a>
           </td>
         </tr>
 
-        <!-- 40. 公益抽獎新增：寶雅 POYA 點數捐贈抽 1,000 元即享券 -->
-        <tr data-cat="集章免費 購物" style="background: linear-gradient(90deg, #f0fdfa 0%, #ccfbf1 100%);">
-          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #99f6e4; font-weight: bold; color: #0f766e;">40</td>
-          <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #99f6e4;">
-            <span style="background: #ccfbf1; color: #115e59; border: 1px solid #0d9488; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">❤️ 公益・抽獎</span>
-          </td>
-          <td style="padding: 10px 8px; border-bottom: 1px solid #99f6e4; font-weight: 700; color: #134e4a;">
-            <a href="https://www.poya.com.tw/news-detail/342/" target="_blank" rel="noopener" style="color: #0f766e; text-decoration: underline;">寶雅 POYA APP 捐點做公益抽 1,000 元即享券</a>
-          </td>
-          <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #99f6e4;">
-            <span style="background: #0d9488; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">至 12/31 止</span>
-            <div style="font-size: 11px; color: #0f766e; margin-top: 3px; font-weight: 600;">抽 1,000 元即享券</div>
-          </td>
-          <td style="padding: 10px 10px; border-bottom: 1px solid #99f6e4; color: #134e4a; line-height: 1.65;">
-            於 <strong>POYA APP</strong> 捐贈 <strong>1,000 點</strong>，寶雅加碼捐贈 <strong>5 元</strong>給伊甸基金會，完成捐點還能抽 <strong>1,000 元寶雅即享券（共 5 名）</strong>！到期點數變愛心，免花現金清零。<br>
-            🔗 <strong>活動網址：</strong><a href="https://www.poya.com.tw/news-detail/342/" target="_blank" rel="noopener" style="color: #0f766e; font-weight: 700; text-decoration: underline;">https://www.poya.com.tw/news-detail/342/</a>
-          </td>
-        </tr>
-
-        <!-- ==================== 【第六大類：12月限量登錄搶票活動（紫羅蘭一致色系）】 ==================== -->
-        <!-- 41. 搶購新增：紫南宮羊年錢母開排！（12/30 新增） -->
+        <!-- ==================== 【第六大類：1月限量登錄搶票活動（紫羅蘭一致色系）】 ==================== -->
+        <!-- 31. 搶購新增：紫南宮羊年錢母開排！ -->
         <tr data-cat="限量登錄 聖誕元旦 旅遊 集章免費" style="background: linear-gradient(90deg, #f5f3ff 0%, #ede9fe 100%); border-top: 2px solid #7c3aed;">
-          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #ddd6fe; font-weight: bold; color: #6d28d9;">41</td>
+          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #ddd6fe; font-weight: bold; color: #6d28d9;">31</td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #ddd6fe;">
             <span style="background: #7c3aed; color: #ffffff; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">⏰ 搶購・元旦</span>
           </td>
           <td style="padding: 10px 8px; border-bottom: 1px solid #ddd6fe; font-weight: 700; color: #4c1d95;">
-            <a href="https://www.紫南宮.tw/news/" target="_blank" rel="noopener" style="color: #5b21b6; text-decoration: underline;">紫南宮羊年錢母開排！</a> <span style="background: #e11d48; color: #fff; font-size: 10px; padding: 1px 4px; border-radius: 4px; margin-left: 2px;">NEW</span>
+            <a href="https://www.紫南宮.tw/news/" target="_blank" rel="noopener" style="color: #5b21b6; text-decoration: underline;">紫南宮羊年錢母開排！</a>
           </td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #ddd6fe;">
             <span style="background: #7c3aed; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">2027/1/1 元旦</span>
@@ -923,9 +711,9 @@
           </td>
         </tr>
 
-        <!-- 42. 台灣高鐵「N700ST 新車假期」首度開放線上預購 -->
+        <!-- 32. 台灣高鐵「N700ST 新車假期」首度開放線上預購 -->
         <tr data-cat="限量登錄 旅遊" style="background: linear-gradient(90deg, #f5f3ff 0%, #ede9fe 100%);">
-          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #ddd6fe; font-weight: bold; color: #6d28d9;">42</td>
+          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #ddd6fe; font-weight: bold; color: #6d28d9;">32</td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #ddd6fe;">
             <span style="background: #7c3aed; color: #ffffff; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">🚄 搶票・高鐵</span>
           </td>
@@ -942,9 +730,9 @@
           </td>
         </tr>
 
-        <!-- 43. 日本 Klook 日本環球影城 1 日券買一送一 -->
+        <!-- 33. 日本 Klook 日本環球影城 1 日券買一送一 -->
         <tr data-cat="限量登錄 旅遊" style="background: linear-gradient(90deg, #f5f3ff 0%, #ede9fe 100%);">
-          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #ddd6fe; font-weight: bold; color: #6d28d9;">43</td>
+          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #ddd6fe; font-weight: bold; color: #6d28d9;">33</td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #ddd6fe;">
             <span style="background: #7c3aed; color: #ffffff; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">🎟️ 搶票・日本</span>
           </td>
@@ -962,9 +750,9 @@
           </td>
         </tr>
 
-        <!-- 44. 搶票提醒：台鐵青少年 5 折開搶 -->
+        <!-- 34. 搶票提醒：台鐵青少年 5 折開搶 -->
         <tr data-cat="限量登錄 旅遊" style="background: linear-gradient(90deg, #f5f3ff 0%, #ede9fe 100%);">
-          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #ddd6fe; font-weight: bold; color: #6d28d9;">44</td>
+          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #ddd6fe; font-weight: bold; color: #6d28d9;">34</td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #ddd6fe;">
             <span style="background: #7c3aed; color: #ffffff; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">⏰ 搶票提醒</span>
           </td>
@@ -972,98 +760,74 @@
             台鐵青少年 5 折開搶
           </td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #ddd6fe;">
-            <span style="background: #7c3aed; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">12/15 0:00 起</span>
+            <span style="background: #7c3aed; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">開放預訂中</span>
           </td>
           <td style="padding: 10px 10px; border-bottom: 1px solid #ddd6fe; color: #4c1d95; line-height: 1.65;">
-            1️⃣ <strong>台鐵青少年 5 折開搶：</strong><strong>12/15 凌晨 0:00 起</strong>開放預訂 <strong>2027 年 1 月 12 日</strong>起的寒假車票。（<a href="https://s875261.pixnet.net/blog/posts/9578110174" target="_blank" rel="noopener" style="color: #5b21b6; font-weight: 700; text-decoration: underline;">📖 台鐵攻略</a>）
+            1️⃣ <strong>台鐵青少年 5 折開搶：</strong>已開放預訂 <strong>2027 年 1 月 12 日</strong>起的寒假車票。（<a href="https://s875261.pixnet.net/blog/posts/9578110174" target="_blank" rel="noopener" style="color: #5b21b6; font-weight: 700; text-decoration: underline;">📖 台鐵攻略</a>）
           </td>
         </tr>
 
-        <!-- 45. JCB 悠遊卡 10%（12/21）＆ 領好樂投抽獎券 -->
+        <!-- 35. JCB 悠遊卡 10%（2027 年 1 月新制）＆ 每月 1 日領券 -->
         <tr data-cat="限量登錄 購物 旅遊" style="background: linear-gradient(90deg, #f5f3ff 0%, #ede9fe 100%);">
-          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #ddd6fe; font-weight: bold; color: #6d28d9;">45</td>
+          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #ddd6fe; font-weight: bold; color: #6d28d9;">35</td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #ddd6fe;">
             <span style="background: #7c3aed; color: #ffffff; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">⏰ 限量登錄</span>
           </td>
           <td style="padding: 10px 8px; border-bottom: 1px solid #ddd6fe; font-weight: 700; color: #4c1d95;">
-            JCB 悠遊卡 10%（12/21）＆ 領好樂投券
+            2027/1 JCB 悠遊卡 10% ＆ 每月 1 日領券
           </td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #ddd6fe;">
-            <span style="background: #7c3aed; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">12/21 09:00 登錄</span>
+            <span style="background: #7c3aed; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">2027/1/1 起登錄</span>
           </td>
           <td style="padding: 10px 10px; border-bottom: 1px solid #ddd6fe; color: #4c1d95; line-height: 1.6;">
-            1️⃣ <strong>JCB 悠遊聯名卡 10%：</strong><strong>12/21 上午 09:00</strong> 開放登錄（12,500 名）；每月 1 日開放時間 10:30 星巴克半價券、14:00 韓系折 50、15:00 日系折 50。<br>
-            2️⃣ <strong>LINE Pay Money × TPASS 好樂投券：</strong>登錄 TPASS 2.0+ 者可透過 <a href="https://web-tw-pay.line.apps.com/bridge/R/payweb/reward/reward?utm_source=upay&utm_content=promotion&utm_medium=TpassPromotion&useCurrentSession=true&invite_code=RWCP202611250495691600078" target="_blank" rel="noopener" style="color: #5b21b6; font-weight: 700; text-decoration: underline;">專屬連結領抽獎券 63 張</a> 抽最高 16,888 點。
+            1️⃣ <strong>JCB 悠遊聯名卡 10%：</strong>已確定延長至 2027 年（維持限量登錄制，實際登錄時間依 JCB 官網 2027/1 公告為準）。<br>
+            2️⃣ <strong>星巴克＆日韓系餐廳改為「每月 1 日」統一開放登記：</strong>2027 年起每月 1 日開放領券（10:30 星巴克半價券、14:00 韓系折 50、15:00 日系折 50）。
           </td>
         </tr>
 
-        <!-- 46. 12月每週五（12/4、12/11、12/18、12/25）悠遊付生活繳費加碼 2% -->
-        <tr data-cat="限量登錄 購物" style="background: linear-gradient(90deg, #f5f3ff 0%, #ede9fe 100%);">
-          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #ddd6fe; font-weight: bold; color: #6d28d9;">46</td>
-          <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #ddd6fe;">
-            <span style="background: #7c3aed; color: #ffffff; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">⏰ 每週五限定</span>
-          </td>
-          <td style="padding: 10px 8px; border-bottom: 1px solid #ddd6fe; font-weight: 700; color: #4c1d95;">
-            悠遊付生活繳費加碼 2%（當日上限 50 元）
-          </td>
-          <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #ddd6fe;">
-            <span style="background: #7c3aed; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">12/4・11・18・25</span>
-          </td>
-          <td style="padding: 10px 10px; border-bottom: 1px solid #ddd6fe; color: #4c1d95; line-height: 1.6;">
-            1️⃣ <strong>活動內容：</strong>12 月每個週五（<strong>12/4、12/11、12/18、12/25</strong>）使用<strong>悠遊付</strong>進行<strong>生活繳費加碼享 2% 回饋</strong>（當日上限 50 元）！<br>
-            2️⃣ <strong>延伸閱讀：</strong><a href="https://s875261.pixnet.net/blog/posts/890878410543288235" target="_blank" style="color: #5b21b6; font-weight: 700; text-decoration: underline;">繳稅費回饋攻略總整理</a>
-          </td>
-        </tr>
-
-        <!-- 47. 日本 12/18・12/23・12/30 富邦 J 卡 / 玉山銀行登錄 -->
+        <!-- 36. 2027/1 每週五悠遊付生活繳費加碼 ＆ 富邦 J 卡/玉山銀行登錄 -->
         <tr data-cat="限量登錄 購物 旅遊" style="background: linear-gradient(90deg, #f5f3ff 0%, #ede9fe 100%);">
-          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #ddd6fe; font-weight: bold; color: #6d28d9;">47</td>
+          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #ddd6fe; font-weight: bold; color: #6d28d9;">36</td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #ddd6fe;">
             <span style="background: #7c3aed; color: #ffffff; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">⏰ 限量登錄</span>
           </td>
           <td style="padding: 10px 8px; border-bottom: 1px solid #ddd6fe; font-weight: 700; color: #4c1d95;">
-            <span style="background: #e11d48; color: #ffffff; padding: 1px 5px; border-radius: 4px; font-size: 10.5px; font-weight: 700; margin-right: 4px;">日本</span>富邦 J 卡交通卡/日韓泰 ＆ 玉山銀行登錄
+            <span style="background: #e11d48; color: #ffffff; padding: 1px 5px; border-radius: 4px; font-size: 10.5px; font-weight: 700; margin-right: 4px;">日本</span>2027/1 悠遊付繳費 ＆ 富邦 J 卡 / 玉山登錄
           </td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #ddd6fe;">
-            <span style="background: #7c3aed; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">12/18・12/23・12/30</span>
+            <span style="background: #7c3aed; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">2027/1 活動</span>
           </td>
           <td style="padding: 10px 10px; border-bottom: 1px solid #ddd6fe; color: #4c1d95; line-height: 1.65;">
-            1️⃣ <strong>12/18 16:00 登錄：</strong>富邦 J 卡儲值／消費日本三大交通卡（Suica、PASMO、ICOCA）最高 10% 回饋。<br>
-            2️⃣ <strong>12/23 16:00 登錄：</strong>富邦 J 卡日韓泰加碼活動。<br>
-            3️⃣ <strong>12/23 17:00 ＆ 12/30 15:00 登錄：</strong>玉山銀行秋冬旅遊季（指定旅遊通路刷卡滿額禮與加碼禮）。
+            1️⃣ <strong>悠遊付生活繳費（2027/1）：</strong>1 月各週五為 <strong>1/1、1/8、1/15、1/22、1/29</strong>，最新 2027 Q1 繳費加碼比例請以悠遊付官網公告為主。（<a href="https://s875261.pixnet.net/blog/posts/890878410543288235" target="_blank" style="color: #5b21b6; font-weight: 700; text-decoration: underline;">繳稅費攻略</a>）<br>
+            2️⃣ <strong>富邦 J 卡日韓泰＆日本交通卡（Suica/PASMO/ICOCA）：</strong>2027 Q1 新年度登錄時間與名額請依台北富邦銀行官網公告為準。<br>
+            3️⃣ <strong>玉山銀行旅遊季登錄：</strong>2027 Q1 指定旅遊通路滿額禮與登錄時段請依玉山銀行官網公告為準。
           </td>
         </tr>
 
-        <!-- 48. 改表前倒數 ＆ 年底點數到期 ＆ 點數 Highlight 放大公益 -->
+        <!-- 37. 改表前倒數（已刪除 #48-3 年底點數到期） -->
         <tr data-cat="限量登錄 購物 機票哩程 集章免費" style="background: linear-gradient(90deg, #f5f3ff 0%, #ede9fe 100%);">
-          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #ddd6fe; font-weight: bold; color: #6d28d9;">48</td>
+          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #ddd6fe; font-weight: bold; color: #6d28d9;">37</td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #ddd6fe;">
             <span style="background: #7c3aed; color: #ffffff; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">⚠️ 改表倒數</span>
           </td>
           <td style="padding: 10px 8px; border-bottom: 1px solid #ddd6fe; font-weight: 700; color: #4c1d95;">
-            改表前倒數・年底點數到期・愛心捐點・轉哩程
+            改表前倒數・愛心捐點・轉哩程
           </td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #ddd6fe;">
-            <span style="background: #7c3aed; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">12/27・12/31 截止</span>
+            <span style="background: #7c3aed; color: #ffffff; padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: bold;">2027/1/5 調升</span>
           </td>
           <td style="padding: 10px 10px; border-bottom: 1px solid #ddd6fe; color: #4c1d95; line-height: 1.65;">
-            1️⃣ <strong>「改表前倒數」— 中華航空（2026/12/28 起調升）：</strong>將於 <strong>2026/12/28 起</strong>調升天合聯盟及合作夥伴獎勵機票所需哩程（例如<strong>東北亞商務艙來回飛日本由 60,000 哩調漲至 85,000 哩</strong>）。若有計畫兌換日航、韓航等合作夥伴機票，<strong>務必在 12/27 前開票</strong>！<br>
-            2️⃣ <strong>「改表前倒數」— 國泰航空亞洲萬里通（2027/1/5 起調升）：</strong>將於 <strong>2027/1/5 起</strong>調升夥伴航空兌換標準（例如<strong>日航單程商務艙飛東京／大阪將由 37,000 哩調漲至 44,000 哩</strong>），本月為舊制兌換最後黃金期。<br>
-            3️⃣ <strong>年底（12 月底）到期點數清點：</strong><strong>2026 年度文化幣、運動幣、萊爾富 HI 點、HAPPY GO、UUPON、綠點、三商美食、天仁茗茶點數、南山人壽點數、台灣人壽點數、信用卡紅利、高鐵點數、OPEN POINTS、航空哩程、寶雅 POYA 點數</strong>。<br>
-            4️⃣ <strong>想把快到期的零星點數變成愛心：</strong>可透過各 APP 愛心捐點功能捐出 <strong>OPENPOINT（7-ELEVEN）、HAPPY GO、全家 Fa 點、Hami Point、LINE POINTS、街口幣</strong>！<br>
-            <div style="margin: 6px 0; padding: 8px 10px; background: #fff1f2; border-left: 4px solid #e11d48; border-radius: 6px; color: #881337; font-size: 13px; line-height: 1.6;">
-              ❤️ <strong>點數 Highlight 放大公益｜到期點數變愛心（免花現金清零）：</strong><br>
-              <strong>寶雅 POYA 點數（至 12/31 止）：</strong>於 <strong>POYA APP</strong> 捐贈 <strong>1,000 點</strong>，寶雅加碼捐贈 <strong>5 元</strong>給伊甸基金會，完成捐點還能抽 <strong>1,000 元寶雅即享券（共 5 名）</strong>。<br>
-              🔗 <strong>活動網址：</strong><a href="https://www.poya.com.tw/news-detail/342/" target="_blank" rel="noopener" style="color: #be123c; font-weight: 700; text-decoration: underline;">https://www.poya.com.tw/news-detail/342/</a>
-            </div>
-            5️⃣ <strong>點數放大轉哩程攻略：</strong>可參考 <a href="https://s875261.pixnet.net/blog/posts/965551788105089561" target="_blank" style="color: #5b21b6; font-weight: 700; text-decoration: underline;">【會員點數轉哩程懶人包】</a>。
+            1️⃣ <strong>「改表前倒數」— 國泰航空亞洲萬里通（2027/1/5 起調升）：</strong>將於 <strong>2027/1/5 起</strong>調升夥伴航空兌換標準（例如<strong>日航單程商務艙飛東京／大阪將由 37,000 哩調漲至 44,000 哩</strong>），最後倒數幾天！<br>
+            2️⃣ <strong>中華航空（2026/12/28 已調升）：</strong>已實施新制標準（東北亞商務艙來回飛日本由 60,000 哩調漲至 85,000 哩）。<br>
+            3️⃣ <strong>零星點數愛心捐點：</strong>可透過各 APP 愛心捐點功能捐出 <strong>OPENPOINT（7-ELEVEN）、HAPPY GO、全家 Fa 點、Hami Point、LINE POINTS、街口幣</strong>！<br>
+            4️⃣ <strong>點數放大轉哩程攻略：</strong>可參考 <a href="https://s875261.pixnet.net/blog/posts/965551788105089561" target="_blank" style="color: #5b21b6; font-weight: 700; text-decoration: underline;">【會員點數轉哩程懶人包】</a>。
           </td>
         </tr>
 
         <!-- ==================== 【第七大類：2027 新訊／新規定專區（靛藍一致色系）】 ==================== -->
-        <!-- 49. 2027 信用卡權益變動總整理（聯邦吉鶴卡・國泰 CUBE・JCB） -->
+        <!-- 38. 2027 信用卡權益變動總整理（聯邦吉鶴卡・國泰 CUBE・JCB） -->
         <tr data-cat="2027新訊 購物 旅遊 吃喝 機票哩程" style="background: linear-gradient(90deg, #eef2ff 0%, #e0e7ff 100%); border-top: 2px solid #4f46e5;">
-          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #c7d2fe; font-weight: bold; color: #3730a3;">49</td>
+          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #c7d2fe; font-weight: bold; color: #3730a3;">38</td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #c7d2fe;">
             <span style="background: #4f46e5; color: #ffffff; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">🆕 2027新訊</span>
           </td>
@@ -1075,16 +839,15 @@
             <div style="font-size: 11px; color: #3730a3; margin-top: 3px; font-weight: 600;">權益異動彙整</div>
           </td>
           <td style="padding: 10px 10px; border-bottom: 1px solid #c7d2fe; color: #312e81; line-height: 1.65;">
-            1️⃣ <strong>聯邦吉鶴卡（2027 新制）<span style="background: #e11d48; color: #fff; font-size: 10.5px; padding: 1px 5px; border-radius: 4px; margin-left: 4px;">12/28 新增</span>：</strong><br>
+            1️⃣ <strong>聯邦吉鶴卡（2027 新制）：</strong><br>
 - <strong>日本實體商店 3.5%</strong>＋<strong>Apple Pay／Google Pay 感應加碼 2.5%</strong>，<strong>指定日本通路再加 3%</strong>（新年度新增<strong>吉伊卡哇樂園、東京華納兄弟哈利波特影城</strong>）。<br>
 - <strong>新戶加碼：</strong><strong>2027/01/01–06/30</strong> 新戶日本實體再加碼 <strong>4%</strong>（合計最高 <strong>13%</strong>）。<br>
             2️⃣ <strong>國泰世華 CUBE 卡（2027 年已公告權益變動）：</strong><br>
-- <strong>權益分級＆基本回饋維持：</strong>「玩數位、樂饗購、趣旅行、集精選」四大主力權益架構延續，依持有往來條件分級最高 <strong>3%～3.3%</strong> 小樹點回饋，最大變動包括全聯改切全支付且結帳要用PX Pay或全支付綁CUBE、7-ELEVEN 改切台塑家、玩數位退出淘寶／天貓。<br>
-- <strong>小樹點（信用卡）轉點比例 2027/1/1 起調升（變貴）：</strong>調升<strong>長榮航空、中華航空、亞洲萬里通及法航荷航</strong>的兌換比例，並<strong>下架 9 個合作計畫</strong>（<strong>日航與阿聯酋維持原兌換比例不變</strong>）；手邊有小樹點欲換長榮/華航/亞萬者務必於 <strong>2026/12/31 前</strong>轉出。<br>
-- <strong>「日本冬日遊」快閃權益提醒：</strong>CUBE JCB 卡「日本實體 3.5%／免稅店 4%」快閃權益僅至 2026 年底，2027 年起回歸一般「趣旅行」權益計算。<br>
-            3️⃣ <strong>2027 年 JCB 信用卡全卡別／極緻卡新權益（確定延長＆改制）：</strong><br>
+- <strong>權益分級＆基本回饋維持：</strong>「玩數位、樂饗購、趣旅行、集精選」四大主力權益架構延續，依持有往來條件分級最高 <strong>3%～3.3%</strong> 小樹點回饋，全聯改切全支付且結帳要用PX Pay或全支付綁CUBE、7-ELEVEN 改切台塑家、玩數位退出淘寶／天貓。<br>
+- <strong>小樹點（信用卡）轉點比例 2027/1/1 起已調升（變貴）：</strong>調升<strong>長榮航空、中華航空、亞洲萬里通及法航荷航</strong>的兌換比例，並<strong>下架 9 個合作計畫</strong>（<strong>日航與阿聯酋維持原兌換比例不變</strong>）。<br>
+            3️⃣ <strong>2027 年 JCB 信用卡全卡別／極緻卡新權益：</strong><br>
 - <strong>悠遊卡自動加值 10% 回饋：</strong>確定延長至 2027 年（維持限量登錄制）。<br>
-- <strong>星巴克＆日韓系餐廳改為「每月 1 日」統一開放登記：</strong>星巴克指定飲品半價（每月 12,000 名）、日韓系餐廳滿 500 元折 50 元，2027 年起改為每月 1 日開放登記領券。<br>
+- <strong>星巴克＆日韓系餐廳改為「每月 1 日」統一開放登記：</strong>星巴克指定飲品半價（每月 12,000 名）、日韓系餐廳滿 500 元折 50 元。<br>
 - <strong>超商＆旅遊新亮點：</strong><strong>全家便利商店新增每月 50 元優惠</strong>、<strong>台灣虎航指定日韓航線 9 折＋免費選位</strong>、指定日系商店滿額現折、免費機場接送。<br>
 - <strong>JCB 極緻卡（Eternity）專屬權益：</strong><strong>星宇航空指定日韓航線折 1,000 元</strong>、<strong>高鐵商務車廂指定優惠</strong>、指定機場貴賓室、五星餐廳與機場接送禮遇。<br>
             4️⃣ <strong>航空與外送合作新訊：</strong><br>
@@ -1094,9 +857,9 @@
         </tr>
 
         <!-- ==================== 【第八大類：返利導購 ＆ 推薦註冊領回饋（玫瑰粉一致色系）】 ==================== -->
-        <!-- 50. Klook 客路 × TopCashback & 推薦碼 -->
+        <!-- 39. Klook 客路 × TopCashback & 推薦碼 -->
         <tr data-cat="返利 旅遊 購物" style="background: linear-gradient(90deg, #fff1f2 0%, #ffe4e6 100%); border-top: 2px solid #f43f5e;">
-          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #fecdd3; font-weight: bold; color: #e11d48;">50</td>
+          <td style="padding: 10px 4px; text-align: center; border-bottom: 1px solid #fecdd3; font-weight: bold; color: #e11d48;">39</td>
           <td style="padding: 10px 6px; text-align: center; border-bottom: 1px solid #fecdd3;">
             <span style="background: #ffe4e6; color: #be123c; border: 1px solid #f43f5e; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: bold;">🎉 推薦註冊</span>
           </td>
