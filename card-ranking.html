@@ -8,7 +8,7 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/list.js/2.3.1/list.min.js"></script>
     <style>
         .custom-interactive-wrap {
-            max-width: 920px;
+            max-width: 980px;
             margin: 20px auto;
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans TC', sans-serif;
             color: #24292f;
@@ -126,7 +126,7 @@
             width: 100%;
             border-collapse: collapse;
             text-align: left;
-            font-size: 14px;
+            font-size: 13.5px;
         }
 
         /* 標題欄設定 (支援點選排序) */
@@ -134,7 +134,7 @@
             background-color: #F9F6FF;
             color: #4A2A73;
             font-weight: 700;
-            padding: 12px 14px;
+            padding: 12px 12px;
             border-bottom: 1px solid #d0d7de;
             cursor: pointer;
             user-select: none;
@@ -154,7 +154,7 @@
 
         /* 資料列樣式 */
         table.custom-table td {
-            padding: 12px 14px;
+            padding: 12px 12px;
             border-bottom: 1px solid #e1e4e8;
             color: #24292f;
             line-height: 1.55;
@@ -168,6 +168,20 @@
         table.custom-table tbody tr:hover {
             background-color: #f6f8fa;
         }
+
+        /* 登錄狀態小藥丸 */
+        .reg-badge {
+            display: inline-block;
+            padding: 2px 7px;
+            border-radius: 10px;
+            font-size: 11.5px;
+            font-weight: 700;
+            margin-top: 4px;
+            white-space: nowrap;
+        }
+        .reg-yes { background: #fef2f2; color: #b91c1c; border: 1px solid #fecaca; }
+        .reg-no { background: #ecfdf5; color: #047857; border: 1px solid #a7f3d0; }
+        .reg-task { background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; }
 
         /* 回饋率條狀可視化 (類 Datawrapper 效果) */
         .rate-bar-wrap {
@@ -265,25 +279,27 @@
 
     <!-- 頂部即時篩選與搜尋控制區 -->
     <div class="table-controls">
-        <input class="search search-box" placeholder="🔍 輸入關鍵字即時搜尋（如：吉鶴卡、熊本熊、CUBE、免登錄、交通卡）..." />
+        <input class="search search-box" placeholder="🔍 輸入關鍵字即時搜尋（如：吉鶴卡、熊本熊、免登錄、封頂、交通卡）..." />
         
         <select id="typeFilter" class="category-select" onchange="filterByTag(this.value)">
             <option value="">全部優惠類型</option>
             <option value="高回饋">高回饋加碼（6%↑）</option>
             <option value="免登錄">免登錄／大額穩刷</option>
+            <option value="需登錄">需登錄</option>
             <option value="方案切換">方案切換</option>
             <option value="交通卡">交通卡儲值</option>
         </select>
     </div>
 
-    <!-- 核心表格結構（已移除國家類別欄位） -->
+    <!-- 核心表格結構（已拆分條件與上限欄位） -->
     <div class="table-container">
         <table class="custom-table">
             <thead>
                 <tr>
                     <th class="sort" data-sort="col-name">信用卡 / 優惠名稱</th>
                     <th class="sort" data-sort="col-rate">最高回饋</th>
-                    <th class="sort" data-sort="col-desc">條件與上限（2027 最新）</th>
+                    <th class="sort" data-sort="col-cond">回饋條件（基本% / 加碼%）</th>
+                    <th class="sort" data-sort="col-cap">上限 / 封頂 / 登錄</th>
                     <th class="sort" data-sort="col-usage">推薦用途</th>
                 </tr>
             </thead>
@@ -298,7 +314,13 @@
                         </div>
                         <div class="rate-note">2027/1/1–6/30</div>
                     </td>
-                    <td class="col-desc">日本實體基本 2.5% 無上限，綁定聯邦帳戶自扣並登錄再加 1%（合計 3.5%）。若疊加行動支付（Apple Pay / Google Pay）、11 大熱門商店或新戶加碼，最高可達 13%（均需留意登錄與各別上限，詳見聯邦銀行吉鶴卡官網）。</td>
+                    <td class="col-cond">
+                        日本實體基本 <strong>2.5%</strong> 無上限＋綁定聯邦自扣 <strong>1%</strong>（合計 <strong>3.5%</strong>）＋Apple/Google Pay 感應加碼 <strong>2.5%</strong>＋11 大熱門商店 <strong>3%</strong>＋新戶加碼 <strong>4%</strong>。
+                    </td>
+                    <td class="col-cap">
+                        感應 2.5% 月上限 600 元（約刷 <strong>NT$24,000</strong> 封頂）；熱門商店 3% 與新戶 4% 皆為活動期間各上限 600 元。<br>
+                        <span class="reg-badge reg-yes">需登錄（自扣/感應）</span>
+                    </td>
                     <td class="col-usage">便利商店、藥妝、電器、指定熱門商店與樂園</td>
                 </tr>
                 <tr>
@@ -310,7 +332,13 @@
                         </div>
                         <div class="rate-note">需任務疊加</div>
                     </td>
-                    <td class="col-desc">海外 2% 無上限，完成電子帳單與指定任務後，日本實體日幣消費與特選通路疊加最高可衝到 10%–11%，但需留意門檻與回饋上限。</td>
+                    <td class="col-cond">
+                        海外基本 <strong>2%</strong> 無上限，完成電子帳單與指定任務後，疊加日本實體日幣消費與特選通路加碼最高 <strong>10%–11%</strong>。
+                    </td>
+                    <td class="col-cap">
+                        須留意指定任務門檻與各別加碼上限。<br>
+                        <span class="reg-badge reg-yes">需登錄/解任務</span>
+                    </td>
                     <td class="col-usage">日本實體日幣消費、特選通路</td>
                 </tr>
                 <tr>
@@ -320,9 +348,15 @@
                             <div class="rate-bar" style="width: 65px;"></div>
                             <span>最高 8.5%</span>
                         </div>
-                        <div class="rate-note">需登錄</div>
+                        <div class="rate-note">2027 Q1</div>
                     </td>
-                    <td class="col-desc">日本一般消費 2.5% 無上限，指定日本商店加碼 6%（需登錄，每期上限 400～500 元依最新公告為準），合計最高 8.5%；另可留意 PayPay 相關加碼與免收國外交易服務費規則（詳見玉山銀行熊本熊卡專頁）。</td>
+                    <td class="col-cond">
+                        日本一般消費基本 <strong>2.5%</strong> 無上限＋指定日本商店加碼 <strong>6%</strong>；另可留意 PayPay 相關加碼與免收國外交易服務費規則。
+                    </td>
+                    <td class="col-cap">
+                        加碼 6% 每期上限 400～500 元（約刷 <strong>NT$6,667～8,333</strong> 封頂）。<br>
+                        <span class="reg-badge reg-yes">需登錄（2027 重新登錄）</span>
+                    </td>
                     <td class="col-usage">藥妝、超商、電器、交通卡與指定日本商店</td>
                 </tr>
                 <tr>
@@ -332,9 +366,15 @@
                             <div class="rate-bar" style="width: 46px;"></div>
                             <span>最高 6.0%</span>
                         </div>
-                        <div class="rate-note">單筆滿額登錄</div>
+                        <div class="rate-note">單筆滿 NT$1,000</div>
                     </td>
-                    <td class="col-desc">日韓泰實體消費基礎最高 3%（需符合自扣或電子帳單條件），單筆滿 NT$1,000 登錄加碼 3%（最高 6%）；日本指定交通卡（Suica、PASMO、ICOCA）儲值亦常有加碼活動，但多採限量登錄（詳見台北富邦 J 卡專頁）。</td>
+                    <td class="col-cond">
+                        日韓泰實體基礎最高 <strong>3%</strong>（需符合自扣或電子帳單）＋單筆滿 NT$1,000 加碼 <strong>3%</strong>；指定交通卡儲值常有最高 <strong>10%</strong> 加碼。
+                    </td>
+                    <td class="col-cap">
+                        加碼回饋多採單筆門檻與名額限量制（依當月公告上限為準）。<br>
+                        <span class="reg-badge reg-yes">需限量登錄</span>
+                    </td>
                     <td class="col-usage">日韓泰實體消費、Suica／PASMO／ICOCA 儲值</td>
                 </tr>
                 <tr>
@@ -346,7 +386,13 @@
                         </div>
                         <div class="rate-note">2027 上半年</div>
                     </td>
-                    <td class="col-desc">海外實體消費最高 6% OPENPOINT（含 3% 無上限＋實體加碼 3%，每月上限 400 點，約刷 NT$13,333 內可拿滿）。最大優點是免登錄、免領券、免開戶自扣，超過額度仍有 3% 無上限保底。</td>
+                    <td class="col-cond">
+                        海外實體基本 <strong>3%</strong> 無上限＋實體加碼 <strong>3%</strong> OPENPOINT；超過上限仍有 <strong>3%</strong> 無上限保底。
+                    </td>
+                    <td class="col-cap">
+                        加碼 3% 每月上限 400 點（約刷 <strong>NT$13,333</strong> 封頂）。<br>
+                        <span class="reg-badge reg-no">免登錄／免領券</span>
+                    </td>
                     <td class="col-usage">免登錄主刷、機票飯店大額消費保底 3%</td>
                 </tr>
                 <tr>
@@ -358,7 +404,13 @@
                         </div>
                         <div class="rate-note">免登錄備援</div>
                     </td>
-                    <td class="col-desc">日本當地實體消費（含 Apple Pay / Samsung Pay）享最高 5% 現金積點（1% 無上限＋加碼 4%，每月上限 600 點，約可刷 NT$15,000）。同樣免登錄、不限指定通路，適合當作主卡刷滿後的備援卡。</td>
+                    <td class="col-cond">
+                        日本當地實體消費（含 Apple Pay / Samsung Pay）基本 <strong>1%</strong> 無上限＋加碼 <strong>4%</strong> 現金積點。
+                    </td>
+                    <td class="col-cap">
+                        加碼 4% 每月上限 600 點（約刷 <strong>NT$15,000</strong> 封頂）。<br>
+                        <span class="reg-badge reg-no">免登錄</span>
+                    </td>
                     <td class="col-usage">日本實體感應、主卡刷滿後備援卡</td>
                 </tr>
                 <tr>
@@ -370,7 +422,13 @@
                         </div>
                         <div class="rate-note">2027 上半年</div>
                     </td>
-                    <td class="col-desc">店內／一般海外回饋偏基礎，需搭配活動登錄（如 2027 上半年精選海外旅遊／數位訂閱最高 5% 好多金活動），鈦商卡／世界卡另可於 Mastercard 海外消費回饋平台登錄指定商戶優惠。</td>
+                    <td class="col-cond">
+                        店內／一般海外回饋偏基礎，需搭配 2027 上半年精選海外旅遊／數位訂閱最高 <strong>5%</strong> 好多金活動；鈦商／世界卡可疊加 Mastercard 指定商戶優惠。
+                    </td>
+                    <td class="col-cap">
+                        依活動公告上限與名額計算。<br>
+                        <span class="reg-badge reg-yes">需活動登錄</span>
+                    </td>
                     <td class="col-usage">精選海外旅遊、Mastercard 指定商戶優惠</td>
                 </tr>
                 <tr>
@@ -382,7 +440,13 @@
                         </div>
                         <div class="rate-note">切換 UP 選</div>
                     </td>
-                    <td class="col-desc">採方案切換制度，切換「UP 選」方案於日本等海外消費最高可達 4.5%，每月回饋上限最高 5,000 點，適合消費額度中等、常在國內外切換使用的人。</td>
+                    <td class="col-cond">
+                        採方案切換制度，切換「UP 選」方案於日本等海外消費最高 <strong>4.5%</strong>。
+                    </td>
+                    <td class="col-cap">
+                        每月回饋上限最高 5,000 點（若全以 4.5% 計約刷 <strong>NT$111,111</strong> 封頂）。<br>
+                        <span class="reg-badge reg-task">免登錄（需切換方案）</span>
+                    </td>
                     <td class="col-usage">中等額度消費、國內外靈活切換</td>
                 </tr>
                 <tr>
@@ -394,7 +458,13 @@
                         </div>
                         <div class="rate-note">2027/1/1–6/30</div>
                     </td>
-                    <td class="col-desc">刷前於 App 切換「趣旅行」，依等級享 2%（Level 1）、3%（Level 2）或 3.3%（Level 3）小樹點，涵蓋海外實體、日本指定遊樂園與 Apple 錢包指定交通卡；2027/3/1 起月回饋上限將下修，且部分通路已調整（詳見國泰世華 CUBE 卡權益方案）。</td>
+                    <td class="col-cond">
+                        刷前於 App 切換「趣旅行」，依等級享 <strong>2%</strong>（Level 1）、<strong>3%</strong>（Level 2）或 <strong>3.3%</strong>（Level 3）小樹點；涵蓋海外實體、指定遊樂園與 Apple 錢包指定交通卡。
+                    </td>
+                    <td class="col-cap">
+                        2027/3/1 起月回饋上限下修，部分通路已調整。<br>
+                        <span class="reg-badge reg-task">免登錄（需切換權益）</span>
+                    </td>
                     <td class="col-usage">機票、飯店、精品、指定遊樂園與交通卡</td>
                 </tr>
                 <tr>
@@ -406,7 +476,13 @@
                         </div>
                         <div class="rate-note">延續至 2027 年底</div>
                     </td>
-                    <td class="col-desc">整併原太陽／玫瑰卡。設定台新帳戶自扣並於 App 切換「玩旅刷」方案，海外消費享 3.3% 台新 Point，加碼消費上限為「永久信用額度＋30 萬元」。相較國泰 CUBE 卡需要高資產門檻才拿得到 3.3%，這張對一般卡友更友善。</td>
+                    <td class="col-cond">
+                        整併原太陽／玫瑰卡。設定台新帳戶自扣並於 App 切換「玩旅刷」方案，海外消費享 <strong>3.3%</strong> 台新 Point。
+                    </td>
+                    <td class="col-cap">
+                        加碼消費上限為「<strong>永久信用額度＋30 萬元</strong>」（一般卡友免高資產門檻）。<br>
+                        <span class="reg-badge reg-task">免登錄（需自扣＋切換）</span>
+                    </td>
                     <td class="col-usage">大額旅遊消費、免高資產門檻拿 3.3%</td>
                 </tr>
             </tbody>
@@ -449,7 +525,7 @@
 <script>
     // 綁定欄位類別名稱
     var options = {
-        valueNames: [ 'col-name', 'col-rate', 'col-desc', 'col-usage' ]
+        valueNames: [ 'col-name', 'col-rate', 'col-cond', 'col-cap', 'col-usage' ]
     };
 
     var tableList = new List('interactive-card-table', options);
@@ -461,7 +537,7 @@
         } else {
             tableList.filter(function(item) {
                 var vals = item.values();
-                return (vals['col-name'] + ' ' + vals['col-desc'] + ' ' + vals['col-usage']).includes(keyword);
+                return (vals['col-name'] + ' ' + vals['col-cond'] + ' ' + vals['col-cap'] + ' ' + vals['col-usage']).includes(keyword);
             });
         }
     }
